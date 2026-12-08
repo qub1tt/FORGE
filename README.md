@@ -45,17 +45,19 @@ All scripts are run from the repository root.
 
 ## Pretrained models
 
-The frozen final models used for the paper are attached to the
-[v1.0 release](https://github.com/qub1tt/FORGE/releases/tag/v1.0):
+The frozen final models used for the paper ship with the repository:
 
 * `lgbm.txt` — the target 20-class LightGBM classifier (native text), pass as `--model_path`;
 * `checkpoints.zip` — the FORGE and ablation policy checkpoints, replay buffers and bandit
-  posteriors. Unzip into `./checkpoints/` and point `--ckpt_episode` at the episode you want.
+  posteriors (stored with Git LFS). Unzip into `./checkpoints/` and point `--ckpt_episode` at the
+  episode you want.
+
+`checkpoints.zip` is a Git LFS object, so clone with LFS installed to get the real file:
 
 ```
-curl -L -o lgbm.txt        https://github.com/qub1tt/FORGE/releases/download/v1.0/lgbm.txt
-curl -L -o checkpoints.zip https://github.com/qub1tt/FORGE/releases/download/v1.0/checkpoints.zip
-unzip checkpoints.zip
+git lfs install
+git clone https://github.com/qub1tt/FORGE.git
+cd FORGE && unzip checkpoints.zip
 ```
 
 No malware samples are distributed; bring your own PE dataset for `--samples_dir`.
