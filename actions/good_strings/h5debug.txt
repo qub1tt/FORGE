@@ -1,0 +1,315 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+P@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+UVSH
+T$ A
+D$(2
+D$(2
+D$(2
+D$(2
+D$(2
+L$8H
+D$(2
+\$@H
+L$8H
+D$(2
+\$@H
+L$8H
+D$(2
+D$(2
+L$8H
+D$(2
+\$8H
+D$(2
+D$(2
+L$8H
+D$(2
+D$(2
+D$(2
+D$(2
+D$(2
+< v>H
+<~w,H
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+Unknown B-tree subtype %u
+Usage: %s filename [signature-addr [extra]]
+cannot initialize the library
+cannot create dataset transfer property list
+cannot create file access property list
+cannot set file access property list
+cannot open file
+cannot obtain H5F_t pointer
+Reading signature at address %a (rel)
+cannot read signature
+HEAP
+GCOL
+SNOD
+Warning: Providing the group's local heap address will give more information
+Symbol table node usage:
+h5debug <filename> <Symbol table node address> <address of local heap>
+TREE
+B-tree symbol table node usage:
+h5debug <filename> <B-tree node address> <address of local heap>
+ERROR: Need number of dimensions of chunk in order to dump chunk B-tree node
+B-tree chunked storage node usage:
+h5debug <filename> <B-tree node address> <# of dimensions>
+BTHD
+BTIN
+ERROR: Need v2 B-tree header address and the node's number of records and depth in order to dump internal node
+NOTE: Leaf nodes are depth 0, the internal nodes above them are depth 1, etc.
+v2 B-tree internal node usage:
+h5debug <filename> <internal node address> <v2 B-tree header address> <number of records> <depth>
+BTLF
+ERROR: Need v2 B-tree header address and number of records in order to dump leaf node
+v2 B-tree leaf node usage:
+h5debug <filename> <leaf node address> <v2 B-tree header address> <number of records>
+FRHP
+FHDB
+ERROR: Need fractal heap header address and size of direct block in order to dump direct block
+Fractal heap direct block usage:
+h5debug <filename> <direct block address> <heap header address> <size of direct block>
+FHIB
+ERROR: Need fractal heap header address and number of rows in order to dump indirect block
+Fractal heap indirect block usage:
+h5debug <filename> <indirect block address> <heap header address> <number of rows>
+FSHD
+FSSE
+ERROR: Need free space header address and client address in order to dump serialized sections
+Free space serialized sections usage:
+h5debug <filename> <serialized sections address> <free space header address> <client address>
+SMTB
+SMLI
+ERROR: Need list format version and number of messages in order to shared message list
+Shared message list usage:
+h5debug <filename> <shared message list address> <list format version> <number of mesages in list>
+OHDR
+Signature:
+%-*s 
+\%03o
+unknown signature
+An error occurred!
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+H5A_BT2_CORDER
+H5A_BT2_NAME
+H5B2_TEST
+H5B2_hdr_debug
+H5B2_int_debug
+H5B2_leaf_debug
+H5D_btree_debug
+H5Eprint2
+H5FS_debug
+H5FS_sects_debug
+H5F_block_read
+H5F_debug
+H5Fclose
+H5Fopen
+H5G_BT2_CORDER
+H5G_BT2_NAME
+H5G_node_debug
+H5HF_HUGE_BT2_DIR
+H5HF_HUGE_BT2_FILT_DIR
+H5HF_HUGE_BT2_FILT_INDIR
+H5HF_HUGE_BT2_INDIR
+H5HF_dblock_debug
+H5HF_hdr_debug
+H5HF_iblock_debug
+H5HG_debug
+H5HL_debug
+H5I_object
+H5O_debug
+H5P_CLS_DATASET_XFER_ID_g
+H5P_CLS_FILE_ACCESS_ID_g
+H5P_LST_DATASET_XFER_ID_g
+H5Pclose
+H5Pcreate
+H5Pset_fapl_family
+H5SM_INDEX
+H5SM_list_debug
+H5SM_table_debug
+H5open
+HDfprintf
+HDstrtoll
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+abort
+calloc
+exit
+fprintf
+free
+fwrite
+malloc
+memcmp
+memcpy
+printf
+putchar
+signal
+strchr
+strlen
+strncmp
+vfprintf
+libhdf5-9.dll
+KERNEL32.dll
+msvcrt.dll

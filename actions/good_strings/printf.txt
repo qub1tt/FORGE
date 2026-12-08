@@ -1,0 +1,242 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$pp@
+$(q@
+$`q@
+$tr@
+ [^]
+ [^]
+$ p@
+ [^]
+ [^]
+ [^]
+$ p@
+ [^]
+ [^]
+$ p@
+ [^]
+$Tv@
+<[^_]
+<[^_]
+<[^_]
+[^_]
+<bux
+<\t+
+$|x@
+$/y@
+$/y@
+$9y@
+$ly@
+$ z@
+ [^]
+ [^]
+|[^_]
+|[^_]
+$oz@
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+$0~@
+$]~@
+$x~@
+$x~@
+[^_]
+[^_]
+;*tc
+uu;]
+[^_]
+\[^_]
+\[^_]
+C,(j@
+C00j@
+C 0a@
+CDxa@
+[^_]
+warning: %s: character(s) following character constant have been ignored
+Try `%s --help' for more information.
+Usage: %s FORMAT [ARGUMENT]...
+  or:  %s OPTION
+Print ARGUMENT(s) according to FORMAT.
+      --help     display this help and exit
+      --version  output version information and exit
+FORMAT controls the output as in C printf.  Interpreted sequences are:
+  \"      double quote
+  \NNN    character with octal value NNN (1 to 3 digits)
+  \\      backslash
+  \a      alert (BEL)
+  \b      backspace
+  \c      produce no further output
+  \f      form feed
+  \n      new line
+  \r      carriage return
+  \t      horizontal tab
+  \v      vertical tab
+  \xHH    byte with hexadecimal value HH (1 to 2 digits)
+  \uHHHH  Unicode (ISO/IEC 10646) character with hex value HHHH (4 digits)
+  \UHHHHHHHH  Unicode character with hex value HHHHHHHH (8 digits)
+  %%      a single %
+  %b      ARGUMENT as a string with `\' escapes interpreted,
+            except that octal escapes are of the form \0 or \0NNN
+and all C format specifications ending with one of diouxXfeEgGcs, with
+ARGUMENTs converted to proper type first.  Variable widths are handled.
+NOTE: your shell may have its own version of %s, which usually supersedes
+the version described here.  Please refer to your shell's documentation
+for details about the options it supports.
+printf
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+%s: value not completely converted
+%s: expected a numeric value
+invalid universal character name \%c%0*x
+missing hexadecimal number in escape
+"\abcfnrtv
+%.*s: invalid conversion specification
+invalid precision: %s
+invalid field width: %s
+/usr/share/locale
+5.97
+coreutils
+POSIXLY_CORRECT
+David MacKenzie
+GNU coreutils
+warning: ignoring excess arguments, starting with %s
+missing operand
+help
+version
+write error
+%s: %s
+UTF-8
+iconv function not usable
+character out of range
+ASCII
+\u%04X
+\U%08X
+cannot convert U+%04X to local character set: %s
+cannot convert U+%04X to local character set
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+literal
+shell
+shell-always
+escape
+locale
+clocale
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+memory exhausted
+CHARSETALIASDIR
+charset.alias
+%50s %50s
+/usr/lib
+LC_ALL
+ASCII
+LC_CTYPE
+LANG
+Copyright %s %d Free Software Foundation, Inc.
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fflush
+fopen
+fputs
+free
+fscanf
+fwrite
+getc
+getenv
+malloc
+memcpy
+memset
+putc
+realloc
+setlocale
+strchr
+strcmp
+strcpy
+strerror
+strlen
+strncmp
+strtod
+ungetc
+vsnprintf
+libiconv
+libiconv_open
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-iconv-2.dll
+msys-intl-8.dll
+KERNEL32.dll

@@ -1,0 +1,452 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.data
+.idata
+@.rsrc
+@.reloc
+permission denied
+file exists
+no such device
+filename too long
+device or resource busy
+io error
+directory not empty
+invalid argument
+no space on device
+no such file or directory
+function not supported
+no lock available
+not enough memory
+resource unavailable try again
+cross device link
+operation canceled
+too many files open
+permission_denied
+address_in_use
+address_not_available
+address_family_not_supported
+connection_already_in_progress
+bad_file_descriptor
+connection_aborted
+connection_refused
+connection_reset
+destination_address_required
+bad_address
+host_unreachable
+operation_in_progress
+interrupted
+invalid_argument
+already_connected
+too_many_files_open
+message_size
+filename_too_long
+network_down
+network_reset
+network_unreachable
+no_buffer_space
+no_protocol_option
+not_connected
+not_a_socket
+operation_not_supported
+protocol_not_supported
+wrong_protocol_type
+timed_out
+operation_would_block
+address family not supported
+address in use
+address not available
+already connected
+argument list too long
+argument out of domain
+bad address
+bad file descriptor
+bad message
+broken pipe
+connection aborted
+connection already in progress
+connection refused
+connection reset
+destination address required
+executable format error
+file too large
+host unreachable
+identifier removed
+illegal byte sequence
+inappropriate io control operation
+invalid seek
+is a directory
+message size
+network down
+network reset
+network unreachable
+no buffer space
+no child process
+no link
+no message available
+no message
+no protocol option
+no stream resources
+no such device or address
+no such process
+not a directory
+not a socket
+not a stream
+not connected
+not supported
+operation in progress
+operation not permitted
+operation not supported
+operation would block
+owner dead
+protocol error
+protocol not supported
+read only file system
+resource deadlock would occur
+result out of range
+state not recoverable
+stream timeout
+text file busy
+timed out
+too many files open in system
+too many links
+too many symbolic link levels
+value too large
+wrong protocol type
+bad allocation
+ShellExecuteExW
+RegenerateUserEnvironment
+ImmDisableIME
+generic
+unknown error
+iostream
+iostream stream error
+system
+invalid string position
+string too long
+RSDS
+gpscript.pdb
+GCTL
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$sxdata
+.rdata$zzzdbg
+.text$di
+.text$mn
+.text$x
+.text$yd
+.xdata$x
+.data
+.data$r
+.bss
+.idata$5
+.00cfg
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.rsrc$01
+.rsrc$02
+SVW3
+Sh8#@
+Sh8#@
+tU95h
+Shp$@
+Shp$@
+D$0SV
+|$ 9{
+?Pj@
+h$%@
+D$(Ph
+D$0P
+hX%@
+hD%@
+hX%@
+D$ Ph
+D$$P
+D$,QQQQQQQPQQQ
+9D$,
+|$0Qh
+;D$,
+_^[3
+WWWWWWWPWWW
+PSSh
+hP&@
+PPPPP
+PSWhx"@
+h (@
+h (@
+SVW3
+t!SVh
+_^[]
+QQSV
+t(j'[f;
+>j"Xf;
+f9DN
+4j"Xf
+j"Xf
+~,j"Xf9
+u$f9DJ
+tS9=h
+PSWh
+PWWW
+uh9=T
+h8)@
+tVh8)@
+SVW3
+t=jR
+t1SSh
+h(*@
+hP*@
+hP*@
+PWh<+@
+Wh`+@
+!79s
+h0,@
+trh0,@
+h`,@
+h`,@
+QRRj
+u(SV
+un!U
+_^[]
+wM9q
+yY95h
+PhX-@
+PhX-@
+|$2:j\Yu
+uf9L$2u`O
+D$4f
+f9L$0u
+D$8P
+D$4P
+t?j\Yf
+_^[3
+QSVW
+Vh0!@
+Ph`0@
+PRSQ
+vUjo_95h
+h`/@
+h`/@
+_^[]
+h,v@
+h@p@
+j\hhv@
+XPQj
+Y__^[
+8csm
+_^[]
+Y_^[
+Y_^[
+Y__^[
+.?AVbad_alloc@std@@
+.?AVexception@@
+.?AVlogic_error@std@@
+.?AVlength_error@std@@
+.?AVout_of_range@std@@
+GetEnvironmentVariableW
+OpenProcessToken
+FreeLibrary
+CreateProcessW
+LoadLibraryExW
+GetCurrentProcess
+CompareFileTime
+SetEnvironmentVariableW
+WaitForSingleObject
+GetSystemDirectoryW
+RegQueryValueExW
+RegQueryInfoKeyW
+GetExitCodeProcess
+GetLastError
+SetLastError
+GetProcAddress
+RegOpenCurrentUser
+LocalAlloc
+SetCurrentDirectoryW
+RegOpenKeyExW
+CloseHandle
+RegCloseKey
+RegSetValueExW
+LocalFree
+GetSystemTime
+ExpandEnvironmentStringsW
+CompareStringW
+HeapSetInformation
+api-ms-win-core-processenvironment-l1-2-0.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-libraryloader-l1-2-0.dll
+api-ms-win-core-file-l1-2-1.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+api-ms-win-core-registry-l1-1-0.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+api-ms-win-core-heap-l2-1-0.dll
+api-ms-win-core-handle-l1-1-0.dll
+api-ms-win-core-string-l1-1-0.dll
+api-ms-win-core-heap-l1-2-0.dll
+GetSystemMetrics
+UpdatePerUserSystemParameters
+USER32.dll
+memmove
+_vsnwprintf
+_itow
+__wargv
+__argc
+??3@YAXPAX@Z
+_purecall
+_CxxThrowException
+__CxxFrameHandler3
+memcpy
+??0exception@@QAE@ABQBD@Z
+??0exception@@QAE@ABQBDH@Z
+??0exception@@QAE@ABV0@@Z
+??1exception@@UAE@XZ
+?what@exception@@UBEPBDXZ
+malloc
+_callnewh
+_XcptFilter
+__p__commode
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__p__fmode
+__setusermatherr
+_initterm
+_wcmdln
+msvcrt.dll
+_lock
+_unlock
+__dllonexit
+_onexit
+??1type_info@@UAE@XZ
+?terminate@@YAXXZ
+_controlfp
+_except_handler4_common
+RtlLengthSid
+RtlCopySid
+ntdll.dll
+GetFileAttributesExW
+GetLocalTime
+GetCurrentThreadId
+GetCurrentProcessId
+OutputDebugStringW
+CreateFileW
+SetFilePointer
+WriteFile
+GetTokenInformation
+DuplicateHandle
+OpenThreadToken
+GetCurrentThread
+ImpersonateLoggedOnUser
+SetThreadToken
+ConvertSidToStringSidW
+EqualSid
+CreateDirectoryW
+Sleep
+GetStartupInfoW
+SetUnhandledExceptionFilter
+GetModuleHandleA
+QueryPerformanceCounter
+GetSystemTimeAsFileTime
+GetTickCount
+UnhandledExceptionFilter
+TerminateProcess
+api-ms-win-core-debug-l1-1-1.dll
+api-ms-win-security-base-l1-2-0.dll
+api-ms-win-security-sddl-l1-1-0.dll
+api-ms-win-core-profile-l1-1-0.dll
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    version="5.1.0.0"
+    processorArchitecture="x86"
+    name="Microsoft.Windows.GroupPolicy.GPScript"
+    type="win32"
+<description>Group Policy Script Application</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="false"
+            />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+1$1,141<1D1L1T1\1d1l1t1|1
+2$2,242<2D2L2T2\2d2l2t2|2
+3$3,343<3
+7$7,747<7D7L7T7\7d7l7t7|7
+8$8,848<8D8L8T8\8d8l8t8|8
+9$9,949<9D9L9T9\9d9l9t9|9
+9L>P>d>h>l>p>t>
+9 9$9(9,90949
+T1X1`1h1
+646P6e6j6}6
+7)7I7S7[7e7o7y7
+8*838?8H8R8[8c8r8x8
+899@9J9h9
+:6:T:^:n:{:
+;';1;;;E;N;W;
+<*<1<q<|<
+=(=r=
+>6>h>x>
+?[?d?s?
+0V0w0
+3%333<3K3
+4(444F4X4c4t4
+5#5,5<5Z5d5z5
+6!63686>6J6e6k6}6
+7/757?7
+8V9o9
+9.:8:?:I:X:`:e:k:v:}:
+;';0;:;C;K;[;d;n;w;
+<&<-<<<L<[<p<
+=&=0=9=A=U=
+>4>A>M>Y>k>v>
+?\?m?s?y?
+0!0(070P0c0
+1@1n1
+1.272
+3-3=3F3q3{3
+4)414;4D4O4b4
+5+5>5H5c5
+5Y6p6
+6I7i7
+848a8
+;t</=]=z=
+?(?6?P?]?f?l?r?}?
+0 0)020<0F0O0W0
+2I2X2g2n2
+2#3K3W3e3m3w3
+4$5*5f5
+787D7J7W7m7v7
+8 8&8.8;8R8o8
+9#9+929
+9+:N:
+;&;r;~;
+<?<d<p<
+<I=a=g=v=
+0(000T0b0m0
+151;1A1G1M1S1Z1a1h1o1v1}1
+2#2,2@2L2X2e2
+2#3C3k3
+484D4d4l4x4
+5$505P5\5|5
+6(60686@6D6H6P6d6|6
+084888<8@8D8H8L8P8T8X8\8x8

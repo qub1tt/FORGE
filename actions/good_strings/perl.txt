@@ -1,0 +1,199 @@
+!This program cannot be run in DOS mode.
+B'?Q
+.text
+P`.data
+.rdata
+0@.bss
+.idata
+.CRT
+.tls
+.rsrc
+5ta@
+[^_]
+$ @@
+$$0@
+D$$t
+$|A@
+5PP@
+l[^_]
+l[^_]
+[^_]
+;5TP@
+$HB@
+:MZt
+UWVS1
+[^_]
+[^_]
+B' t
+$tB@
+|$D=N
+3l$(3l$,1
+UWVS
+-|a@
+=Da@
+[^_]
+_set_invalid_parameter_handler
+libgcj-12.dll
+_Jv_RegisterClasses
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+The result is too small to be represented (UNDERFLOW)
+Total loss of significance (TLOSS)
+Partial loss of significance (PLOSS)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+RunPerl
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleHandleA
+GetProcAddress
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+InterlockedCompareExchange
+LeaveCriticalSection
+LoadLibraryW
+QueryPerformanceCounter
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__dllonexit
+__getmainargs
+__initenv
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_iob
+_lock
+_onexit
+_unlock
+abort
+calloc
+exit
+fprintf
+free
+fwrite
+malloc
+memcpy
+signal
+strlen
+strncmp
+vfprintf
+perl516.dll
+KERNEL32.dll
+msvcrt.dll
+B'?Q
+B'?Q
+B'?Q
+B'?Q
+B'?Q
+B'?Q
+B'?Q
+B'?Q
+B'?Q
+B'?Q
+IHDR
+QIDATx
+#,b(n
+zke,
+m!|Q
+s;{u
+}!|P
+)c&r
+u-%;
+P7p{
+/`~Gat
+8\,Ty
+9Lgb
+1w&v
+>Dr.
+S-M%#
+Om,#
+cMMb
++ll[
+OK}e
+_-k?-
+`DW7
+f<{3
+X(t4
+L_P<F
+uo19x
+^Ol{
+zva-p
+b}:p
+ L[/
+dj$p"&
+x`20
+n_,^b
+fM8|
+%W$|1i
+f1<i
+qs:M
+D%n~\
+vTKc
+GX>H
+O1mVW{b>
+:mu}
+ux`*p_
+`}&M
+G*SY
+Jn}V
+im@q
+>Zd,
+uw]]\<
+smu5
+XSSLO
+Xi_[
+S-M%#
+cMMb
+E u]GCY
+`?M7
+G*Si
+-`.r
+o#~{
+E{C`
+]1Ax+p0
+Pot]PSD
+Y7rn
+ Sc0!
+WnQ~f
+IEND
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+    <assemblyIdentity version="0.0.0.0" name="Perl" type="Win32" />
+    <description>Perl</description>
+    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+        <security>
+            <requestedPrivileges>
+                <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+            </requestedPrivileges>
+        </security>
+    </trustInfo>
+    <dependency>
+        <dependentAssembly>
+            <assemblyIdentity type="Win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0"
+                              processorArchitecture="*" publicKeyToken="6595b64144ccf1df" language="*" />
+        </dependentAssembly>
+    </dependency>
+</assembly>

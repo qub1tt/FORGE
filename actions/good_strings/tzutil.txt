@@ -1,0 +1,314 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.data
+.idata
+@.rsrc
+@.reloc
+RSDST
+tzutil.pdb
+GCTL
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$sxdata
+.rdata$zzzdbg
+.text$mn
+.xdata$x
+.data
+.bss
+.idata$5
+.00cfg
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.rsrc$01
+.rsrc$02
+cWShh
+tAWS
+t,Shh
+_^[3
+WSSj
+txRP
+taWW
+PWVWh
+xqW3
+D$*P
+L$ 3
+_^[3
+y!j j 
+y!j j 
+Pj Z
+u+hp
+j8Pf
+j8Pf
+t;h0
+SVWPQ
+QQVW
+SVW;
+AT;BT
+SVW3
+u/ht
+u*jd3
+D$HSVW
+(usA
+_^[3
+w59u
+w&9A
+QPWQ
+f;A:u
+f;Q8u
+f;Q:u
+SVW3
+Wj<j
+F8f;
+F:f;
+tef;E
+SVWj
+j>Pf
+j Ph
+j>Pf
+SSSj
+SSSj
+_^[]
+t3jU
+VjU^+
+t]hP
+t>k@
+F95\
+t#h`
+8csm
+_^[]
+Y_^[
+Y_^[
+Y__^[
+_wcsicmp
+wprintf
+_vsnwprintf
+_wsetlocale
+malloc
+_callnewh
+_XcptFilter
+__p__commode
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__p__fmode
+__setusermatherr
+_initterm
+msvcrt.dll
+?terminate@@YAXXZ
+_controlfp
+_except_handler4_common
+OpenProcessToken
+GetCurrentProcess
+GetModuleHandleW
+LoadStringW
+WideCharToMultiByte
+GetConsoleMode
+WriteConsoleW
+LookupPrivilegeValueW
+CompareStringW
+GetConsoleOutputCP
+GetStdHandle
+SetThreadPreferredUILanguages
+GetLastError
+LocalAlloc
+GetFileType
+HeapSetInformation
+AdjustTokenPrivileges
+CloseHandle
+LocalFree
+EventWrite
+FormatMessageW
+EventUnregister
+EventRegister
+Sleep
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+TerminateProcess
+GetModuleHandleA
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+SystemTimeToFileTime
+FileTimeToSystemTime
+SetDynamicTimeZoneInformation
+GetLocalTime
+RegEnumKeyExW
+RegCloseKey
+InitializeCriticalSection
+RegQueryValueExW
+CompareStringOrdinal
+LeaveCriticalSection
+GetTimeZoneInformation
+GetDynamicTimeZoneInformation
+EnterCriticalSection
+RegOpenKeyExW
+DeleteCriticalSection
+GetSystemTime
+FindResourceExW
+LoadResource
+GetSystemDirectoryW
+LockResource
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-libraryloader-l1-2-0.dll
+api-ms-win-core-string-l1-1-0.dll
+api-ms-win-core-console-l1-1-0.dll
+api-ms-win-security-lsalookup-l2-1-1.dll
+api-ms-win-core-processenvironment-l1-2-0.dll
+api-ms-win-core-localization-l1-2-1.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+api-ms-win-core-heap-l2-1-0.dll
+api-ms-win-core-file-l1-2-1.dll
+api-ms-win-core-heap-l1-2-0.dll
+api-ms-win-security-base-l1-2-0.dll
+api-ms-win-core-handle-l1-1-0.dll
+api-ms-win-eventing-provider-l1-1-0.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+api-ms-win-core-timezone-l1-1-0.dll
+api-ms-win-core-registry-l1-1-0.dll
+IsTimeZoneRedirectionEnabled
+api-ms-win-core-timezone-private-l1-1-0.dll
+wcschr
+_wtoi
+_itow_s
+bsearch
+SearchPathW
+MapViewOfFile
+UnmapViewOfFile
+FreeLibrary
+LoadLibraryExW
+GetVersionExW
+CreateFileW
+SetLastError
+CreateFileMappingW
+api-ms-win-core-memory-l1-1-2.dll
+memcpy
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    name="Microsoft.Windows.base.tzutil"
+    processorArchitecture="x86"
+    version="5.1.0.0"
+    type="win32"/>
+<description>tzutil</description>
+<dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="*"
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+</dependency>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+CRIM
+WEVT
+CHANl
+TTBL
+TEMP
+TEMP
+TEMP0
+TEMP0
+TEMP0
+OPCO0
+LEVLd
+TASK@
+KEYW
+EVNT
+"(NhF
+0`0d0
+6 6$6(6,6064686<6@6T6p6
+:(:4:@:L:X:d:p:|:
+;$;0;<;H;T;`;l;x;
+< <,<8<D<P<\<h<t<
+=(=4=@=L=X=d=p=|=
+>$>0><>H>T>`>l>x>
+? ?,?8?D?P?\?h?t?
+0(040@0L0X0d0p0|0
+1$101<1H1T1`1l1x1
+2 2,282D2P2\2h2t2
+3(343@3L3X3d3p3|3
+4$404<4H4T4`4l4x4
+5 5,585D5P5\5h5t5
+6(646@6L6X6d6p6|6
+7$707<7H7T7`7l7x7
+8 8,888D8P8\8h8t8
+9(949@9L9X9d9p9|9
+:$:0:<:H:T:`:l:x:
+; ;,;8;D;P;\;h;t;
+<(<4<@<L<X<d<p<|<
+= =(=0=8=@=H=P=X=`=h=p=x=
+> >(>0>8>@>H>P>X>`>h>p>x>
+? ?(?0?8?@?H?P?X?`?h?p?x?
+0 0(00080@0H0P0X0`0h0p0x0
+1 1(10181@1H1P1X1`1h1p1x1
+2 2(20282@2H2P2X2`2h2p2x2
+3 3(30383@3H3P3X3`3h3p3x3
+4 4(40484@4H4P4X4`4h4p4x4
+5 5(50585@5H5P5X5`5h5p5x5
+6 6(60686@6H6P6X6`6h6p6x6
+7 7(70787@7H7P7X7`7h7p7x7
+8 8(80888@8H8P8X8`8h8p8x8
+9 9(90989@9H9P9X9`9h9p9x9
+9d:h:p:x:
+=C=a=h=
+>->;>G>[>e>k>t>
+?8?l?
+121V1
+2&2+21272=2Y2i2q2y2
+3"3)373=3C3M3S3s3y3
+5e6r6
+768v8
+Q0[0v0
+0D1S1^1i1y1
+2N3u3
+4:4M4i4
+5g5v5`7
+8+9D9T9_9j9~9
+:5;N;
+0B1I1k1
+607^9
+2:2N2c2r2
+586k6
+747@7
+7]8e8
+8A90:W:i:y:
+:);=;X;
+=(=e=
+>%>,>5>;>C>I>V>^>d>
+?!?&?H?N?U?Z?g?v?~?
+030V0
+1&1-141;1C1K1S1_1h1m1s1}1
+2 2'2.252<2C2J2P2\2g2l2q2w2
+3!3'363B3
+3X4]4o4
+6"6-6J6
+6(7b8n8

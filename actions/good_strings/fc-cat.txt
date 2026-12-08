@@ -1,0 +1,295 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+p@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+WVSH
+WVSH
+ [^_
+ [^_
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AUATUWVSA
+~PHc
+7~7H
+[^_]A\A]
+WVSH
+T$XL
+D$`H
+t$XL
+L$hH
+t$(H
+0[^_
+AWAVAUATUWVSH
+D$8H
+D$0M
+L$,E
+H[^_]A\A]A^A_
+DD$,
+|$0M
+D$8H
+HcD$<L
+AWAVAUATUWVSH
+8[^_]A\A]A^A_
+T$ L
+AWAVAUATUWVSH
+htZ~
+vuAA
+t$`L
+t$P1
+|$hH
+D$pH
+D$xH
+D$xH
+T$`L
+t$PH
+|$LI
+<./J
+|$LH
+T$pL
+[^_]A\A]A^A_
+|$L1
+l$PH
+x86_64-w64-mingw32
+usage: %s [-rv] [--recurse] [--verbose] [*-%s.cache-7|directory]...
+       %s [-Vh] [--version] [--help]
+Reads font information cache from:
+ 1) specified fontconfig cache file
+ 2) related to a particular font directory
+  -r, --recurse        recurse into subdirectories
+  -v, --verbose        be verbose
+  -V, --version        display font config version and exit
+  -h, --help           display this help and exit
+fontconfig version %d.%d.%d
+Vvrh
+%s: Can't init font config library
+%s: malloc failure
+Directory: %s
+Cache: %s
+--------
+.dir
+%{=fccat}
+<empty>
+version
+verbose
+recurse
+help
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+%s: 
+POSIXLY_CORRECT
+unknown option -- %s
+unknown option -- %c
+option doesn't take an argument -- %.*s
+ambiguous option -- %.*s
+option requires an argument -- %s
+option requires an argument -- %c
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+FcCacheCopySet
+FcCacheDir
+FcCacheNumSubdir
+FcCacheSubdir
+FcConfigDestroy
+FcConfigGetFontDirs
+FcConfigSetCurrent
+FcDirCacheLoad
+FcDirCacheLoadFile
+FcDirCacheUnload
+FcFileIsDir
+FcFini
+FcFontSetDestroy
+FcInitLoadConfig
+FcPatternFormat
+FcStrFree
+FcStrListCreate
+FcStrListDone
+FcStrListNext
+FcStrSetAdd
+FcStrSetAddFilename
+FcStrSetCreate
+FcStrSetDestroy
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__argv
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+abort
+calloc
+exit
+fprintf
+fputc
+free
+fwrite
+getenv
+malloc
+memcpy
+perror
+printf
+putc
+putchar
+puts
+signal
+strchr
+strlen
+strncmp
+vfprintf
+libfontconfig-1.dll
+KERNEL32.dll
+msvcrt.dll

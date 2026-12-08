@@ -1,0 +1,182 @@
+!This program cannot be run in DOS mode.
+RichE
+.rsrc
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<noInherit />
+<assemblyIdentity processorArchitecture="x86" type="win32" name="icon" version="1.0.0.0" />
+<description>icon</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+<security>
+<requestedPrivileges>
+<requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+</requestedPrivileges>
+</security>
+</trustInfo>
+</assembly>
+.99999:::;;;;<<===>>>>????@@@AAAAABBBBBB
+3.../////000!!!!####$$$$$
+3xr_L^^]]qKp\[[ZmWXjUSSiQQPPJJJJJ
+3xMrLL^^]qqKpp[[YWkXTUSRRQQPPPJJJ
+3`MMr_L^]]qqKp\[nlmWXjUSSRQQQPJJJ
+4a`x
+4aa`
+4Naa
+4sNa
+&ssN
+&ysN
+&yyy
+'OOy
+USS$
+'zOy
+VTS$
+'zzO
+XVU$
+kXj#
+YWX#
+okW#
+nlY#
+[nY#
+p[[!
+p\[!
+Kp\!
+qKp!
+qqK0
+]qq0
+]]q0
+DDDeef{
+ddubbctz~OOysNNa
+Def{{{duubbctt~OyyyNNa
+xMr.
+Deff{
+ddubbctzzOOyyNNaa`xx.
+'''&&&44443333
+Ehhhgggwv}}|
+EEEEFFGGHIIhggwv}|
+222111..
+-AADEECCGGIHHJJKNMMOPLLQRRSS
+5--..//133""$$%%
+5s``r_qpon^mlkjighfeddd
+6ss``r_qpon^mlkjighfedd
+:98<?F
+9_q1
+~v{u
+~v{utzss-
+''76655-
+Z[ZZYX\]]
+cx}|
+&&#!2200-
+! &$+)/,23
+srpo{yxw
+tGEdB@WVS?cPO
+^\;uf[kZr
+:68NMLba_jgtsr
+4(z1$v/!p*
+/!qa_
+1%vfc
+5)}ji
+Z0X03
+>0!0
+0p1+0)
+"Copyright (c) 1997 Microsoft Corp.1
+Microsoft Corporation1!0
+Microsoft Root Authority0
+070822223102Z
+120825070000Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+%5Iw
+kLRb
+Il/$>e
+J-|o
++~3n
+r0p1+0)
+"Copyright (c) 1997 Microsoft Corp.1
+Microsoft Corporation1!0
+Microsoft Root Authority
+X't*u
+Bk(q
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+091207224029Z
+110307224029Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+uM\F
+=0;09
+3http://crl.microsoft.com/pki/crl/products/CSPCA.crl0H
+<0:08
+,http://www.microsoft.com/pki/certs/CSPCA.crt0
+jT;1_
+zw9gj
+s2r6
+$ROfH
+&9iPN
+t8JO0
+0p1+0)
+"Copyright (c) 1997 Microsoft Corp.1
+Microsoft Corporation1!0
+Microsoft Root Authority0
+060916010447Z
+190915070000Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Timestamping PCA0
+ipfx'f
+Y")/
+mdmJT
+v\/}
+%M9wt
+N+"\hE
+r0p1+0)
+"Copyright (c) 1997 Microsoft Corp.1
+Microsoft Corporation1!0
+Microsoft Root Authority
+C/{F
+(a|H
+wTQ:
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Timestamping PCA0
+080725190115Z
+130725191115Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:85D3-305C-5BCF1%0#
+Microsoft Time-Stamp Service0
+.5kE
+bMF/
+=0;09
+3http://crl.microsoft.com/pki/crl/products/tspca.crl0H
+<0:08
+,http://www.microsoft.com/pki/certs/tspca.crt0
+>gbT
+`G#{'
+"hFL
+z?*[FS
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+1F0D
+http://office.microsoft.com 0
+p/B,
+a<)E
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Timestamping PCA
+100325033024Z0#
+A\"Q
+qU4k

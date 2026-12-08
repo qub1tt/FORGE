@@ -1,0 +1,220 @@
+!This program cannot be run in DOS mode.
+NRich
+.text
+`.data
+.idata
+@.rsrc
+@.reloc
+T):t9!R!D
+]AOO
+RSDS
+BackgroundTransferHost.pdb
+GCTL
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$sxdata
+.rdata$zzzdbg
+.text$mn
+.text$x
+.xdata$x
+.data
+.bss
+.idata$5
+.00cfg
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.rsrc$01
+.rsrc$02
+Pj:h
+Pj-h
+QVQQ
+Ku2V
+D$8SV
+PjEh
+D$,P
+D$4Pj@hX
+_^[3
+f;G*
+h '@
+XPQj
+8csm
+h`-@
+hX4@
+_^[]
+hx4@
+h 1@
+Y_^[
+Y_^[
+h 1@
+Y__^[
+h 1@
+Y__^[
+_purecall
+free
+_XcptFilter
+__p__commode
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__p__fmode
+__setusermatherr
+_initterm
+_wcmdln
+msvcrt.dll
+__CxxFrameHandler3
+?terminate@@YAXXZ
+_controlfp
+_except_handler4_common
+WindowsCreateString
+RoInitialize
+RoUninitialize
+RoOriginateError
+WindowsCreateStringReference
+RaiseException
+CoTaskMemAlloc
+CoCreateFreeThreadedMarshaler
+RoGetActivationFactory
+WindowsCompareStringOrdinal
+RoActivateInstance
+EventRegister
+EventUnregister
+EventWrite
+Sleep
+GetStartupInfoW
+SetUnhandledExceptionFilter
+GetModuleHandleA
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+UnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+api-ms-win-core-winrt-string-l1-1-0.dll
+api-ms-win-core-winrt-l1-1-0.dll
+api-ms-win-core-winrt-error-l1-1-1.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+api-ms-win-core-com-l1-1-1.dll
+api-ms-win-eventing-provider-l1-1-0.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-libraryloader-l1-2-0.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+malloc
+_callnewh
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1"  xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0">
+<assemblyIdentity
+    name="Microsoft.Windows.Net.BackgroundTransferHost"
+    processorArchitecture="x86"
+    version="5.1.0.0"
+    type="win32"/>
+<description>Download/Upload Host</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="false"
+                />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+CRIMdC
+]AOO$
+WEVT@C
+CHAN
+MAPS
+VMAP$
+VMAP,
+VMAP$
+VMAP
+VMAP$
+VMAP,
+VMAP4
+VMAP$
+VMAP$
+VMAP<
+TTBL
+TEMPh
+TEMP
+TEMP<
+TEMP
+TEMP$
+TEMP
+TEMP
+TEMP
+TEMP<
+TEMP4
+~oVN
+TEMP
+TEMP
+TEMP 
+TEMPd
+7SGW
+TEMP4
+<j_!
+TEMP
+TEMP,
+TEMP@
+TEMPL
+TEMP
+TEMPL
+TEMP
+TEMP
+TEMPT
+TEMP<
+TEMPP
+>193~
+TEMP
+TEMP\
+TEMP$
+OPCOx
+LEVLd
+TASK
+KEYW@
+EVNT\
+2 2$2(2,2024282<2@2D2H2L2P2T2X2\2`2d2h2l2p2t2x2|2
+2D5H5P5X5
+859B9K9Y9}9
+9!:B:g:t:
+<F<m<
+<6=^=
+=N>f>t>
+?$?5?F?
+70e0
+0%1W1|1
+3;3g3
+4*4W4
+5%565<5K5l5
+6>6h6
+678=8H8M8R8W8]8k8s8
+9)9/989E9c9
+:#:):6:>:D:a:f:l:q:v:{:
+;/;5;<;A;N;];e;m;
+;5<;<E<K<T<Y<
+=;=P=
+=G>|>
+?1?7?
+0 0/080A0V0k0x0
+02171_1h1s1z1
+2"2,2<2L2R2]2c2o2
+404<4D4l4p4
+<0@0D0

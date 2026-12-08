@@ -1,0 +1,232 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$Hc@
+$Pd@
+$Be@
+[^_]
+$Ve@
+$Ve@
+$|e@
+[^_]
+[^_]
+$8f@
+$Jf@
+f95X
+$]f@
+$xf@
+$8f@
+Gt+1
+[^_]
+$`g@
+$mg@
+[^_]
+gfff
+gfff
+$@g@
+=@g@
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+$0h@
+$]h@
+$xh@
+$(i@
+$xh@
+$Xi@
+gfffS
+[^_]
+$lj@
+,[^_]
+,[^_]
+,[^_]
+,[^_]
+$ k@
+,[^_]
+$@k@
+$dk@
+$Hl@
+[^_]
+[^_]
+uu;]
+[^_]
+\[^_]
+CH`]@
+CLP]@
+CP@]@
+CT0]@
+[^_]
+$$o@
+$Xo@
+print-bytes
+print-chars
+ignore-initial
+verbose
+bytes
+silent
+quiet
+version
+help
+kKMGTPEZY0
+-b  --print-bytes  Print differing bytes.
+-i SKIP  --ignore-initial=SKIP  Skip the first SKIP bytes of input.
+-i SKIP1:SKIP2  --ignore-initial=SKIP1:SKIP2
+  Skip the first SKIP1 bytes of FILE1 and the first SKIP2 bytes of FILE2.
+-l  --verbose  Output byte numbers and values of all differing bytes.
+-n LIMIT  --bytes=LIMIT  Compare at most LIMIT bytes.
+-s  --quiet  --silent  Output nothing; yield exit status only.
+-v  --version  Output version info.
+--help  Output this help.
+Usage: %s [OPTION]... FILE1 [FILE2 [SKIP1 [SKIP2]]]
+Compare two files byte by byte.
+  %s
+Report bugs to <bug-gnu-utils@gnu.org>.
+Exit status is 0 if inputs are the same, 1 if different, 2 if trouble.
+If a FILE is `-' or missing, read standard input.
+SKIP values may be followed by the following multiplicative suffixes:
+kB 1000, K 1024, MB 1,000,000, M 1,048,576,
+GB 1,000,000,000, G 1,073,741,824, and so on for T, P, E, Z, Y.
+SKIP1 and SKIP2 are the number of bytes to skip in each file.
+diffutils
+/usr/share/locale
+bci:ln:sv
+options -l and -s are incompatible
+Try `%s --help' for more information.
+Torbjorn Granlund
+2.8.7-cvs
+David MacKenzie
+GNU diffutils
+write failed
+invalid --ignore-initial value `%s'
+standard output
+extra operand `%s'
+invalid --bytes value `%s'
+/dev/null
+missing operand after `%s'
+%s %s differ: char %s, line %s
+%s %s differ: byte %s, line %s
+%*s %3o %3o
+%*s %3o %-4s %3o %s
+cmp: EOF on %s
+%s %s differ: byte %s, line %s is %3o %s %3o %s
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+POSIX
+%s (%s) %s
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s.
+Written by %s and %s.
+Written by %s, %s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+%s %s
+Report bugs to <%s>.
+bug-gnu-utils@gnu.org
+%s home page: <http://www.gnu.org/software/%s/>.
+diffutils
+GNU diffutils
+General help using GNU software: <http://www.gnu.org/gethelp/>.
+/usr/src/diffutils/diffutils/lib/xstrtol.c
+0 <= strtol_base && strtol_base <= 36
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+Copyright %s %d Free Software Foundation, Inc.
+Unknown error (%d)
+Value too large for defined data type
+Operation canceled
+memory exhausted
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__assert
+__errno
+__main
+_ctype_
+_exit
+abort
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fcntl
+fflush
+fputs
+free
+fstat
+getenv
+isatty
+lseek
+malloc
+memcpy
+memset
+open
+putc
+raise
+read
+realloc
+setlocale
+setmode
+sprintf
+stat
+strchr
+strcmp
+strdup
+strerror
+strlen
+strncmp
+vsnprintf
+write
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

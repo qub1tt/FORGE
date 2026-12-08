@@ -1,0 +1,182 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$LS@
+$xT@
+$:U@
+$KU@
+$yU@
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+$8V@
+$^V@
+$|V@
+$|V@
+$8V@
+95Xp@
+5Xp@
+$TX@
+[^_]
+$ Y@
+$HY@
+$lY@
+ [^]
+ [^]
+=xp@
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+C,hI@
+C0pI@
+C@,r@
+[^_]
+$T]@
+kernel-name
+sysname
+nodename
+kernel-release
+release
+kernel-version
+machine
+processor
+hardware-platform
+operating-system
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]...
+Print certain system information.  With no OPTION, same as -s.
+  -a, --all                print all information, in the following order,
+                             except omit -p and -i if unknown:
+  -s, --kernel-name        print the kernel name
+  -n, --nodename           print the network node hostname
+  -r, --kernel-release     print the kernel release
+  -v, --kernel-version     print the kernel version
+  -m, --machine            print the machine hardware name
+  -p, --processor          print the processor type or "unknown"
+  -i, --hardware-platform  print the hardware platform or "unknown"
+  -o, --operating-system   print the operating system
+      --help     display this help and exit
+      --version  output version information and exit
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+unknown
+coreutils
+/usr/share/locale
+asnrvmpio
+extra operand %s
+Msys
+David MacKenzie
+5.97
+GNU coreutils
+uname
+cannot get system name
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+literal
+shell
+shell-always
+escape
+locale
+clocale
+Copyright %s %d Free Software Foundation, Inc.
+memory exhausted
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fflush
+fputs
+free
+getenv
+malloc
+memcpy
+memset
+putc
+realloc
+setlocale
+strchr
+strcmp
+strerror
+strlen
+strncmp
+uname
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

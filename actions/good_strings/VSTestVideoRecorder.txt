@@ -1,0 +1,655 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+6bqd
+8eT=
+/mq|
+,,rx
+,0rl
+&*Fr
+,\(R
+,+(U
+z*.s"
+, r9
+*V(G
+*V(G
+*V(G
+*V(G
+*V(G
+*V(G
+*V(G
+lSystem.Resources.ResourceReader, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089#System.Resources.RuntimeResourceSet
+PADPADP
+'Error getting default audio device: {0}
+Microsoft (R) Visual Studio Test Tools Video Recorder Version {0}
+for Microsoft Visual Studio 2012
+Copyright (c) Microsoft Corporation.  All rights reserved. 
+ Error pausing the recording: {0}
+!Error resuming the recording: {0}
+Error starting recorder: {0}
+Error stopping recorder: {0}
+VSTestVideoRecorder [-noaudio] [-novideo] [-bitrate <value>] 
+                    [-framerate <value>] [-duration <value>]
+                    [-outputfilename <value>]
+BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+<Module>
+VSTestVideoRecorder.exe
+IMediaRecorder
+Microsoft.VisualStudio.TestTools.VideoRecorder
+IMediaRecorderEventSink
+Program
+MediaFoundationRecorder
+MediaFoundationRecorderParams
+Microsoft.VisualStudio.TestTools.MediaFoundationRecorder
+RecorderEngineWrapper
+NativeMethods
+Resource
+mscorlib
+System
+Object
+MarshalByRefObject
+IDisposable
+StartMediaRecorder
+StopMediaRecorder
+PauseMediaRecorder
+ResumeMediaRecorder
+MediaRecorderStarted
+MediaRecorderError
+Main
+UnhandledExceptionEventArgs
+CurrentDomain_UnhandledException
+.ctor
+recorderEventUriFormat
+WaitForRecorderStop
+Dispose
+Initialize
+RegisterIpcChannelAndNotifyStart
+System.Runtime.Remoting
+System.Runtime.Remoting.Channels.Ipc
+IpcChannel
+RegisterIpcClientServerChannel
+UnRegisterIpcChannel
+ParseCommandLineParams
+HandleStandAloneMode
+ConsoleCancelEventArgs
+ConsoleCancelKeyPress
+EventArgs
+ParentProcessExited
+InitializeLifetimeService
+MediaFoundationErrorEventCallBack
+recorderParams
+ipcChannel
+System.Threading
+ManualResetEvent
+shutDownEvent
+errorEvent
+System.Runtime.CompilerServices
+IsVolatile
+disposed
+lockNode
+recorderEventSink
+BitRateProperty
+FrameRateProperty
+DurationProperty
+RecordAudioProperty
+get_StandAloneMode
+set_StandAloneMode
+System.Diagnostics
+Process
+get_ParentProcess
+set_ParentProcess
+get_ChannelPortName
+set_ChannelPortName
+get_RecorderEventName
+set_RecorderEventName
+get_RecordVideo
+set_RecordVideo
+get_RecordAudio
+set_RecordAudio
+get_OutputFileName
+set_OutputFileName
+get_BitRate
+set_BitRate
+get_FrameRate
+set_FrameRate
+get_Duration
+set_Duration
+Parse
+Format
+GetConfigSettings
+System.Collections.Generic
+List`1
+SetParameterValue
+SetPropertyValue
+LogMessages
+<StandAloneMode>k__BackingField
+<ParentProcess>k__BackingField
+<ChannelPortName>k__BackingField
+<RecorderEventName>k__BackingField
+<RecordVideo>k__BackingField
+<RecordAudio>k__BackingField
+<OutputFileName>k__BackingField
+<BitRate>k__BackingField
+<FrameRate>k__BackingField
+<Duration>k__BackingField
+StandAloneMode
+ParentProcess
+ChannelPortName
+RecorderEventName
+RecordVideo
+RecordAudio
+OutputFileName
+BitRate
+FrameRate
+Duration
+Action`1
+StartVideoRecorder
+StopVideoRecorder
+PauseVideoRecorder
+ResumeVideoRecorder
+GetDefaultAudioDeviceName
+GetError
+DisposeTimer
+ThrowIfFailed
+Timer
+errorCheckTimer
+timerLock
+dllName
+System.Resources
+ResourceManager
+resourceMan
+System.Globalization
+CultureInfo
+resourceCulture
+get_ResourceManager
+get_Culture
+set_Culture
+get_AudioDeviceError
+get_CopyrightString
+get_PauseError
+get_ResumeError
+get_StartError
+get_StopError
+get_UsageString
+Culture
+AudioDeviceError
+CopyrightString
+PauseError
+ResumeError
+StartError
+StopError
+UsageString
+bitRate
+frameRate
+recordAudio
+recordVideo
+outputFileName
+channelName
+recorder
+hresult
+args
+sender
+eventArgs
+parameters
+value
+message
+ParamArrayAttribute
+property
+logInfo
+callback
+deviceName
+System.Runtime.InteropServices
+OutAttribute
+errorCode
+errorFormat
+MarshalAsAttribute
+UnmanagedType
+InAttribute
+System.Runtime.Versioning
+TargetFrameworkAttribute
+ComVisibleAttribute
+CLSCompliantAttribute
+System.Reflection
+AssemblyTitleAttribute
+AssemblyDescriptionAttribute
+AssemblyDefaultAliasAttribute
+AssemblyCompanyAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+AssemblyVersionAttribute
+AssemblyFileVersionAttribute
+AssemblyInformationalVersionAttribute
+SatelliteContractVersionAttribute
+NeutralResourcesLanguageAttribute
+AssemblyDelaySignAttribute
+AssemblyKeyFileAttribute
+RuntimeCompatibilityAttribute
+InternalsVisibleToAttribute
+DebuggableAttribute
+DebuggingModes
+CompilationRelaxationsAttribute
+VSTestVideoRecorder
+Trace
+TraceInformation
+DateTime
+get_Now
+get_InvariantCulture
+ToString
+String
+IFormatProvider
+AppDomain
+get_CurrentDomain
+UnhandledExceptionEventHandler
+add_UnhandledException
+get_ExceptionObject
+Int32
+Boolean
+IsNullOrWhiteSpace
+TraceWarning
+Exception
+Monitor
+Enter
+EventWaitHandle
+WaitHandle
+Close
+Exit
+WaitAny
+RemotingServices
+ObjRef
+Marshal
+Type
+RuntimeTypeHandle
+GetTypeFromHandle
+Activator
+GetObject
+TraceError
+Environment
+GetCurrentProcess
+get_ProcessName
+get_Ticks
+Int64
+System.Collections
+Hashtable
+set_Item
+System.Security.Principal
+WindowsIdentity
+GetCurrent
+get_Name
+System.Runtime.Remoting.Channels
+BinaryServerFormatterSinkProvider
+System.Runtime.Serialization.Formatters
+TypeFilterLevel
+set_TypeFilterLevel
+BinaryClientFormatterSinkProvider
+IDictionary
+IClientChannelSinkProvider
+IServerChannelSinkProvider
+ChannelServices
+IChannel
+RegisterChannel
+Disconnect
+UnregisterChannel
+set_EnableRaisingEvents
+EventHandler
+add_Exited
+<HandleStandAloneMode>b__2
+unusedParam
+CompilerGeneratedAttribute
+Thread
+Sleep
+ConsoleCancelEventHandler
+Console
+add_CancelKeyPress
+WriteLine
+WaitCallback
+ThreadPool
+QueueUserWorkItem
+StringComparison
+Equals
+TryParse
+GetProcessById
+Assembly
+GetExecutingAssembly
+get_Location
+FileVersionInfo
+GetVersionInfo
+get_CurrentCulture
+get_FileVersion
+System.Configuration
+ConfigurationManager
+System.Collections.Specialized
+NameValueCollection
+get_AppSettings
+get_Item
+IsNullOrEmpty
+UInt32
+op_Equality
+Enumerator
+GetEnumerator
+get_Current
+MoveNext
+TimerCallback
+ArgumentException
+Invoke
+Change
+System.ComponentModel
+Win32Exception
+.cctor
+DllImportAttribute
+Microsoft.VisualStudio.QualityTools.VideoRecorderEngine.dll
+System.CodeDom.Compiler
+GeneratedCodeAttribute
+DebuggerNonUserCodeAttribute
+ReferenceEquals
+get_Assembly
+GetString
+EditorBrowsableAttribute
+EditorBrowsableState
+Microsoft.VisualStudio.TestTools.MediaFoundationRecorder.Resource.resources
+RSA1
+(]b,
+=t]o-
+3System.Resources.Tools.StronglyTypedResourceBuilder
+4.0.0.0
+).NETFramework,Version=v4.0,Profile=Client
+FrameworkDisplayName
++Microsoft Video and Audio recording utility
+Microsoft Corporation
+ Microsoft
+ Visual Studio
+ 2012
+ Microsoft Corporation. All rights reserved.
+11.0.50727.1
+11.0.0.0
+en-US
+%F:\dd\tools\devdiv\FinalPublicKey.snk
+WrapNonExceptionThrows
+hMediaFoundationRecorderTests, PublicKey=002400000480000094000000060200000024000052534131000400000100010007d1fa57c4aed9f0a32e84aa0faefd0de9e8fd6aec8f87fb03766c834c99921eb23be79ad9d5dcc1dd9ad236132102900b723cf980957fc4e177108fc607774f29e8320e92ea05ece4e821c0a5efe8f1645c4c0c93c1ab99285d622caa652c1dfad63d745d6f2de5f17e5eaf0fc4963d261c8a12436518206dc093344d5ad293
+RSDS
+f:\binaries\Intermediate\vset\vstestvideorecorder.csproj_1975570516\objr\x86\VSTestVideoRecorder.pdb
+_CorExeMain
+mscoree.dll
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+>0<0
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+111010203225Z
+130110203225Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+r>}.
+C$dZ
+AeGn7
+k.[0
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+ldr(
+=Em,
+L;>/
+mM7X
+4]Z%
+1QVd
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+120220213647Z
+130520214647Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:C0F4-3086-DEF81%0#
+Microsoft Time-Stamp Service0
+x\Dwa
+Y&E;
+?q0v
+M`;(
+IGvE
+z72k
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+gl\o}
+_Gj:
+ic37?H+
+)e\e
+Io7_r
+&r>e0
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+100831221932Z
+200831222932Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+`  B
+vSl>
+_F1P
+`@V'
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+ycVD
+ED/_
+N=|)H
+`Ge`@N
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+1L0J
+http://microsoft.com0
+%4Cj9u
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+120727023015Z0#
+CK"!
+D@&0
+Lha#+
+N0L0
+l`jW
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+120707001432Z
+131007001432Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+=X?,
+]::H
+*D>8
+M0K0I
+Chttp://www.microsoft.com/pkiops/crl/MicCodSigPCA2011_2011-07-08.crl0a
+U0S0Q
+Ehttp://www.microsoft.com/pkiops/certs/MicCodSigPCA2011_2011-07-08.crt0
+s{B.>[
+A'MP
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20110
+110708205909Z
+260708210909Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+nd5x
+!t%_
+'(8%
+!K>R
+x X,
+S0Q0O
+Ihttp://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^
+R0P0N
+Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0
+3http://www.microsoft.com/pkiops/docs/primarycps.htm0@
+e_.,>
+D=xz#
+*?*kXIc
+QEX82q'
+,: i
+WqVNHE
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2011
+*s0Z
+1L0J
+http://microsoft.com0
+*g0J
+6Z c<
+PlN\<
+Eqnq
+20120727023018.597Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:7D2E-3782-B0F71%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+120109213540Z
+130409214540Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:7D2E-3782-B0F71%0#
+Microsoft Time-Stamp Service0
+E;k+z!-@
+ *Er
+Ahu#
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:7D2E-3782-B0F71%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:B027-C6F8-1D881+0)
+"Microsoft Time Source Master Clock0
+20120727002814Z
+20120728002814Z0t0:
+1,0*0
+1(0&0
+PL7I\F
+bJ~h
+f^YG#2
+jT~[
+-:sB1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+tq^2
+R3jRDK@C
+0:DB

@@ -1,0 +1,206 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$0(@
+[^_]
+[^_]
+[^_]
+,[^_]
+,[^_]
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+[^_]
+ [^]
+ [^]
+[^_]
+[^_]
+[^_]
+t7;]
+[^_]
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+C,hp@
+C0pp@
+[^_]
+ignore-case
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]... FILE1 FILE2
+For each pair of input lines with identical join fields, write a line to
+standard output.  The default join field is the first, delimited
+by whitespace.  When FILE1 or FILE2 (not both) is -, read standard input.
+  -a FILENUM        print unpairable lines coming from file FILENUM, where
+                      FILENUM is 1 or 2, corresponding to FILE1 or FILE2
+  -e EMPTY          replace missing input fields with EMPTY
+  -i, --ignore-case ignore differences in case when comparing fields
+  -j FIELD          equivalent to `-1 FIELD -2 FIELD'
+  -o FORMAT         obey FORMAT while constructing output line
+  -t CHAR           use CHAR as input and output field separator
+  -v FILENUM        like -a FILENUM, but suppress joined output lines
+  -1 FIELD          join on this FIELD of file 1
+  -2 FIELD          join on this FIELD of file 2
+      --help     display this help and exit
+      --version  output version information and exit
+Unless -t CHAR is given, leading blanks separate fields and are ignored,
+else fields are separated by CHAR.  Any FIELD is a field number counted
+from 1.  FORMAT is one or more comma or blank separated specifications,
+each being `FILENUM.FIELD' or `0'.  Default FORMAT outputs the join field,
+the remaining fields from FILE1, the remaining fields from FILE2, all
+separated by CHAR.
+Important: FILE1 and FILE2 must be sorted on the join fields.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+read error
+invalid file number in field spec: %s
+invalid field specifier: %s
+invalid field number: %s
+value %s is so large that it is not representable
+extra operand %s
+incompatible join fields %lu, %lu
+/usr/src/coreutils/coreutils-5.97/src/join.c
+file == 0 || file == 1 || file == 2
+file != 0 || field == 0
+/usr/share/locale
+coreutils
+-a:e:i1:2:j:o:t:v:
+incompatible tabs
+conflicting empty-field replacement strings
+empty tab
+missing operand
+multi-character tab %s
+missing operand after %s
+Mike Haertel
+5.97
+GNU coreutils
+join
+both files cannot be standard input
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+POSIX
+/usr/src/coreutils/coreutils-5.97/lib/xstrtol.c
+0 <= strtol_base && strtol_base <= 36
+string comparison failed
+Set LC_ALL='C' to work around the problem.
+The strings compared were %s and %s.
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+memory exhausted
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__assert
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fcntl
+fdopen
+fflush
+fileno
+fopen
+fputs
+free
+fwrite
+getc
+getenv
+malloc
+memchr
+memcpy
+memset
+putc
+realloc
+setlocale
+strchr
+strcmp
+strcoll
+strdup
+strerror
+strlen
+strncmp
+strpbrk
+strtoul
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

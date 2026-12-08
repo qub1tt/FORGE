@@ -1,0 +1,162 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$T@@
+$<B@
+$@B@
+[^_]
+$LC@
+$(D@
+$HD@
+$dD@
+${D@
+ [^]
+ [^]
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+5(a@
+=$a@
+5@a@
+=<a@
+95`a@
+5`a@
+5ta@
+%`q@
+%Xq@
+%dq@
+%Tq@
+%hq@
+%\q@
+CHP3@
+CL@3@
+CP03@
+CT 3@
+C$xa@
+CD +@
+%<q@
+% q@
+%$q@
+%Hq@
+%@q@
+%4q@
+%Dq@
+%,q@
+%0q@
+%8q@
+%(q@
+[^_]
+$@H@
+$tH@
+%Lq@
+%xq@
+%|q@
+%tq@
+Usage: %s [ignored command line arguments]
+  or:  %s OPTION
+Exit with a status code indicating failure.
+      --help     display this help and exit
+      --version  output version information and exit
+NOTE: your shell may have its own version of %s, which usually supersedes
+the version described here.  Please refer to your shell's documentation
+for details about the options it supports.
+false
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+coreutils
+/usr/share/locale
+--help
+--version
+Jim Meyering
+5.97
+GNU coreutils
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+memory exhausted
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fflush
+fputs
+free
+malloc
+memcpy
+memset
+putc
+realloc
+setlocale
+strcmp
+strerror
+strlen
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

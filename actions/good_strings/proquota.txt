@@ -1,0 +1,442 @@
+!This program cannot be run in DOS mode.
+,KL[,
+,KLY,
+,KLZ,
+,KLG,
+,KL_,
+,KLE,
+,KLX,
+,Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+t+L+
+f99t
+L$ SUVWH
+(_^][
+D$PL
+t$fD9
+L$8L
+D$0I
+D$PD
+t$fE9
+T$0L
+D$(L
+L$ D
+t"fD9
+L$8I
+D$0L
+D$(L
+L$ D
+t$fE9
+T$@H
+D$(L
+L$ E
+\$0H
+t$8H
+D$ A
+D$ A
+WATAUAVAWH
+D$`H
+|$hL
+D$8H
+|$0H
+|$(H
+D$`H
+D$ E
+D$`E3
+D$xH
+|$XL
+|$PH
+|$HH
+|$ E3
+t$`D
+A_A^A]A\_
+@SVWH
+L$HH
+D$0L
+D$(L
+x UATAUAVAWH
+L$XI
+D$(D
+D$HH
+L$(H
+L$ A
+D$PH
+L$(H
+D$03
+D$@A
+D$ H
+t$8L
+D$XH
+|$0H;
+T$`9|$<t
+|$0H;
+|$0A
+|$0H
+D$PH
+\$8H
+L$@H
+@SVWH
+D$pH
+D$8H
+D$`H
+|$0H
+D$hH
+D$h@88u
+D$`f
+|$0H
+D$(H
+|$ A
+@_^[
+l$ VWAWH
+D$XE3
+D$(L
+L$`H
+l$ H
+L$XL
+L$`H
+L$XE3
+L$(H
+\$PH
+l$hH
+0A__^
+@USWAVAWH
+D$ H
+D$(D
+D$ E3
+D$(L
+u0E3
+D$ H
+D$(L
+u0E3
+D$ H
+D$(L
+u0E3
+D$ H
+D$(L
+u0E3
+D$ H
+0A_A^_[]
+@USVWH
+D$PL
+D$0H
+D$hL
+T$4H
+D$XH
+T$0L
+D$HH
+D$ H
+;D$4
+T$0L
+|$ A
+|$ A
+D$h3
+|$ A
+D$hH
+L$@H
+T$4H
+D$<H
+\$8H
+L9L$@
+D$ A
+\$8L
+t$`L
+T$PH
+L$pH
+DL$P
+L$@H
+L$@L
+D$tE3
+t$`H
+L$HH
+D$XfD
+D$HH
+_^[]
+UWAVH
+VUUU
+\$pI
+A^_]
+x UH
+SffD;
+T$hH
+kL$p
+gfffA
+L$0E3
+L$pL
+L$0+
+L$8D
+M H3
+x UAVAWH
+fD9}
+L9=]L
+|$ L
+D$<E3
+|$8H
+A_A^]
+\$ UVWATAUAVAWH
+|$0A
+fD9?
+g\fD9'unA
+D$@I
+fD9?u
+D$03
+D$@I
+A_A^A]A\_^]
+\$ H
+UVWATAUAVAWH
+ePE3
+D$ H
+D$(L
+MHE3
+d$ I
+D$(L
+MHE3
+t$ I
+fE9&u6H
+D$ H
+D$(L
+MHE3
+d$ I
+D$(L
+MHE3
+|$ I
+fD9'u6H
+fD9"t
+fD9 t
+fD9!t
+f9Ds
+0A_A^A]A\_^]
+fA9;t
+fD9I
+WATAUAVAWH
+D$0A
+L$0L+
+D$ A
+fD9.
+fD9/
+T$ H
+fD9)t
+D$0H
+tofD9(t
+D$0H
+ZfD9(t
+fD9/
+fD9/
+A_A^A]A\_
+D$0I;
+D$0H
+; ws
+\$(H
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+%lkCV
+RSDS{
+proquota.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+TraceMessage
+GetTraceEnableFlags
+RegQueryValueExW
+GetTraceLoggerHandle
+GetAce
+GetSecurityInfo
+UnregisterTraceGuids
+SetSecurityInfo
+RegOpenKeyExW
+GetTraceEnableLevel
+RegCloseKey
+RegisterTraceGuidsW
+ADVAPI32.dll
+GetEnvironmentVariableW
+FindFirstFileW
+FindFirstChangeNotificationW
+GetCurrentProcess
+WaitForSingleObject
+FindCloseChangeNotification
+SetEvent
+CompareStringOrdinal
+InitializeCriticalSectionAndSpinCount
+Sleep
+LeaveCriticalSection
+CompareStringW
+ExitThread
+SetThreadPriority
+GetLastError
+SetLastError
+EnterCriticalSection
+FindClose
+LocalAlloc
+CreateEventW
+FindNextChangeNotification
+WaitForMultipleObjects
+HeapSetInformation
+FindNextFileW
+OpenEventW
+SetProcessShutdownParameters
+CloseHandle
+LocalFree
+ResumeThread
+ExpandEnvironmentStringsW
+CreateThread
+GetTickCount64
+KERNEL32.dll
+DispatchMessageW
+DefWindowProcW
+DestroyIcon
+SendMessageW
+SetDlgItemTextW
+GetSystemMetrics
+RegisterClassW
+MessageBoxW
+CreateWindowExW
+IsDlgButtonChecked
+LoadStringW
+CheckDlgButton
+ShutdownBlockReasonDestroy
+SetWindowPos
+GetDesktopWindow
+SendDlgItemMessageW
+EndDialog
+GetDlgItem
+GetWindowLongW
+LoadIconW
+TranslateMessage
+GetClientRect
+ShutdownBlockReasonCreate
+GetParent
+DialogBoxParamW
+SetForegroundWindow
+KillTimer
+PostMessageW
+LoadImageW
+PostQuitMessage
+GetMessageW
+GetWindowRect
+SetTimer
+USER32.dll
+_vsnwprintf
+_XcptFilter
+_amsg_exit
+__getmainargs
+__set_app_type
+exit
+_exit
+_cexit
+_ismbblead
+__setusermatherr
+_initterm
+__C_specific_handler
+_acmdln
+_fmode
+_commode
+msvcrt.dll
+?terminate@@YAXXZ
+Shell_NotifyIconW
+SHGetFileInfoW
+SHELL32.dll
+RegisterGPNotification
+UnregisterGPNotification
+GetStartupInfoW
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+TerminateProcess
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+LocalReAlloc
+USERENV.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-rtlsupport-l1-2-0.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+api-ms-win-core-libraryloader-l1-2-0.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+api-ms-win-core-heap-l2-1-0.dll
+COMCTL32.dll
+CoInitialize
+ole32.dll
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    version="5.1.0.0"
+    processorArchitecture="amd64"
+    name="Microsoft.Windows.Profile.ProQuota"
+    type="win32"
+<description>Profile quota management</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="false"
+            />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+wwwww
+wwwww
+ww7wqy
+wwwwwwww
+wwwwwwwwzww
+wwwwwwwwwwww
+wwwwwwwwwwwwwp
+3333
+ZQG"
+ZZO]t$7

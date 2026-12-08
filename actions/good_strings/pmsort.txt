@@ -1,0 +1,39 @@
+CC&8
+u3SQR
+F+6{
+I,"t
+"<\u
+ub&9W
+&)7P&
+!r$RP
+XVW3
+ur+~
+Borland C++ - Copyright 1991 Borland Intl.
+Divide error
+Abnormal program termination
+PMSort: Create address book key-sort file for PMail 3.0
+Pegasus Mail System, Copyright (c) 1993, David Harris,
+All Rights Reserved.
+   Usage:  PMSort <addressbook_file>
+   Use PMSORT to create static index files sorted by
+   key for very large address books which DO NOT CHANGE.
+   The invariance is important, because PMail will use
+   the key index file but will not maintain it.
+.PM!
+   Error: address book '%s' not found.
+   Error: failure opening file '%s'.
+.PM1
+   Note: Overwriting existing key index...
+   Error: failure creating file '%s'.
+   Copying...
+   Error reading from input file.
+   Error writing to key file.
+   Sorting...
+   Error during sort operation (disk space on TMP drive?).
+   Done.
+TEMP
+%04x%04x.$$$
+),(((((),(((
+*(((
+(null)
+print scanf : floating point formats not linked

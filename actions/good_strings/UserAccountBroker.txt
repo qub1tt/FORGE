@@ -1,0 +1,533 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.imrsiv
+.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+x ATAUAVH
+\$@H
+l$HH
+t$PH
+|$XH
+ A^A]A\
+VWAVH
+t$`I
+D$PH
+L$PH
+|$PH
+|$PH
+t$PI
+\$@H
+l$HH
+ A^_^
+WATAUAVAWH
+L9(t
+svL9(u
+$H9PHuAH
+l$XH
+t$`H
+ A_A^A]A\_
+x AVH
+l$PH
+l$XH
+\$0H
+l$8H
+t$@H
+|$HH
+WAVAWH
+\$@H
+l$HH
+t$PH
+ A_A^_
+x AVH
+D$PH
+l$8H
+t$@H
+|$HH
+|$ UAUAVH
+l$(H
+l$(L
+E D;
+l$(L
+t$ H
+D$ A
+xVE3
+D$ A
+A^A]]
+\$ UVWATAUAVAWH
+D$ 3
+t$(H
+0A_A^A]A\_^]
+UVWATAUAVAWH
+D$ 3
+0A_A^A]A\_^]
+\$0H
+|$ AVH
+\$@H
+D$@L
+D$ H
+L$@3
+L$@H
+t$@M
+\$@I
+\$HH
+t$PH
+|$XH
+\$0H
+p AWH
+|$`3
+9\$hv:
+;t$hr
+\$@H
+|$PL
+t$XH
+L$ E3
+\$`H
+\$0H
+l$8H
+t$@H
+092u)
+t$8H
+t$8H
+\$0H
+t$8H
+x AUAVAWH
+D9L$`vHL
+;|$`r
+D$`M
+\$@H
+t$PH
+|$XH
+ A_A^A]
+t$8H
+\$0H
+\$0H
+\$0H
+\$0H
+t$8H
+x AVH
+\$ H
+t$PH
+l$HH
+|$XH
+SUVWATAUAVAWH
+\$0H
+L$0L
+L$0H
+d$(L
+H9H@u
+t$ M
+HA_A^A]A\_^][
+H WATAUAVAWH
+fD9,Au
+L9/t
+H H;
+\$PH
+t$`H
+ A_A^A]A\_
+VWAVH
+\$HH
+|$HH
+\$@H
+l$PH
+ A^_^
+t$8H
+|$@H
+89:u!
+t$8H
+\$0H
+l$ VWAVH
+D$`H
+T$4H
+L$`H3
+\$pI
+A^_^
+t$8H
+\$@H
+t$@H
+t$8H
+ATAVAWH
+|$ H
+\$0A
+D$$I;
+D$$H
+L$ f
+: wxfD9:t
+D$ H
+A_A^A\
+D$8H
+D$8H
+D$@L
+D$@H
+T$8H
+T$8H
+T$@H
+\$0H
+D$PH
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+\$0H
+\$0H
+sp~!N
+RSDSo#;C
+UserAccountBroker.pdb
+GCTL
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.imrsiv
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+minATL$__a
+minATL$__f
+minATL$__m
+minATL$__z
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+EncodePointer
+UnregisterWait
+SetEvent
+ReleaseSRWLockExclusive
+AcquireSRWLockExclusive
+OpenProcess
+ReleaseSRWLockShared
+GetLastError
+GetProcessId
+RegisterWaitForSingleObject
+CreateEventW
+DecodePointer
+AcquireSRWLockShared
+OpenEventW
+GetCurrentThreadId
+CloseHandle
+GetCurrentProcessId
+KERNEL32.dll
+DispatchMessageW
+GetWindowThreadProcessId
+PostThreadMessageW
+TranslateMessage
+GetMessageW
+USER32.dll
+_vsnwprintf
+_purecall
+_set_errno
+_get_errno
+free
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_wcmdln
+_fmode
+_commode
+_lock
+_unlock
+__dllonexit
+_onexit
+msvcrt.dll
+__CxxFrameHandler3
+?terminate@@YAXXZ
+CoCreateInstance
+WindowsIsStringEmpty
+CoUninitialize
+CoTaskMemRealloc
+WindowsDeleteString
+CoAddRefServerProcess
+RoRevokeActivationFactories
+RoOriginateErrorW
+RoOriginateError
+RoInitialize
+CoWaitForMultipleHandles
+CoReleaseServerProcess
+WindowsStringHasEmbeddedNull
+CoTaskMemFree
+CoTaskMemAlloc
+RoRegisterActivationFactories
+RoUninitialize
+CoInitializeEx
+CoRevokeClassObject
+CoRegisterClassObject
+WindowsCreateString
+WindowsGetStringRawBuffer
+CoResumeClassObjects
+Sleep
+GetStartupInfoW
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetSystemTimeAsFileTime
+GetTickCount
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+CoGetCallContext
+api-ms-win-core-com-l1-1-1.dll
+api-ms-win-core-winrt-string-l1-1-0.dll
+api-ms-win-core-winrt-l1-1-0.dll
+api-ms-win-core-winrt-error-l1-1-1.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+api-ms-win-core-libraryloader-l1-2-0.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+api-ms-win-core-rtlsupport-l1-2-0.dll
+SHLWAPI.dll
+malloc
+_callnewh
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    name="Microsoft.Windows.Shell.UserAccountBroker"
+    processorArchitecture="amd64"
+    version="5.1.0.0"
+    type="win32"/>
+<description>Windows Shell</description>
+<dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type="win32"
+            name="Microsoft.Windows.Common-Controls"
+            version="6.0.0.0"
+            processorArchitecture="*"
+            publicKeyToken="6595b64144ccf1df"
+            language="*"
+        />
+    </dependentAssembly>
+</dependency>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+<application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+        <dpiAware  xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware>
+    </windowsSettings>
+</application>
+</assembly>
+OkiV#^d
+yIEku
+F<X~
+qP(OJ
+YBfXs
+/S)e
+R:HG
+,bZ|-
+jZ~w
+Washington1
+Redmond1
+Microsoft Corporation1.0,
+%Microsoft Windows Production PCA 20110
+140701203201Z
+151001203201Z0p1
+Washington1
+Redmond1
+Microsoft Corporation1
+Microsoft Windows0
+Rb12
+HGC;
+tK6WT
+F0D1
+MOPR1301
+*31612+3d1bb16c-fc3b-4af0-ad06-16490ddfd2550
+M0K0I
+Chttp://www.microsoft.com/pkiops/crl/MicWinProPCA2011_2011-10-19.crl0a
+U0S0Q
+Ehttp://www.microsoft.com/pkiops/certs/MicWinProPCA2011_2011-10-19.crt0
+iv%x
+pvVb
+Nu~,c
+s^E.
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+111019184142Z
+261019185142Z0
+Washington1
+Redmond1
+Microsoft Corporation1.0,
+%Microsoft Windows Production PCA 20110
+-|by
+;S5|
+%(\6
+sD]}
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+8.Ek
+@26v
+TlP0X
+R!s4Z
+s9_>
+Washington1
+Redmond1
+Microsoft Corporation1.0,
+%Microsoft Windows Production PCA 2011
+ ]w#
+3!7;BQ~
+1L0J
+ http://www.microsoft.com/windows0
+IA0^
+UKDFsO
+GTI/
++^R}s:'
+=P\6&
+$=[K
+F\S]T
+20150710051151.506Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:BBEC-30CA-2DBE1%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+150320173228Z
+160620173228Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:BBEC-30CA-2DBE1%0#
+Microsoft Time-Stamp Service0
+BE5Tp
+oPCUh
+%4@Ca
+z(r&g
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+*]Y9
+cBHb}I
+N;>F
+n>zsD
+ce_R
+Yia56*
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:BBEC-30CA-2DBE1%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:57F6-C1E0-554C1+0)
+"Microsoft Time Source Master Clock0
+20150710002638Z
+20150711002638Z0w0=
+1/0-0
+1(0&0
+rv5@
+<`aXV
+Gg6?
+g/<F0
+}Uu+
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+4a+8
+;v^T#
+z*Bty:
+.F=G

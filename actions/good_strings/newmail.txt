@@ -1,0 +1,56 @@
+aC&8
+X!YY
+p!YH
+PRPR
+u/SQR
+ ;6N
+[[XP3
+SPQP
+[]_^
+I,"t
+"<\u
+!r.RP
+td9}
+t$Ot!
+tx#>D
+YY^]
+PRPRPRPRPRPRPR
+GF;v
+PRPRPR
+?\u^
+PRPRPRPR
+PRPRPRPR
+PRPR
+Borland C++ - Copyright 1991 Borland Intl.
+Null pointer assignment
+Divide error
+Abnormal program termination
+PEGASUS_MAIL
+Pegasus Mail v3.1 (R0), Copyright (c) 1990-94, David Harris.
+  Newmail: Network absent - cannot continue.
+\\%s\SYS\MAIL\%lX\*%s
+.CNM
+\\%s\SYS\MAIL\%lX\%s
+\\%s\SYS\MAIL\%lX\CNMAIL.PRO
+\\%s\SYS\MAIL\%lX\PMAIL.INI
+MHS mailbox name
+MHS Application directory
+PMAIL
+PCMV
+%s\MHS\MAIL\USERS\%s\%s\*.
+%sMHS\MAIL\USERS\%s\%s\*.
+\\%s\SYS\MHS\MAIL\USERS\%s\%s\*.
+  %s
+  Bad option - usage:  newmail [/quiet] | USERNAME
+  Unknown user %s
+  %s on %s: %d new or unread mail message%s.
+         !!!!!                  
+@@@@@@@@@@@@@@@
+@@@@@@@
+@@@@@@
+@@@@ 
+),(((((),(((
+*(((
+.$$$
+(null)
+print scanf : floating point formats not linked

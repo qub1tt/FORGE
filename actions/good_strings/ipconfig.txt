@@ -1,0 +1,559 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+UVWH
+\$PH
+/f9:t*H
+f9>t
+f9:@
+\$HH
+ _^]
+l$ VWATAVAWH
+D$p3
+!t$ L
+T$ H
+L$pH3
+A_A^A\_^
+UVWAVAWH
+D$p3
+!t$ L
+T$ H
+9D$ u
+L$pH3
+A_A^_^]
+l$ VWATAVAWH
+D$p3
+!|$ L
+T$0A
+!D$ L
+D$ E3
+T$03
+T$ 3
+D$ H
+T$03
+L$pH3
+A_A^A\_^
+L$2A
+l$03
+D$0D
+T$0I
+T$0H
+\$ UVWATAUAVAWH
+l$@L
+l$HH
+l$0H
+D$2L
+D$:L
+D$>H
+fE9,Gu
+T$0H
+f9t$0
+\$0H
+T$8D
+L$0fD
+L$@D
+fE9,Gu
+D$(H
+|$ D
+A_A^A]A\_^]
+p WH
+D$ A
+\$@H
+t$XH
+UVWAVAWH
+!|$@E2
+ug!D$8D
+T$@A
+A_A^_^]
+l$ VWAVH
+D$p3
+!t$ @2
+T$ H
+L$pH3
+A^_^
+l$ VWATAVAWH
+D$p3
+!\$ L
+T$0A
+D$ H
+T$03
+T$ 3
+D$ H
+T$03
+L$pH3
+A_A^A\_^
+L$2A
+l$03
+D$0D
+T$0I
+T$0H
+@USVWATAVAWH
+fD9$Fu
+fD9$Fu
+D$(H
+t$ E3
+fF9$Fu
+A_A^A\_^[]
+UVWH
+D$@H
+l$0E3
+D$@L
+D$@D
+\$0E3
+\$@H
+D$HH
+T$8H
+\$(E3
+\$(f
+D$8H
+L$HH3
+\$pH
+L$ SUVWH
+(_^][
+UWAVH
+L$PL
+|$PD
+L$xL
+D$xH
+D$8H
+D$PH
+D$0H
+D$(H
+A^_]
+|$XD
+L$XH
+D$0H
+|$0D
+D$XH
+D$(H
+D$0H
+t$ WH
+l$ L
+L$PL
+D$PH
+|$ UAVAWH
+L$@D
+t$@D
+L$hL
+t$hA
+L$@H
+D$hH
+D$(H
+L$(H
+D$ L
+MpH3
+A_A^]
+D$PH
+D$0E3
+D$ A
+i=*#
+9=+#
+L$8L
+\$0H
+L$PH3
+\$0H
+\$83
+t$@H
+L$ E3
+!D$PL
+L$`H
+D$8E3
+x UATAUAVAWH
+BdE3
+D9oht
+AwdA
+L8PH
+L$pH
+;_Xr
+d$pA
+D$@A
+D$@H
+t8HcF(H
+D$XL
+D$pA
+D$PH
+L$H+F,Hi
+H)\$HH
+L$HHi
+H)\$HH
+D$@A
+D$@H
+D$pH
+t$PH
+L$HE
+L$HH
+D$PH
+D$(L
+L$XH
+T$`D
+t$PH
+L$HE
+L$HH
+D$PH
+D$(L
+L$XH
+D$@A
+D$@A
+D$pH
+D$@A
+D$@H
+H;_0u
+D$pH
+D$@A
+D$@H
+D$pH
+G\@A
+A_A^A]A\]
+p UH
+D$0H
+T$@D
+t$@A
+t$@A
+T$03
+T$0H
+D$@D
+D$@H
+WATAVH
+D$`H
+\$@H
+l$HH
+t$PH
+ A^A\_
+D$@E3
+D$ 3
+\$HH
+t$PH
+UVWH
+D$XL
+D$0X
+D$(A
+p_^]
+UVWATAUAVAWH
+L$XE3
+9t$P
+T$pH
+T$pH
+T$@H
+H9t$@u}H
+T$@H
+u;H9t$@u4H
+D$XH
+t$pL
+|$xL
+t$@H
+t$PD+
+T$`H
+D$PL
+L$@H
+D$ H
+|$0H
+|$(E3
+T$@H
+|$xL
+t$pH
+|$@H
+t$PM
+D$HH
+|$@H
+|$@H
+\$@H
+\$@L
+t$@H
+|$@H
+0L9u
+t$@H
+|$@H
+qL9u
+t$@H
+\$@H
+NL9u
+t$@H
+\$@L
+L$HD8t$It
+T$@H
+\$0H
+t$8H
+OsaH
+\$@H
+l$ VWATAVAWH
+T$PH
+T$PH
+H!t$8A
+H!t$0M
+!t$(3
+H!t$ A
+\$(3
+A_A^A\_^
+K SH
+T$@H
+D$PD
+\$HH
+\$@D
+D$PH
+\$HE3
+\$@D
+\$8A
+` AVH
+D$ I;
+D$ H
+\$@H
+t$HH
+|$PL
+d$XH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+DhcpIsEnabled
+NULL
+ZERO
+CNAME
+HINFO
+MINFO
+AFSDB
+ISDN
+NSAP
+NSAPPTR
+GPOS
+AAAA
+NIMLOC
+ATMA
+NAPTR
+CERT
+DNAME
+SINK
+RRSIG
+NSEC
+DNSKEY
+DHCID
+NSEC3
+NSEC3PARAM
+TLSA
+TKEY
+TSIG
+WINS
+WINSR
+UINFO
+UNSPEC
+WINS-R
+NBSTAT
+ADDRS
+IXFR
+AXFR
+MAILB
+MAILA
+RSDS
+ipconfig.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+toupper
+_vsnwprintf
+setlocale
+exit
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_fmode
+_commode
+msvcrt.dll
+?terminate@@YAXXZ
+FreeLibrary
+LoadLibraryExW
+GetProcAddress
+ConvertInterfaceLuidToNameW
+LocalAlloc
+LocalFree
+ConvertInterfaceLuidToGuid
+ConvertGuidToStringW
+RegQueryValueExW
+RegOpenKeyExW
+RegSetValueExW
+RegCloseKey
+GetSystemTimeAsFileTime
+GetAdaptersAddresses
+FormatMessageW
+InetNtopW
+FileTimeToLocalFileTime
+FileTimeToSystemTime
+GetDateFormatW
+GetLastError
+GetTimeFormatW
+DnsFlushResolverCache
+DnsResolverOp
+DnsQuery_W
+DnsFree
+DnsGetCacheDataTable
+ConvertInterfaceIndexToLuid
+ConvertLengthToIpv4Mask
+HeapAlloc
+GetProcessHeap
+HeapFree
+GetComputerNameExW
+GetNetworkParams
+DnsQueryConfigAllocEx
+MultiByteToWideChar
+DnsFreeConfigStructure
+GetFileType
+GetConsoleMode
+CompareStringW
+GetCurrentThreadCompartmentId
+SetCurrentThreadCompartmentId
+HeapSetInformation
+SetThreadUILanguage
+Sleep
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetTickCount
+GetEnvironmentVariableW
+WideCharToMultiByte
+api-ms-win-core-libraryloader-l1-2-0.dll
+IPHLPAPI.DLL
+api-ms-win-core-heap-l2-1-0.dll
+api-ms-win-core-registry-l1-1-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+api-ms-win-core-localization-l1-2-1.dll
+WS2_32.dll
+api-ms-win-core-file-l1-2-1.dll
+api-ms-win-core-timezone-l1-1-0.dll
+api-ms-win-core-datetime-l1-1-1.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+DNSAPI.dll
+api-ms-win-core-heap-l1-2-0.dll
+api-ms-win-core-string-l1-1-0.dll
+api-ms-win-core-console-l1-1-0.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-rtlsupport-l1-2-0.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-processenvironment-l1-2-0.dll
+DhcpAcquireParameters
+DhcpReleaseParameters
+DhcpEnumClasses
+DhcpHandlePnPEvent
+NsiSetAllParameters
+Dhcpv6IsEnabled
+Dhcpv6AcquireParameters
+Dhcpv6ReleaseParameters
+Dhcpv6GetUserClasses
+Dhcpv6SetUserClass
+NsiGetAllParameters
+NsiAllocateAndGetTable
+NsiFreeTable
+dhcpcsvc.DLL
+NSI.dll
+dhcpcsvc6.DLL
+RtlStringFromGUID
+RtlFreeUnicodeString
+RtlIpv4AddressToStringExW
+RtlIpv6AddressToStringExW
+RtlIpv6AddressToStringW
+ntdll.dll
+__iob_func
+wcschr
+_wcsicmp
+fwprintf
+fgetpos
+fflush
+_fileno
+_setmode
+_get_osfhandle
+_write
+AllocateAndInitializeSid
+FreeSid
+CheckTokenMembership
+api-ms-win-security-base-l1-2-0.dll
+memcpy
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1"
+ manifestVersion="1.0"> 
+  <assemblyIdentity version="5.1.0.0"
+     processorArchitecture="amd64"
+     name="Microsoft.Windows.Net.ipconfig"
+     type="win32"/> 
+  <description>ipconfig - ipconfig command line tool.</description> 
+  <!-- Identify the application security requirements. -->
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel
+          level="asInvoker"
+          uiAccess="false"/>
+        </requestedPrivileges>
+       </security>
+  </trustInfo>
+</assembly>

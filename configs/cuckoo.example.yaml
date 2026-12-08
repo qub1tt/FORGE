@@ -1,0 +1,20 @@
+# Copy to configs/cuckoo.yaml and fill in your own hosts and tokens.
+# behavior_checker.py sends the five runs of the raw sample and four runs of the
+# modified sample to all hosts but the last one (round-robin), and one run of the
+# modified sample to the last host, which is also the fallback when another host fails.
+# At least two hosts are therefore required; the paper uses ten.
+behavior_checker:
+  cuckoo_hosts:
+    - "10.0.0.2:8090"
+    - "10.0.0.3:8090"
+    - "10.0.0.4:8090"
+    - "10.0.0.5:8090"
+    - "10.0.0.6:8090"
+    - "10.0.0.7:8090"
+    - "10.0.0.8:8090"
+    - "10.0.0.9:8090"
+    - "10.0.0.10:8090"
+    - "10.0.0.1:8090"
+  cuckoo_api_tokens:
+    default: "REPLACE_WITH_CUCKOO_API_TOKEN"
+    # "10.0.0.2:8090": "token of this host, if it differs from the default"

@@ -1,0 +1,492 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.rsrc
+@.reloc
+%(A@
+%DA@
+D$DPj
+D$(P
+5lB@
+D$<P
+D$Dh
+5@B@
+D$$P
+[_^]
+Qh|p@
+5|p@
+h|p@
+5|p@
+Qhtp@
+5tp@
+htp@
+5tp@
+54B@
+D$8Pj
+xSUV
+5$B@
+h|M@
+=pA@
+5xA@
+D$0SP
+D$(j
+D$`SP
+_^][
+5lA@
+_^][
+h|M@
+5|A@
+ExPh
+ExPh
+h$N@
+h0N@
+h<N@
+hHN@
+ExPh
+Ml9M@~S
+E8WP
+5tp@
+54B@
+U@+Ul
+9u@~0
++MdQj
+;u@|
+}hWj
+5hA@
+h$P@
+h<P@
+}`Wj
+5|t@
+ELVS
+hDP@
+5hA@
+hLP@
+E8WP
+5hA@
+hdP@
+]ph|P@
+EPjD
+EPVP
+h(Q@
+hPQ@
+hxQ@
+5(A@
+j=Q+
+<'tu
+FpPQ
+CnSP
+PPPPPPPh
+t$,j
+Ph$U@
+%,B@
+%tA@
+=<t@
+h47@
+h1:@
+$\t@
+5dt@
+hPt@
+hLt@
+hHt@
+5Dt@
+=Xt@
+=Xt@
+=Dt@
+8csm
+_^[]
+Y_^[
+Y_^[
+5(@@
+VVVVV
+%x@@
+%t@@
+Y__^[
+%h@@
+%d@@
+%`@@
+%\@@
+%T@@
+%L@@
+%H@@
+%D@@
+%4@@
+%8@@
+%HA@
+_SERVER
+title
+interactive
+process-begin
+no-chdir
+php-ini
+define
+process-end
+profile-info
+process-file
+file
+help
+info
+syntax-check
+modules
+no-php-ini
+no-header
+process-code
+hide-args
+syntax-highlight
+syntax-highlighting
+server
+docroot
+strip
+usage
+version
+zend-extension
+rfunction
+rclass
+rextension
+rzendextension
+rextinfo
+PHP_SELF
+SCRIPT_NAME
+SCRIPT_FILENAME
+PATH_TRANSLATED
+DOCUMENT_ROOT
+report_zend_debug
+display_errors
+Command Line Interface
+extension_filename
+cli_set_process_title
+cli_get_process_title
+Usage: %s [options] [-f] <file> [--] [args...]
+   %s [options] -r <code> [--] [args...]
+   %s [options] [-B <begin_code>] -R <code> [-E <end_code>] [--] [args...]
+   %s [options] [-B <begin_code>] -F <file> [-E <end_code>] [--] [args...]
+   %s [options] -S <addr>:<port> [-t docroot]
+   %s [options] -- [args...]
+   %s [options] -a
+  -a               Run interactively
+  -c <path>|<file> Look for php.ini file in this directory
+  -n               No php.ini file will be used
+  -d foo[=bar]     Define INI entry foo with value 'bar'
+  -e               Generate extended information for debugger/profiler
+  -f <file>        Parse and execute <file>.
+  -h               This help
+  -i               PHP information
+  -l               Syntax check only (lint)
+  -m               Show compiled in modules
+  -r <code>        Run PHP <code> without using script tags <?..?>
+  -B <begin_code>  Run PHP <begin_code> before processing input lines
+  -R <code>        Run PHP <code> for every input line
+  -F <file>        Parse and execute <file> for every input line
+  -E <end_code>    Run PHP <end_code> after processing all input lines
+  -H               Hide any passed arguments from external tools.
+  -S <addr>:<port> Run with built-in web server.
+  -t <docroot>     Specify document root <docroot> for built-in web server.
+  -s               Output HTML syntax highlighted source.
+  -v               Version number
+  -w               Output source with stripped comments and whitespace.
+  -z <file>        Load Zend extension <file>.
+  args...          Arguments passed to script. Use -- args when first argument
+                   starts with - or script is read from stdin
+  --ini            Show configuration file names
+  --rf <name>      Show information about function <name>.
+  --rc <name>      Show information about class <name>.
+  --re <name>      Show information about extension <name>.
+  --rz <name>      Show information about Zend extension <name>.
+  --ri <name>      Show configuration for extension <name>.
+php://stdin
+php://stdout
+php://stderr
+STDIN
+STDOUT
+STDERR
+Either execute direct code, process stdin or use a file.
+Could not open input file: %s
+19:48:24
+Jan 18 2017
+5.6.30
+PHP %s (%s) (built: %s %s) %s
+Copyright (c) 1997-2016 The PHP Group
+[PHP Modules]
+[Zend Modules]
+You can use -R or -F only once.
+You can use -f only once.
+You can use -r only once.
+You can use -B only once.
+You can use -E only once.
+Source highlighting only works for files.
+Source stripping only works for files.
+Interactive mode enabled
+Could not startup.
+No syntax errors detected in %s
+Errors parsing %s
+Command line code
+Command line begin code
+argi
+argn
+Command line run code
+Command line end code
+String size overflow
+__construct
+message
+Exception: %s
+export
+main
+Extension '%s' not present.
+SystemRoot
+Configuration File (php.ini) Path: %s
+(none)
+Loaded Configuration File:         %s
+Scan for additional .ini files in: %s
+Additional .ini files parsed:      %s
+2147483648
+html_errors=0
+register_argc_argv=1
+implicit_flush=1
+output_buffering=0
+max_execution_time=0
+max_input_time=-1
+2147483648
+cli_set_process_title had an error: %s
+cli_get_process_title had an error: %s
+Success
+Not available on this OS
+Not initialized correctly
+Buffer not contiguous
+Windows error code: %d
+Unknown error code
+RSDS_
+C:\php-sdk\php56\vc11\x86\obj\Release_TS\php-win.pdb
+zend_llist_apply
+zend_llist_sort
+sapi_deactivate
+reflection_class_ptr
+php_request_shutdown
+tsrm_startup
+zend_llist_destroy
+_estrndup
+zend_hash_sort
+zend_qsort
+virtual_realpath
+open_file_for_scanning
+_object_init_ex
+_php_stream_get_line
+php_info_print_module
+zend_hash_find
+zend_highlight
+sapi_startup
+php_import_environment_variables
+_zend_hash_init
+zend_extensions
+ts_resource_ex
+php_request_startup
+sapi_globals_id
+php_print_info
+zif_dl
+tsrm_shutdown
+_php_stream_open_wrapper_ex
+php_module_startup
+zend_error
+php_printf
+zend_str_tolower_dup
+zend_call_method
+module_registry
+reflection_function_ptr
+php_lint_script
+php_ini_opened_path
+php_register_variable
+zend_hash_apply
+zend_load_extension
+zend_llist_copy
+zend_exception_get_default
+reflection_method_ptr
+php_output_end_all
+zend_hash_destroy
+sapi_module
+_emalloc
+executor_globals_id
+reflection_zend_extension_ptr
+reflection_ptr
+php_ini_scanned_path
+php_get_highlight_struct
+display_ini_entries
+zend_strip
+_efree
+_zval_ptr_dtor
+php_execute_script
+core_globals_id
+zend_hash_copy
+_zend_hash_add_or_update
+zend_is_auto_global
+php_module_shutdown
+php_output_write
+compiler_globals_id
+get_zend_version
+sapi_shutdown
+virtual_fopen
+_php_stream_free
+zend_ini_deactivate
+php_getopt
+zend_register_constant
+php_module_shutdown_wrapper
+zend_strndup
+gc_remove_zval_from_buffer
+zend_eval_string_ex
+reflection_extension_ptr
+zend_printf
+zend_read_property
+php_ini_scanned_files
+zend_parse_parameters
+php_error_docref0
+php5ts.dll
+feof
+__argv
+memmove
+free
+_open
+malloc
+rewind
+strstr
+__iob_func
+strchr
+fflush
+_errno
+fgetc
+isalnum
+fgets
+printf
+_read
+fopen
+fread
+fprintf
+_fileno
+ferror
+_fmode
+fwrite
+strrchr
+_setmode
+ftell
+_lseek
+realloc
+_write
+fseek
+getenv
+fclose
+clearerr
+exit
+_close
+__argc
+sprintf
+strncpy
+MSVCR110.dll
+_crt_debugger_hook
+__crtUnhandledException
+__crtTerminateProcess
+_XcptFilter
+__crtGetShowWindowMode
+_amsg_exit
+__getmainargs
+__set_app_type
+_exit
+_cexit
+_ismbblead
+_configthreadlocale
+__setusermatherr
+_initterm_e
+_initterm
+_acmdln
+_commode
+?terminate@@YAXXZ
+__crtSetUnhandledExceptionFilter
+_lock
+_unlock
+_calloc_crt
+__dllonexit
+_onexit
+_invoke_watson
+_controlfp_s
+_except_handler4_common
+GetConsoleTitleA
+SetConsoleTitleA
+GetLastError
+IsDebuggerPresent
+IsProcessorFeaturePresent
+EncodePointer
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DecodePointer
+KERNEL32.dll
+_strdup
+_stricmp
+_setjmp3
+memcpy
+memset
+php-win.exe
+OPENSSL_Applink
+php_cli_get_shell_callbacks
+sapi_cli_single_write
+wwwwwwwwwwwwwwww
+wwwx
+wwwwwwx
+wwwwwwwwwwwwwwwwwwwwwwwwwwww
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3">
+   <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1"> 
+       <application> 
+           <!-- Windows Vista -->
+           <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}"></supportedOS> 
+           <!-- Windows 7 -->
+           <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"></supportedOS>
+           <!-- Windows 8 -->
+           <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}"></supportedOS>
+           <!-- Windows 8.1 -->
+           <supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}"></supportedOS>
+           <!-- Windows 10 -->
+           <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"></supportedOS>
+       </application> 
+   </compatibility>
+</assembly>PADPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDING
+0"020B0R0b0
+1!1&1+10161:1@1D1J1N1T1X1^1b1h1l1r1v1|1
+2+262>2D2O2Y2`2n2
+3(3A3c3~3
+4*444K4S4n4v4
+5)5.5B5G5R5e5j5
+7.7q7
+808F8|8
+9'9B9\9
+9 :>:N:T:g:
+<'<h<{<
+=!=3=?=M=[=d=}=
+?<?~?
+!0-0~0
+0S1g1s1|1
+2%2-232=2D2_2
+273W3\3
+4*454g4s4
+5M5m5
+62676T6[6
+6&7.7>7O7d7
+8 858f8q8
+9%9=9O9[9i9n9|9
+:):::t:x:|:
+:4;8;<;@;D;H;L;P;T;X;\;`;d;h;l;p;t;x;
+<%<-<C<L<
+=(>0>:>]>i>}>
+?$?*?@?L?[?a?g?
+0$020B0Q0W0]0f0p0{0
+1.14191B1Z1`1f1x1
+222;2X2]2c2i2o2v2|2
+2(3.343:3@3F3M3T3[3b3i3p3w3
+4!434=4F4P4V4_4e4j4o4t4|4
+5'5>5^5p5y5~5
+5.686>6H6c6
+7*707
+9.999>9C9Z9e9k9~9
+:4:9:z:
+; ;&;,;2;8;>;D;J;P;
+2(242@2L2X2d2p2|2
+3$303<3H3T3`3l3x3
+3 4$4(44484<4H4L4P4
+t0x0|0

@@ -1,0 +1,296 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$ >@
+[^_]
+[^_]
+tV~G
+[^_]
+[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+z iB$
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+<[^_]
+<[^_]
+$0Z@
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+,[^_]
+[^_]
+ [^]
+,[^_]
+[^_]
+L[^_]
+[^_]
+[^_]
+ [^]
+ [^]
+[^_]
+z0u.
+ [^]
+[^_]
+[^_]
+[^_]
+[^_]
+0[^]
+Z[^]
+gfffS
+[^_]
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+P[^]
+P[^]
+uu;]
+[^_]
+\[^_]
+[^_]
+descriptor
+name
+bytes
+follow
+lines
+max-unchanged-stats
+presume-input-pipe
+quiet
+retry
+silent
+sleep-interval
+verbose
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]... [FILE]...
+Print the last %d lines of each FILE to standard output.
+With more than one FILE, precede each with a header giving the file name.
+With no FILE, or when FILE is -, read standard input.
+Mandatory arguments to long options are mandatory for short options too.
+      --retry              keep trying to open a file even if it is
+                           inaccessible when tail starts or if it becomes
+                           inaccessible later; useful when following by name,
+                           i.e., with --follow=name
+  -c, --bytes=N            output the last N bytes
+  -f, --follow[={name|descriptor}]
+                           output appended data as the file grows;
+                           -f, --follow, and --follow=descriptor are
+                           equivalent
+  -F                       same as --follow=name --retry
+  -n, --lines=N            output the last N lines, instead of the last %d
+      --max-unchanged-stats=N
+                           with --follow=name, reopen a FILE which has not
+                           changed size after N (default %d) iterations
+                           to see if it has been unlinked or renamed
+                           (this is the usual case of rotated log files)
+      --pid=PID            with -f, terminate after process ID, PID dies
+  -q, --quiet, --silent    never output headers giving file names
+  -s, --sleep-interval=S   with -f, sleep for approximately S seconds
+                           (default 1.0) between iterations.
+  -v, --verbose            always output headers giving file names
+      --help     display this help and exit
+      --version  output version information and exit
+If the first character of N (the number of bytes or lines) is a `+',
+print beginning with the Nth item from the start of each file, otherwise,
+print the last N items in the file.  N may have a multiplier suffix:
+b 512, k 1024, m 1024*1024.
+With --follow (-f), tail defaults to following the file descriptor, which
+means that even if a tail'ed file is renamed, tail will continue to track
+its end.  
+This default behavior is not desirable when you really want to
+track the actual name of the file, not the file descriptor (e.g., log
+rotation).  Use --follow=name in that case.  That causes tail to track the
+named file by reopening it periodically to see if it has been removed and
+recreated by some other program.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+error reading %s
+write error
+%s: cannot seek to end-relative offset %s
+%s: cannot seek to offset %s
+%s: cannot seek to relative offset %s
+/usr/src/coreutils/coreutils-5.97/src/tail.c
+standard input
+valid_file_spec (f)
+%s has become inaccessible
+f->fd == -1
+%s has become accessible
+%s has been replaced;  following end of new file
+%s has been replaced with an untailable file; giving up on this name
+closing %s (fd=%d)
+%s has appeared;  following end of new file
+%s==> %s <==
+%s: cannot change nonblocking mode
+cannot read realtime clock
+%s: file truncated
+no files remaining
+cannot fstat %s
+%s: cannot follow end of this type of file; giving up on this name
+cannot open %s for reading
+number in %s is too large
+c:n:fFqs:v
+%s: invalid number of seconds
+invalid number of bytes
+%s: %s
+%s: invalid maximum number of unchanged stats between opens
+warning: --retry is useful only when following by name
+--follow
+invalid number of lines
+%s: invalid PID
+warning: PID ignored; --pid=PID is useful only when following
+warning: --pid=PID is not supported on this system
+Jim Meyering
+David MacKenzie, Ian Lance Taylor
+Paul Rubin
+GNU coreutils
+tail
+5.97
+/usr/share/locale
+coreutils
+warning: following standard input indefinitely is ineffective
+cannot follow %s by name
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+ambiguous argument %s for %s
+invalid argument %s for %s
+Valid arguments are:
+  - `%s'
+, `%s'
+write error
+%s: %s
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+/usr/src/coreutils/coreutils-5.97/lib/xstrtol.c
+0 <= strtol_base && strtol_base <= 36
+/usr/src/coreutils/coreutils-5.97/lib/xstrtol.c
+0 <= strtol_base && strtol_base <= 36
+_POSIX2_VERSION
+/usr/src/coreutils/coreutils-5.97/lib/xnanosleep.c
+0 <= seconds
+(knN: %s
+Unknown system error
+%s: 
+%s:%d: 
+literal
+shell
+shell-always
+escape
+locale
+clocale
+memory exhausted
+Copyright %s %d Free Software Foundation, Inc.
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__assert
+__errno
+__main
+_ctype_
+_read
+abort
+atexit
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fcntl
+fflush
+fputs
+free
+fstat
+fwrite
+getenv
+isatty
+kill
+lseek
+malloc
+memchr
+memcpy
+memset
+open
+putc
+realloc
+select
+setlocale
+sigaction
+sigemptyset
+strchr
+strcmp
+strerror
+strlen
+strncmp
+strtod
+strtol
+strtoul
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

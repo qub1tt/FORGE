@@ -1,0 +1,568 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+~eL_
+?03b
+BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+<Module>
+vstest.executionengine.appcontainer.x86.exe
+RunTimeXamlInfoProvider
+Microsoft.VisualStudio.TestPlatform.TestExecutor.AppContainer
+RunTimeXamlSystemBaseType
+RunTimeXamlUserType
+RunTimeXamlMember
+ServiceMain
+mscorlib
+System
+Object
+Windows
+Windows.UI.Xaml.Markup
+IXamlType
+IXamlMember
+Windows.UI.Xaml
+Application
+IXamlMetadataProvider
+System.Collections.Generic
+Dictionary`2
+xamlTypeCache
+xamlMemberCache
+System.Core
+HashSet`1
+userAssemblies
+.ctor
+GetXamlTypeByFullName
+Type
+GetMemberByName
+CreateXamlType
+System.Reflection
+Assembly
+TypeResolver
+CreateXamlMember
+IsSystemType
+fullName
+underlyingType
+get_IsSystemType
+get_FullName
+get_Name
+get_UnderlyingType
+get_BaseType
+get_ContentProperty
+GetMember
+get_IsArray
+get_IsCollection
+get_IsConstructible
+get_IsDictionary
+get_IsMarkupExtension
+get_ItemType
+get_KeyType
+ActivateInstance
+AddToMap
+AddToVector
+RunInitializer
+CreateFromString
+get_IsBindable
+FullName
+Name
+UnderlyingType
+BaseType
+ContentProperty
+IsArray
+IsCollection
+IsConstructible
+IsDictionary
+IsMarkupExtension
+ItemType
+KeyType
+IsBindable
+provider
+baseType
+contentPropertyName
+itemTypeName
+keyTypeName
+ConstructorInfo
+constructor
+MethodInfo
+dictionaryAddMethod
+collectionAddMethod
+MemberInfo
+GetAttributeNamedValue
+Attribute
+name
+type
+PropertyInfo
+propertyInfo
+get_Type
+get_TargetType
+get_IsAttachable
+get_IsDependencyProperty
+get_IsReadOnly
+GetValue
+SetValue
+TargetType
+IsAttachable
+IsDependencyProperty
+IsReadOnly
+Main
+xamlInfoProvider
+executableExtensions
+platformAssemblies
+LoadUserAssemblies
+GetXamlType
+XmlnsDefinition
+GetXmlnsDefinitions
+Windows.ApplicationModel.Activation
+LaunchActivatedEventArgs
+OnLaunched
+typeFullName
+memberName
+assembly
+typeName
+caseSensitive
+longMemberName
+resolvedType
+instance
+item
+value
+fullType
+memberInfo
+namedValueName
+args
+runtimeClassName
+System.Runtime.Versioning
+TargetFrameworkAttribute
+System.Runtime.InteropServices
+ComVisibleAttribute
+CLSCompliantAttribute
+AssemblyTitleAttribute
+AssemblyDescriptionAttribute
+AssemblyDefaultAliasAttribute
+AssemblyCompanyAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+AssemblyVersionAttribute
+AssemblyFileVersionAttribute
+AssemblyInformationalVersionAttribute
+System.Resources
+SatelliteContractVersionAttribute
+NeutralResourcesLanguageAttribute
+AssemblyDelaySignAttribute
+AssemblyKeyFileAttribute
+AssemblySignatureKeyAttribute
+System.Runtime.CompilerServices
+RuntimeCompatibilityAttribute
+System.Diagnostics
+DebuggableAttribute
+DebuggingModes
+CompilationRelaxationsAttribute
+vstest.executionengine.appcontainer.x86
+ArgumentNullException
+String
+IsNullOrEmpty
+TryGetValue
+GetType
+op_Equality
+Func`4
+Func`2
+AssemblyName
+get_AssemblyQualifiedName
+System.Globalization
+CultureInfo
+get_InvariantCulture
+IFormatProvider
+Format
+op_Inequality
+Enumerator
+GetEnumerator
+get_Current
+MoveNext
+IDisposable
+Dispose
+Exception
+StringComparison
+StartsWith
+LastIndexOf
+Substring
+NotImplementedException
+ContentPropertyAttribute
+EmptyTypes
+GetConstructor
+IDictionary`2
+RuntimeTypeHandle
+GetTypeFromHandle
+GetInterface
+GetMethod
+GetGenericArguments
+ICollection`1
+IList`1
+CustomAttributeData
+GetCustomAttributesData
+IEnumerable`1
+IEnumerator`1
+get_Constructor
+get_DeclaringType
+CustomAttributeNamedArgument
+get_NamedArguments
+get_MemberInfo
+CustomAttributeTypedArgument
+get_TypedValue
+get_Value
+System.Collections
+IEnumerator
+Invoke
+MethodBase
+get_TypeHandle
+RuntimeHelpers
+RunClassConstructor
+GetProperty
+get_PropertyType
+get_CanRead
+get_CanWrite
+InvalidOperationException
+get_IsEnum
+GetEnumName
+Enum
+Parse
+ApplicationInitializationCallbackParams
+<Main>b__0
+ApplicationInitializationCallback
+CS$<>9__CachedAnonymousMethodDelegate1
+CompilerGeneratedAttribute
+Environment
+GetEnvironmentVariable
+Int32
+TryParse
+TraceLevel
+IsDefined
+ToObject
+Microsoft.VisualStudio.TestPlatform.ObjectModel
+EqtTrace
+set_TraceLevel
+System.Threading
+Thread
+Sleep
+Start
+Module
+get_Module
+get_Assembly
+get_Location
+System.IO
+FileInfo
+DirectoryInfo
+get_Directory
+GetFiles
+FileSystemInfo
+ToLower
+Contains
+get_Extension
+ToLowerInvariant
+Path
+GetFileNameWithoutExtension
+Compare
+<OnLaunched>b__0
+ThreadStart
+Microsoft.VisualStudio.TestPlatform.TestExecutor.Core
+Microsoft.VisualStudio.TestPlatform.TestExecutor
+TestExecutorMain
+Exit
+ActivationKind
+get_Kind
+.cctor
+RSA1
+(]b,
+=t]o-
+.NETFramework,Version=v4.5
+FrameworkDisplayName
++vstest.executionengine.appcontainer.x86.exe
+Microsoft Corporation
+ Microsoft
+ Visual Studio
+ 2012
+ Microsoft Corporation. All rights reserved.
+11.0.50727.1
+11.0.0.0
+en-US
+%F:\dd\tools\devdiv\FinalPublicKey.snk
+@002400000c800000140100000602000000240000525341310008000001000100613399aff18ef1a2c2514a273a42d9042b72321f1757102df9ebada69923e2738406c21e5b801552ab8d200a65a235e001ac9adc25f2d811eb09496a4c6a59d4619589c69f5baf0c4179a47311d92555cd006acc8b5959f2bd6e10e360c34537a1d266da8085856583c85d81da7f3ec01ed9564c58d93d713cd0172c8e23a10f0239b80c96b07736f5d8b022542a4e74251a5f432824318b3539a5a087f8e53d2f135f9ca47f3bb2e10aff0af0849504fb7cea3ff192dc8de0edad64c68efde34c56d302ad55fd6e80f302d5efcdeae953658d3452561b5f36c542efdbdd9f888538d374cef106acf7d93a4445c3c73cd911f0571aaf3d54da12b11ddec375b3
+a5a866e1ee186f807668209f3b11236ace5e21f117803a3143abb126dd035d7d2f876b6938aaf2ee3414d5420d753621400db44a49c486ce134300a2106adb6bdb433590fef8ad5c43cba82290dc49530effd86523d9483c00f458af46890036b0e2c61d077d7fbac467a506eba29e467a87198b053c749aa2a4d2840c784e6d
+WrapNonExceptionThrows
+RSDS
+f:\binaries\Intermediate\vset\mstestexecutor.appcontainer.x86.csproj__1087854695\objr\x86\vstest.executionengine.appcontainer.x86.pdb
+_CorExeMain
+mscoree.dll
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+>0<0
+1_{`;i
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+111010203225Z
+130110203225Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+r>}.
+C$dZ
+AeGn7
+k.[0
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+ldr(
+=Em,
+L;>/
+mM7X
+4]Z%
+1QVd
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+110725204217Z
+121025204217Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:159C-A3F7-25701%0#
+Microsoft Time-Stamp Service0
+a%kQ
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+oz(O
+BXRk
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+100831221932Z
+200831222932Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+`  B
+vSl>
+_F1P
+`@V'
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+ycVD
+ED/_
+N=|)H
+`Ge`@N
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+1t0r
+http://microsoft.com0
+#IW_
+aCX2
+)!Wv
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+120727014852Z0#
+N0L0
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20100
+111010204524Z
+130110205524Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+E)_+
+qrx ,
+&DOW
+!t#2
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_2010-07-06.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_2010-07-06.crt0
+Zm#}u
+\j@K
+$X9MRlj
+i?c2
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100706204017Z
+250706205017Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20100
+dPyg
+v|mE
+KnILk
+UbWr
+jfcx
+!t#2
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+WO){
+bQEg
+% moa
+#Vx"&6
+7Z>@B1
+{%qD
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2010
+z!sK3
+Dk=Dj0
+1t0r
+http://microsoft.com0
+h95.
+[}`1opE
+20120727014853.954Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:F528-3777-8A761%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+120109213528Z
+130409214528Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:F528-3777-8A761%0#
+Microsoft Time-Stamp Service0
+fs%4
+Olugw&
+YM A
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+ymL"8
+M'|P
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:F528-3777-8A761%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:B027-C6F8-1D881+0)
+"Microsoft Time Source Master Clock0
+20120727002129Z
+20120728002129Z0t0:
+1,0*0
+1(0&0
+s,^'
+C91\
+QCqK
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+2@9p
+##_["J
+Fz*F

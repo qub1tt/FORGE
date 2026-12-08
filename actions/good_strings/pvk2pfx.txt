@@ -1,0 +1,513 @@
+!This program cannot be run in DOS mode.
++RichG
+.text
+`.data
+.pdata
+@.idata
+@.rsrc
+@.reloc
+ERROR: GetModuleHandle() - 0x%x.
+RSDSk
+pvk2pfx.pdb
+L$ SUVWH
+(_^][
+K SWH
+D$ A
+T$ L
+UATAUAVAWH
+D$@H
+D$8H
+D$(I
+D$(I
+D$(I
+D$@H
+D$8H
+A_A^A]A\]
+USVWATAUAVAWH
+CRAPA
+fD94Qu
+D$(L
+D$ D
+hA_A^A]A\_^[]
+@USVWATAUAVAWH
+|$XH
+|$`H
+|$0E3
+D$xH
+D$h3
+L$xH
+T$ L
+L$pE
+fE9|E
+t$XE3
+t$XH
+T$hH
+D$`H
+D$HH
+D$XL
+D$@H
+D$pH
+D$8H
+\$0H
+|$(H
+|$`3
+l$pH
+D$lA
+|$lH
+T$l3
+L$lL
+L$ I
+L$ L
+L$\E3
+L$ L
+L$\L
+L$(3
+D$PH
+|$XH
+|$PD
+L$\H
+|$(H
+|$`E3
+|$`H
+L$hH
+D$xH
+A_A^A]A\_^[]
+UAVAWH
+H!|$0E3
+tGH!\$ L
+A_A^]
+UWAVH
+D$ E3
+A^_]
+WAVAWH
+\$PH
+l$XH
+t$`Hc
+0A_A^_
+WATAUAVAWH
+fD9)u
+l$8L
+l$0H
+l$(L
+l$ H
+H!\$8H!\$0D
+l$(H
+A_A^A]A\_
+UWAVH
+T$XD
+D$PD
+L$HD
+\$0L
+M7H3
+A^_]
+{ UATAUAVAWH
+E@E3
+M@E3
+M@E3
+A_A^A]A\]
+D$XD
+UVWATAUAVAWH
+H!D$0D
+L$0M
+D$(H
+fB9\]
+@A_A^A]A\_^]
+D$ I;
+D$ H
+\$@H
+t$HH
+|$PH
+8csm
+@ = 
+u*9Q<|%
+HcA<H
+f9H\u
+HcH<H
+LcA<E3
+t"H+
+\$0H
+\$ UH
+H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+D$hH
+D$pH
+CryptAcquireContextW
+CryptDeriveKey
+CryptReleaseContext
+CryptGetProvParam
+CryptImportKey
+CryptCreateHash
+CryptDestroyKey
+CryptDestroyHash
+CryptHashData
+ADVAPI32.dll
+GetFileSize
+GetModuleHandleW
+GetProcessHeap
+WriteFile
+WideCharToMultiByte
+GetConsoleWindow
+FormatMessageW
+ReadFile
+CreateFileW
+MultiByteToWideChar
+GetLastError
+LocalAlloc
+HeapSetInformation
+CloseHandle
+LocalFree
+KERNEL32.dll
+_wcsicmp
+vfwprintf
+fprintf
+_vsnwprintf
+_iob
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_fmode
+_commode
+msvcrt.dll
+?terminate@@YAXXZ
+Sleep
+SetUnhandledExceptionFilter
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+SetDlgItemTextW
+GetDlgItemTextW
+SetWindowLongPtrW
+LoadStringW
+SendDlgItemMessageW
+EndDialog
+GetWindowLongPtrW
+DialogBoxParamW
+USER32.dll
+CryptExportPublicKeyInfo
+CertOIDToAlgId
+CertOpenStore
+CertFreeCertificateContext
+CertCloseStore
+CertEnumCertificatesInStore
+CertComparePublicKeyInfo
+CertSetCertificateContextProperty
+PFXExportCertStoreEx
+CRYPT32.dll
+CryptUIWizExport
+CRYPTUI.dll
+UuidCreate
+RPCRT4.dll
+memcpy
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    version="1.0.0.0"
+    processorArchitecture="amd64"
+    name="pvk2pfx.exe.manifest"
+    type="win32"
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+>0<0
+*/#.
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+111010203225Z
+130110203225Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+r>}.
+C$dZ
+AeGn7
+k.[0
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+ldr(
+=Em,
+L;>/
+mM7X
+4]Z%
+1QVd
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+110725204219Z
+121025204219Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:9E78-864B-039D1%0#
+Microsoft Time-Stamp Service0
+MVqS
+? }m/X
+68Z0
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+100831221932Z
+200831222932Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+`  B
+vSl>
+_F1P
+`@V'
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+ycVD
+ED/_
+N=|)H
+`Ge`@N
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+dMpS
+1L0J
+ http://www.microsoft.com/windows0
+R4Az
+lvq=
+4hOM
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+120726030930Z0#
+/P}l
+W=XR
+W)CB,
+ThUi
+/I#7
+9_kV
+:2'2II
+N0L0
+Od._
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20100
+111010204524Z
+130110205524Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+E)_+
+qrx ,
+&DOW
+!t#2
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_2010-07-06.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_2010-07-06.crt0
+Zm#}u
+\j@K
+$X9MRlj
+i?c2
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100706204017Z
+250706205017Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20100
+dPyg
+v|mE
+KnILk
+UbWr
+jfcx
+!t#2
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+WO){
+bQEg
+% moa
+#Vx"&6
+7Z>@B1
+{%qD
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2010
+1L0J
+ http://www.microsoft.com/windows0
+7(|]
+0>'b
+y,z<
+20120726030932.481Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:BBEC-30CA-2DBE1%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+120109213537Z
+130409214537Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:BBEC-30CA-2DBE1%0#
+Microsoft Time-Stamp Service0
+re;!
+^Kh_
+AN>I
+@Cm'
+>N$$8R
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+ni()
+E2yv
+e`Ki
+1x]*
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:BBEC-30CA-2DBE1%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:B027-C6F8-1D881+0)
+"Microsoft Time Source Master Clock0
+20120726002639Z
+20120727002639Z0t0:
+1,0*0
+1(0&0
+IP;~6
+)2M3
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+Vcz 

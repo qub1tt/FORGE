@@ -1,0 +1,497 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+p@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+UWVSH
+([^_]
+([^_]
+ATUWVSH
+ [^_]A\
+ELFu`D
+ [^_]A\
+AWAVAUATUWVSH
+t$PH
+FLE1
+D$8H
+D$@H
+L$8I
+L$@H
+|$HH
+[^_]A\A]A^A_
+T$PH
+L$XL
+L$XL
+WVSH
+L$hH
+T$XH
+D$XH
+D$(H
+0[^_
+AVAUATUWVSH
+F@tl
+d$@L
+P[^_]A\A]A^
+<tDH
+P[^_]A\A]A^
+\$ A
+t1E1
+F tML
+WVSH
+L$hH
+T$XH
+D$XH
+D$(H
+0[^_
+WVSH
+ [^_
+ [^_
+AUATUWVSH
+ulH9
+ttH)
+([^_]A\A]
+([^_]A\A]
+AVAUATUWVSH
+cDE1
+<t9H
+ [^_]A\A]A^
+S0E1
+<uFH
+UWVSH
+{L/u
+/t6A
+8[^_]
+8[^_]
+8[^_]
+C8D9
+tbD9
+D$(H
+S<E1
+AUATUWVSH
+l$(H
+D$ I
+8[^_]A\A]
+l$ I
+8[^_]A\A]
+l$ I
+8[^_]A\A]
+WVSH
+ [^_
+AWAVAUATUWVSH
+D$ E1
+L$ A
+\$(I
+8[^_]A\A]A^A_
+ATUWVSH
+<"t7<\
+ [^_]A\
+AWAVAUATUWVSH
+H[^_]A\A]A^A_
+T$<L
+L$0L
+D$(I
+D$(H
+L$0L
+T$<L
+T$(H
+tDE1
+AUATUWVSHc
+~LD9
+~)Hc
+[^_]A\A]
+~4Hc
+AWAVAUATUWVSH
+D$<H
+D$PH
+\$XH
+D$Ht\D
+D$HA8
+|$oH
+l$`I)
+t$hA
+L$@H
+D$<H
+t*@8
+x[^_]A\A]A^A_
+t$hL
+|$H-
+t'@8
+t$ A
+D$<H
+|$@I)
+t$HD
+l$<I
+t$PH
+l$ A
+D$<H
+|$@H
+tAHc
+l$<L
+|$@D
+t$PH
+WVSH
+|$ I
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+ATUWVSH
+|$@1
+t$0D
+d$(H
+\$ I
+[^_]A\
+UWVSH
+D$,H
+D$,E
+8[^_]
+AVAUATUWVSH
+p[^_]A\A]A^
+|$0H
+D$6f%
+Unknown OSABI: %s
+Usage: %s <option(s)> elffile(s)
+ Update the ELF header of ELF files
+ The options are:
+  --input-mach <machine>      Set input machine type to <machine>
+  --output-mach <machine>     Set output machine type to <machine>
+  --input-type <type>         Set input file type to <type>
+  --output-type <type>        Set output file type to <type>
+  --input-osabi <osabi>       Set input OSABI to <osabi>
+  --output-osabi <osabi>      Set output OSABI to <osabi>
+  -h --help                   Display this information
+  -v --version                Display the version number of %s
+<http://www.sourceware.org/bugzilla/>
+Report bugs to %s
+l1om
+k1om
+x86_64
+x86-64
+none
+Unknown machine type: %s
+exec
+Unknown type: %s
+Unsupported EI_CLASS: %d
+%s: Failed to seek to ELF header
+%s: Not an ELF file - wrong magic bytes at the start
+%s: Unsupported EI_VERSION: %d is not %d
+%s: Unmatched EI_CLASS: %d is not %d
+%s: Unmatched e_machine: %d is not %d
+%s: Unmatched e_type: %d is not %d
+%s: Unmatched EI_OSABI: %d is not %d
+%s: Failed to update ELF header: %s
+%s: Failed to read ELF header
+%s: failed to seek to next archive header
+%s: failed to read archive header
+%s: did not find a valid archive header
+%s: bad archive file name
+Input file '%s' is not readable
+%s: failed to seek to archive member
+Unknown machine type: %d
+'%s': No such file
+Could not locate '%s'.  System error message: %s
+'%s' is not an ordinary file
+%s: Failed to read file's magic number
+!<arch>
+!<thin>
+input-mach
+output-mach
+input-type
+output-type
+input-osabi
+output-osabi
+version
+help
+HPUX
+NetBSD
+Linux
+Solaris
+Irix
+FreeBSD
+TRU64
+Modesto
+OpenBSD
+OpenVMS
+AROS
+FenixOS
+elfedit
+(GNU Binutils) 2.25.1
+GNU %s %s
+Copyright (C) 2014 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) any later version.
+This program has absolutely no warranty.
+%s: Error: 
+Unhandled data length: %d
+%s: invalid archive header size: %ld
+%s: failed to skip archive symbol table
+elfcomm.c
+sizeof_ar_index <= sizeof integer_buffer
+%s: the archive index is empty
+%s: failed to read archive index
+%s: the archive index is supposed to have 0x%lx entries of %d bytes, but the size is only 0x%lx
+Out of memory whilst trying to read archive symbol index
+Out of memory whilst trying to convert the archive symbol index
+%s: the archive has an index but no symbols
+Out of memory whilst trying to read archive index symbol table
+%s: failed to read archive index symbol table
+%s: failed to read archive header following archive index
+%s: Warning: 
+Out of memory
+Abnormal length of thin archive member name: %lx
+%s: failed to seek to first archive header
+%s: failed to read archive header
+/               
+/SYM64/         
+%s has no archive index
+//              
+%s: long name table is too small, (size = %ld)
+%s: long name table is too big, (size = 0x%lx)
+Out of memory reading long symbol names in archive
+%s: failed to read long symbol name string table
+%s: failed to seek to next file name
+%s: did not find a valid archive header
+Archive member uses long names, but no longname table found
+Found long name index (%ld) beyond end of long name table
+Invalid Thin archive member name
+%s[%s(%s)]
+<corrupt>
+%s[%s]
+%s(%s)
+%s: error: too many @-files encountered
+POSIXLY_CORRECT
+%s: option `%s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `%c%s' doesn't allow an argument
+%s: option `%s' requires an argument
+%s: unrecognized option `--%s'
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: invalid option -- %c
+%s: option requires an argument -- %c
+%s: option `-W %s' is ambiguous
+%s: option `-W %s' doesn't allow an argument
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+%s%sout of memory allocating %lu bytes
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleFileNameW
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_errno
+_exit
+_fmode
+_initterm
+_lock
+_onexit
+_snwprintf
+_stricmp
+_unlock
+_vsnprintf
+abort
+calloc
+exit
+fclose
+ferror
+fflush
+fopen
+fprintf
+fputc
+fread
+free
+fseek
+ftell
+fwprintf
+fwrite
+getc
+getenv
+malloc
+memcmp
+memcpy
+memmove
+printf
+puts
+raise
+realloc
+rewind
+setlocale
+signal
+strcmp
+strcpy
+strerror
+strlen
+strncmp
+strtoul
+vfprintf
+wcscpy
+_stat64
+_strdup
+MessageBoxW
+KERNEL32.dll
+msvcrt.dll
+USER32.dll

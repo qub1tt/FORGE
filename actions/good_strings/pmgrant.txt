@@ -1,0 +1,94 @@
+CC&8
+u3SQR
+F+6{
+w!9V
+I,"t
+"<\u
+ub&9W
+&)7P&
+PRPR
+YY_^
+GF;v
+PRPRPR
+?\u^
+PRPR
+PRPRPRPR
+PRPRPRPR
+PRPR
+PRPRPRPRPRPRPR
+Borland C++ - Copyright 1991 Borland Intl.
+Divide error
+Abnormal program termination
+MAIL_OPTIONS
+Pegasus Mail v3.1 (R1), Copyright (c) 1990-94, David Harris.
+Pmgrant - maintain user extended rights and options.
+   Usage:  pmgrant [option] <username> [parameter]
+      -v: view user's or users' extended rights
+      -d: delete user's extended rights
+      -l: set user's local forwarding address to [parameter]
+     -l-: clear user's local forwarding address
+      -i: set user's Internet forwarding address to [parameter]
+     -i-: clear user's Internet forwarding address
+      -f: set user's address synonym to [parameter]
+     -f-: clear user's address synonym
+   -w[-]: allow/do not allow user to edit extended rights
+   -a[-]: enable/disable delivery even if autoforwarding
+   -m[-]: enable/disable mail delivery altogether
+   -c[-]: honour/refuse requests for confirmation of reading
+   -n[-]: turn on/turn off message arrival broadcast messages
+   <username> may contain wildcards (* and ?)
+   Only one of -v, -l, -i or -f may be used in one invocation.
+   Address synonyms are only valid when using Charon 3.5 or later.
+   If no option is present, the user is granted extended rights.
+   * You have insufficient privilege to be able to use PMGRANT
+   * to change another user's extended features.
+   * You are not permitted to alter your extended features.
+   * You are not permitted to delete your extended features.
+   * You are not permitted to alter your address synonym.
+<None>
+Error: NetWare not installed!
+Searching for %s . . . 
+User %s:
+   Failed revoking rights from %s.
+   Deleted rights from %s.
+   * You may not grant yourself extended rights.
+   * No extended rights
+   Failed granting rights to %s
+   Granted rights to %s
+   User can modify:      %s
+   Address synonym:      %s
+   Autoforward:          %s
+   Charon autoforward:   %s
+   New mail broadcasts:  %s
+   Mail disabled:        %s
+   Will confirm reading: %s
+   Deliver and forward:  %s
+   Failed altering rights for %s
+   %s write access for %s
+Granted
+Revoked
+   Requests for confirmation will be honoured
+   Requests for confirmation will be refused
+   Mail is enabled
+   Mail is disabled
+   Mail WILL NOT be delivered when autoforwarding
+   Mail WILL be delivered even if autoforwarding
+   Arrival notifications WILL be recieved
+   Arrival notifications WILL NOT be recieved
+   Cleared synonym field.
+   Added '%s' as synonym for 'from' field.
+   Cleared local forwarding.
+   Set local forwarding to %s.
+   Cleared Internet forwarding.
+   Set Internet forwarding to %s.
+MAIL_OPTIONS
+         !!!!!                  
+@@@@@@@@@@@@@@@
+@@@@@@@
+@@@@@@
+@@@@ 
+),(((((),(((
+*(((
+(null)
+COMPAQ
+print scanf : floating point formats not linked

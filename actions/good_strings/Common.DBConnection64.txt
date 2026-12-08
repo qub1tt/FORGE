@@ -1,0 +1,472 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+8w[V
+BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+<Module>
+Common.DBConnection64.exe
+Program
+Prodiance.Common.DBConnection
+Operation
+mscorlib
+System
+Object
+Enum
+System.Xml.Linq
+XDeclaration
+xmlDeclaration
+Main
+ValidateConnectionString
+RunQuery
+GetDataTypes
+GetCheckConstraints
+GetDatabaseTables
+GetDatabaseViews
+GetDatabaseFunctions
+GetDatabaseStoredProcedures
+GetTableColumns
+GetTablePrimaryKey
+GetTableForeignKeys
+GetTableIndexes
+.ctor
+value__
+None
+args
+connectionString
+tableName
+System.Reflection
+AssemblyTitleAttribute
+AssemblyDescriptionAttribute
+AssemblyConfigurationAttribute
+AssemblyCompanyAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+AssemblyTrademarkAttribute
+AssemblyCultureAttribute
+AssemblyVersionAttribute
+AssemblyFileVersionAttribute
+System.Runtime.InteropServices
+ComVisibleAttribute
+CLSCompliantAttribute
+System.Security
+SecurityRulesAttribute
+SecurityRuleSet
+System.Diagnostics
+DebuggableAttribute
+DebuggingModes
+System.Runtime.CompilerServices
+CompilationRelaxationsAttribute
+RuntimeCompatibilityAttribute
+Common.DBConnection64
+Environment
+Exit
+String
+Trim
+Char
+Split
+ToUpperInvariant
+op_Equality
+<PrivateImplementationDetails>{BAA21020-944F-4C01-9839-5444030ADB0E}
+CompilerGeneratedAttribute
+System.Collections.Generic
+Dictionary`2
+$$method0x6000001-1
+TryGetValue
+Console
+ReadLine
+System.Data
+System.Data.OleDb
+OleDbConnection
+System.Data.Common
+DbConnection
+Open
+ConnectionState
+get_State
+IDisposable
+Dispose
+XName
+op_Implicit
+System.Globalization
+CultureInfo
+get_InvariantCulture
+Boolean
+IFormatProvider
+ToString
+XAttribute
+XElement
+XDocument
+WriteLine
+InvalidOperationException
+DataSet
+set_Locale
+OleDbDataAdapter
+DataAdapter
+Fill
+System.IO
+TextWriter
+get_Out
+XmlWriteMode
+WriteXml
+System.Collections.Specialized
+HybridDictionary
+OleDbSchemaGuid
+Guid
+Provider_Types
+DataTable
+GetOleDbSchemaTable
+DataRowCollection
+get_Rows
+InternalDataCollectionBase
+System.Collections
+IEnumerator
+GetEnumerator
+get_Current
+DataRow
+get_Item
+Parse
+Int32
+Contains
+MoveNext
+get_Count
+IDictionaryEnumerator
+DictionaryEntry
+get_Key
+get_Value
+get_Root
+XContainer
+Check_Constraints
+ToCharArray
+Replace
+OleDbCommand
+CreateCommand
+DbCommand
+set_CommandText
+get_CommandText
+Concat
+OleDbDataReader
+ExecuteReader
+DbDataReader
+GetValue
+StringComparison
+Equals
+DateTime
+MinValue
+Read
+get_Length
+DbDataAdapter
+SchemaType
+FillSchema
+Columns
+Select
+DataColumnCollection
+get_Columns
+DataColumn
+get_AutoIncrement
+Indexes
+Foreign_Keys
+List`1
+NumberStyles
+TryParse
+.cctor
+RSA1
+Microsoft Office 2016 component
+Microsoft Corporation
+Microsoft Office 2016
+ 2016 Microsoft Corporation.  All rights reserved.
+}Microsoft
+ is a registered trademark of Microsoft Corporation. Windows
+ is a registered trademark of Microsoft Corporation.
+16.0.8326.2107
+WrapNonExceptionThrows
+RSDS
+f:\Office\Target\x86\ship\dcf\x-none\Common.DBConnection64.pdb
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+>0<0
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+160907175854Z
+180907175854Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:98FD-C61E-E6411%0#
+Microsoft Time-Stamp Service0
+?Ei[
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+a[P|
+k'|yj
+f+)S;
+./7:E
+y|.WNR
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+170811201115Z
+180811201115Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+b{VpuOg
+G0E1
+MOPR1402
++229803+1abf9e5f-ced0-42e6-a65d-d9350959fe0e0
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+oKk~
+&Pk:
+^d<sk
+?w?^s'W
+{oL?
+)Y8_
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+100831221932Z
+200831222932Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+`  B
+vSl>
+_F1P
+`@V'
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+ycVD
+ED/_
+N=|)H
+`Ge`@N
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+y|.WNR
+%w$i30T
+1F0D
+http://office.microsoft.com 0
+k>#f-
+5BRf
+r9M[m
+{T8|DOPz
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+170908085716Z0#
+KIYD]
+JVti
+N0L0
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+161117220921Z
+180217220921Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+jg40
+U\wB
+G0E1
+MOPR1402
++230012+b050c6e7-7641-441f-bc4a-43481e415d080
+M0K0I
+Chttp://www.microsoft.com/pkiops/crl/MicCodSigPCA2011_2011-07-08.crl0a
+U0S0Q
+Ehttp://www.microsoft.com/pkiops/certs/MicCodSigPCA2011_2011-07-08.crt0
+Q^|3
+F-W)X
+~8v^
+.3j)/
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20110
+110708205909Z
+260708210909Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+nd5x
+!t%_
+'(8%
+!K>R
+x X,
+S0Q0O
+Ihttp://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^
+R0P0N
+Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0
+3http://www.microsoft.com/pkiops/docs/primarycps.htm0@
+e_.,>
+D=xz#
+*?*kXIc
+QEX82q'
+,: i
+WqVNHE
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2011
+lw70
+1F0D
+http://office.microsoft.com 0
+Y'f`u
+K5qWrl
+3Vzz
+20170908085718.54Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:31C5-30BA-7C911%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+160907175648Z
+180907175648Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:31C5-30BA-7C911%0#
+Microsoft Time-Stamp Service0
+}h6w
+zaL9f
+Ri*-
+ZD|p
+p:~R6
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+hn]:
+P_+5
+iI';J<
+Vla.
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:31C5-30BA-7C911%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:57F6-C1E0-554C1+0)
+"Microsoft Time Source Master Clock0
+20170907122501Z
+20170908122501Z0w0=
+1/0-0
+1(0&0
+L{,-/p
+_oKV
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+(0l5!X
+;><-
+Hp51A
+7%2M
+Um%({
+Ry2X

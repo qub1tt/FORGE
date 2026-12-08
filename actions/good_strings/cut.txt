@@ -1,0 +1,242 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$ q@
+$Hq@
+$lq@
+$Pu@
+$Xw@
+,[^_]
+[^_]
+[^_]
+,[^_]
+$Bx@
+$Bx@
+$lx@
+$Dy@
+$ly@
+$Dy@
+$:x@
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+$5z@
+$Pz@
+$}z@
+$${@
+$H{@
+$x{@
+[^_]
+,[^_]
+[^_]
+90t 
+Y[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+,[^_]
+[^_]
+[^_]
+$d|@
+$h|@
+$8}@
+[^_]
+$t}@
+$,~@
+$P~@
+$p~@
+ [^]
+ [^]
+[^_]
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+C X^@
+CDx^@
+[^_]
+bytes
+characters
+fields
+delimiter
+only-delimited
+output-delimiter
+complement
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]... [FILE]...
+Print selected parts of lines from each FILE to standard output.
+Mandatory arguments to long options are mandatory for short options too.
+  -b, --bytes=LIST        select only these bytes
+  -c, --characters=LIST   select only these characters
+  -d, --delimiter=DELIM   use DELIM instead of TAB for field delimiter
+  -f, --fields=LIST       select only these fields;  also print any line
+                            that contains no delimiter character, unless
+                            the -s option is specified
+  -n                      (ignored)
+      --complement        complement the set of selected bytes, characters
+                            or fields.
+  -s, --only-delimited    do not print lines not containing delimiters
+      --output-delimiter=STRING  use STRING as the output delimiter
+                            the default is to use the input delimiter
+      --help     display this help and exit
+      --version  output version information and exit
+Use one, and only one of -b, -c or -f.  Each LIST is made up of one
+range, or many ranges separated by commas.  Selected input is written
+in the same order that it is read, and is written exactly once.
+Each range is one of:
+  N     N'th byte, character or field, counted from 1
+  N-    from N'th byte, character or field, to end of line
+  N-M   from N'th to M'th (included) byte, character or field
+  -M    from first to M'th (included) byte, character or field
+With no FILE, or when FILE is -, read standard input.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+invalid byte or field list
+/usr/src/coreutils/coreutils-5.97/src/cut.c
+(size_t) ent_from_table == i
+0123456789
+field number %s is too large
+byte offset %s is too large
+n_bytes != 0
+coreutils
+/usr/share/locale
+b:c:d:f:ns
+an input delimiter may be specified only when operating on fields
+suppressing non-delimited lines makes sense
+only when operating on fields
+missing list of positions
+the delimiter must be a single character
+only one type of list may be specified
+you must specify a list of bytes, characters, or fields
+missing list of fields
+Jim Meyering
+David MacKenzie
+David Ihnat
+5.97
+GNU coreutils
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+# entries:         %lu
+# buckets:         %lu
+# buckets used:    %lu (%.2f%%)
+max bucket length: %lu
+Offf?
+Offf?
+=fff?
+?%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+memory exhausted
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__assert
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fflush
+fopen
+fprintf
+fputs
+free
+fwrite
+getc
+getenv
+malloc
+memchr
+memcpy
+memset
+putc
+qsort
+realloc
+setlocale
+strchr
+strcmp
+strerror
+strlen
+strncmp
+strspn
+ungetc
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

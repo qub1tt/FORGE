@@ -1,0 +1,528 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+.H(!
+.,(!
++{r)
++((-
+BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+get_Error1
+get_Error2
+get_UTF8
+<Module>
+System.IO
+SystemWebDynamicData
+SystemData
+SystemServiceModelWeb
+SystemWeb
+MicrosoftVisualStudioWeb
+Mscorlib
+mscorlib
+get_CurrentThread
+get_PathInvalid
+Rebuild
+get_ANSICodePage
+get_OEMCodePage
+get_CodePage
+get_Usage
+get_Message
+RuntimeTypeHandle
+GetTypeFromHandle
+SystemWebMobile
+MicrosoftVSDesignerMobile
+Console
+Title
+SystemRuntimeWindowsRuntime
+WriteLine
+get_Done
+Type
+SystemCore
+AddInStore
+SetConsoleUICulture
+GetConsoleFallbackUICulture
+get_CurrentUICulture
+set_CurrentUICulture
+get_Culture
+set_Culture
+resourceCulture
+get_CurrentCulture
+WindowsBase
+Update
+EditorBrowsableState
+CompilerGeneratedAttribute
+GeneratedCodeAttribute
+DebuggerNonUserCodeAttribute
+NeutralResourcesLanguageAttribute
+DebuggableAttribute
+EditorBrowsableAttribute
+ComVisibleAttribute
+AssemblyKeyFileAttribute
+AssemblyTitleAttribute
+AssemblyDelaySignAttribute
+AssemblyFileVersionAttribute
+AssemblyInformationalVersionAttribute
+SatelliteContractVersionAttribute
+LoaderOptimizationAttribute
+AssemblyDescriptionAttribute
+AssemblyDefaultAliasAttribute
+CompilationRelaxationsAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+CLSCompliantAttribute
+AssemblySignatureKeyAttribute
+AssemblyCompanyAttribute
+RuntimeCompatibilityAttribute
+value
+AddInUtil.exe
+AssemblyRef
+System.Threading
+get_OutputEncoding
+SystemMessaging
+get_Warning
+ToString
+GetString
+Substring
+SystemRuntimeRemoting
+System.AddIn.Hosting
+SystemWebRouting
+SystemDrawing
+GetFullPath
+StartsWith
+System.ComponentModel
+AddInUtil
+SystemConfigurationInstall
+EcmaPublicKeyFull
+SharedLibPublicKeyFull
+SilverlightPlatformPublicKeyFull
+MicrosoftPublicKeyFull
+SilverlightPublicKeyFull
+SystemXml
+SystemRuntimeWindowsRuntimeUIXaml
+System
+System.AddIn
+resourceMan
+EcmaPublicKeyToken
+SharedLibPublicKeyToken
+SilverlightPlatformPublicKeyToken
+MicrosoftPublicKeyToken
+SilverlightPublicKeyToken
+SystemWebDynamicDataDesign
+MicrosoftWebDesign
+SystemDrawingDesign
+SystemDesign
+SystemWebExtensionsDesign
+SystemWebEntityDesign
+Main
+InformationalVersion
+get_ProductVersion
+get_Location
+SystemConfiguration
+System.Globalization
+LoaderOptimization
+System.Reflection
+AddInSegmentDirectoryNotFoundException
+ArgumentException
+Description
+StringComparison
+CultureInfo
+FileVersionInfo
+GetVersionInfo
+get_TextInfo
+MicrosoftVisualStudio
+SystemRuntimeSerializationFormattersSoap
+SystemNetHttp
+DailyBuildNumber
+VJSharpCodeProvider
+IFormatProvider
+get_ResourceManager
+System.CodeDom.Compiler
+MicrosoftVSDesigner
+get_UnknownParameter
+TextWriter
+get_Error
+.ctor
+BuildRevisionStr
+DailyBuildNumberStr
+DefaultAlias
+SystemNumerics
+System.Diagnostics
+SystemWebServices
+SystemEnterpriseServices
+System.Runtime.InteropServices
+System.Runtime.CompilerServices
+SystemDirectoryServices
+System.Resources
+System.Tools.Strings.resources
+DebuggingModes
+Strings
+args
+Equals
+System.Tools
+SystemWindowsForms
+MicrosoftVisualStudioWindowsForms
+RebuildAddIns
+UpdateAddIns
+SystemWebExtensions
+SystemWebRegularExpressions
+SystemComponentModelDataAnnotations
+SystemWebAbstractions
+SystemServiceProcess
+Format
+Object
+Copyright
+SystemDataOracleClient
+SystemManagement
+SystemDeployment
+get_MustNotSpecifyBothPipelineOrAddInRoot
+get_MustSpecifyPipelineOrAddInRoot
+MicrosoftJScript
+SystemNetHttpWebRequest
+System.Text
+SystemThreadingTasksDataflow
+EcmaPublicKey
+SharedLibPublicKey
+SilverlightPlatformPublicKey
+ASPBrowserCapsPublicKey
+MicrosoftPublicKey
+SilverlightPublicKey
+FXAssembly
+get_Assembly
+GetCallingAssembly
+ThisAssembly
+ASPBrowserCapsFactory
+op_Equality
+SystemSecurity
+IsNullOrEmpty
+AddInUtil.exe
+Microsoft Corporation
+Microsoft
+ .NET Framework
+ Microsoft Corporation.  All rights reserved.
+4.6.79.0
+4.0.0.0
+en-US
+$f:\dd\tools\devdiv\EcmaPublicKey.snk
+@002400000c800000140100000602000000240000525341310008000001000100613399aff18ef1a2c2514a273a42d9042b72321f1757102df9ebada69923e2738406c21e5b801552ab8d200a65a235e001ac9adc25f2d811eb09496a4c6a59d4619589c69f5baf0c4179a47311d92555cd006acc8b5959f2bd6e10e360c34537a1d266da8085856583c85d81da7f3ec01ed9564c58d93d713cd0172c8e23a10f0239b80c96b07736f5d8b022542a4e74251a5f432824318b3539a5a087f8e53d2f135f9ca47f3bb2e10aff0af0849504fb7cea3ff192dc8de0edad64c68efde34c56d302ad55fd6e80f302d5efcdeae953658d3452561b5f36c542efdbdd9f888538d374cef106acf7d93a4445c3c73cd911f0571aaf3d54da12b11ddec375b3
+a5a866e1ee186f807668209f3b11236ace5e21f117803a3143abb126dd035d7d2f876b6938aaf2ee3414d5420d753621400db44a49c486ce134300a2106adb6bdb433590fef8ad5c43cba82290dc49530effd86523d9483c00f458af46890036b0e2c61d077d7fbac467a506eba29e467a87198b053c749aa2a4d2840c784e6d
+WrapNonExceptionThrows
+2Microsoft.Build.Tasks.StronglyTypedResourceBuilder
+14.0.0.0
+lSystem.Resources.ResourceReader, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089#System.Resources.RuntimeResourceSet
+PADPADPLM
+Finished updating cache 
+Error: {0}
+Error: {0}: {1}
+QError: Specify the PipelineRoot or the AddInRoot, but not both.  Use -? for help.
+JError: Specify either the PipelineRoot or the AddInRoot.  Use -? for help.
+0Error: The path specified "{0}" is invalid.  {1}
+1Error: Unknown parameter "{0}".  Use -? for help.
+Microsoft (R) Add-In deployment cache updating utility version {0}
+Copyright (C) Microsoft Corporation. All rights reserved.
+AddInUtil [-PipelineRoot:<path>] [-AddInRoot:<path>] [-Rebuild] [-Silent]
+This tool updates the cache file in the specified folder, 
+informing the add-in model that new add-in segments have been deployed into 
+this folder.  The pipeline root should be a folder containing subfolders for 
+various add-in segments like host adapters, contracts, an optional AddIns 
+subfolder, etc.  The AddIn Root path should be a folder that contains one 
+subfolder for each add-in.
+ Options:
+  -Rebuild   Forcibly rebuild the cache file, even if not necessary.
+  -Silent    Ignore warnings about broken add-ins, etc.
+Warning: {0}
+JCnL`
+r%,Q
+?xYZ
+RSDS&
+Q?96\B
+AddInUtil.pdb
+_CorExeMain
+mscoree.dll
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"> 
+      <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"> 
+        <security> 
+          <requestedPrivileges> 
+            <requestedExecutionLevel 
+              level="asInvoker" 
+              uiAccess="false"/> 
+          </requestedPrivileges> 
+        </security> 
+      </trustInfo> 
+      <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1"> 
+        <application> 
+          <!-- Windows Vista and Server 2008 --> 
+           
+          <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}" /> 
+          <!-- Windows 7 and Server 2008 R2 --> 
+           
+          <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}" /> 
+          <!-- Windows 8 and Server 2012 --> 
+          <supportedOS Id="{4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38}" /> 
+          <!-- Windows 8.1 (Blue) and Server 2012 R2--> 
+           
+          <supportedOS Id="{1f676c76-80e1-4239-95bb-83d0f6d0da78}" /> 
+          <!-- Windows Threshold  --> 
+           
+          <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}" /> 
+        </application> 
+      </compatibility> 
+    </assembly>
+>0<0
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+150320173202Z
+160620173202Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:F528-3777-8A761%0#
+Microsoft Time-Stamp Service0
+H6uY2
+6:Z0
+:CCY
+t+'0
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+],'!
+/Gd(
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+140422173900Z
+150722173900Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+ a@S1
+pI'^|g
+LpE8-
+F0D1
+MOPR1301
+*31595+b4218f13-6fca-490f-9c47-3fc557dfc4400
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+100831221932Z
+200831222932Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+`  B
+vSl>
+_F1P
+`@V'
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+ycVD
+ED/_
+N=|)H
+`Ge`@N
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+1806
+http://microsoft.com0
+7V8w
+zC,%,
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+150601044856Z0#
+@6(F8
+*.:[N
+N0L0
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+141001181116Z
+160101181116Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+bs0Q
+F0D1
+MOPR1301
+*31642+c22c9936-b3c7-4271-a4bd-fe03fa72c3f00
+M0K0I
+Chttp://www.microsoft.com/pkiops/crl/MicCodSigPCA2011_2011-07-08.crl0a
+U0S0Q
+Ehttp://www.microsoft.com/pkiops/certs/MicCodSigPCA2011_2011-07-08.crt0
+3{O"
+uVGMtk
+-:7'G
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20110
+110708205909Z
+260708210909Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+nd5x
+!t%_
+'(8%
+!K>R
+x X,
+S0Q0O
+Ihttp://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^
+R0P0N
+Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0
+3http://www.microsoft.com/pkiops/docs/primarycps.htm0@
+e_.,>
+D=xz#
+*?*kXIc
+QEX82q'
+,: i
+WqVNHE
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2011
+1806
+http://microsoft.com0
+20150601044900.302Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:C0F4-3086-DEF81%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+150320173226Z
+160620173226Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:C0F4-3086-DEF81%0#
+Microsoft Time-Stamp Service0
+D'wWb
+wz2&
+*;H5
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+Br03!
+wl .
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:C0F4-3086-DEF81%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:57F6-C1E0-554C1+0)
+"Microsoft Time Source Master Clock0
+20150531233522Z
+20150601233522Z0s09
+1+0)0
+1(0&0
+5?Tn
+eQ6|
+Km#e1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+As6 u
+7kcpX
+!#Sk
+XWvO

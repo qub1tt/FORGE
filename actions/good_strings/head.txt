@@ -1,0 +1,208 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+l[^_]
+l[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+0[^]
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+[^_]
+ [^]
+ [^]
+[^_]
+[^_]
+Z[^]
+gfffS
+[^_]
+[^_]
+[^_]
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+uu;]
+[^_]
+\[^_]
+C,xr@
+CH r@
+[^_]
+bytes
+lines
+presume-input-pipe
+quiet
+silent
+verbose
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]... [FILE]...
+Print the first 10 lines of each FILE to standard output.
+With more than one FILE, precede each with a header giving the file name.
+With no FILE, or when FILE is -, read standard input.
+Mandatory arguments to long options are mandatory for short options too.
+  -c, --bytes=[-]N         print the first N bytes of each file;
+                             with the leading `-', print all but the last
+                             N bytes of each file
+  -n, --lines=[-]N         print the first N lines instead of the first 10;
+                             with the leading `-', print all but the last
+                             N lines of each file
+  -q, --quiet, --silent    never print headers giving file names
+  -v, --verbose            always print headers giving file names
+      --help     display this help and exit
+      --version  output version information and exit
+N may have a multiplier suffix: b 512, k 1024, m 1024*1024.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+%s: file has shrunk too much
+error reading %s
+error writing %s
+write error
+%s: number of bytes is too large
+cannot lseek %s
+%s: cannot lseek back to original position
+%s: cannot seek to offset %s
+%s: unable to restore file pointer to initial offset
+cannot reposition file pointer for %s
+%s==> %s <==
+standard input
+cannot open %s for reading
+closing %s
+invalid number of lines
+%s: %s
+invalid number of bytes
+number of bytes
+%s: %s is so large that it is not representable
+number of lines
+coreutils
+/usr/share/locale
+c:n:qv
+unrecognized option `-%c'
+Jim Meyering
+David MacKenzie
+5.97
+head
+GNU coreutils
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+/usr/src/coreutils/coreutils-5.97/lib/xstrtol.c
+0 <= strtol_base && strtol_base <= 36
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+memory exhausted
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__assert
+__errno
+__main
+_ctype_
+_read
+abort
+atexit
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fflush
+fputs
+free
+fstat
+fwrite
+getenv
+lseek
+malloc
+memchr
+memcpy
+memset
+open
+putc
+realloc
+setlocale
+strchr
+strcmp
+strerror
+strlen
+strncmp
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

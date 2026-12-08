@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+checkpoints/
+data/
+output_images/
+configs/cuckoo.yaml
+training_log*.txt
+test_results*.txt
+vt_api.txt
+vt_out/

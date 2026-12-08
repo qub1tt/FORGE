@@ -1,0 +1,178 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$$R@
+$UR@
+tQ=~
+u&C;]
+[^_]
+[^_]
+$#S@
+[^_]
+}$@;E
+9Wtb
+[^_]
+$4S@
+$US@
+$pS@
+$$T@
+$DT@
+$hT@
+95hp@
+5hp@
+[^_]
+$DV@
+$tV@
+$(W@
+$?W@
+ [^]
+ [^]
+<[^_]
+<[^_]
+$~X@
+=~X@
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+C0 J@
+C PA@
+C8t[@
+C@<r@
+[^_]
+$@[@
+append
+ignore-interrupts
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]... [FILE]...
+Copy standard input to each FILE, and also to standard output.
+  -a, --append              append to the given FILEs, do not overwrite
+  -i, --ignore-interrupts   ignore interrupt signals
+      --help     display this help and exit
+      --version  output version information and exit
+If a FILE is -, copy again to standard output.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+coreutils
+/usr/share/locale
+Richard M. Stallman
+David MacKenzie
+Mike Parker
+5.97
+GNU coreutils
+standard input
+standard output
+read error
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+memory exhausted
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fcntl
+fdopen
+fflush
+fileno
+fopen
+fputs
+free
+fwrite
+getenv
+malloc
+memcpy
+memset
+putc
+read
+realloc
+setlocale
+setvbuf
+signal
+strchr
+strcmp
+strerror
+strlen
+strncmp
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

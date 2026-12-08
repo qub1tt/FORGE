@@ -1,0 +1,616 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+p@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+ATUWVSH
+l$pM
+ [^_]A\
+AWAVAUATUWVSH
+l$ H
+T$@H
+T$8L
+\$@L
+D$HA
+T$0M
+\$ A
+\$HH
+\$8D
+X[^_]A\A]A^A_
+UWVSH
+([^_]
+WVSH
+ [^_
+ATUWVSH
+ [^_]A\
+\$8I
+t$8H
+ [^_]A\
+AUATUWVSH
+D$0H
+\$4H
+D$PraVG
+D$Ttnai1
+l$`H
+T$PH
+l$@A
+sgI)
+D$PGVar
+D$Tiant
+x[^_]A\A]
+UWVSH
+trIc
+8[^_]
+AWAVAUATUWVSH
+x[^_]A\A]A^A_
+\$PE
+D$(H
+l$8H
+t$0H
+l$ I
+T$PL
+l$hI
+D$hH
+L$PL
+t$(L
+l$ A
+t$ I
+d$PL
+L$XI
+AWAVAUATUWVSH
+x[^_]A\A]A^A_
+D$`H
+D$XI
+D$HH
+D$@I
+D$0H
+x[^_]A\A]A^A_
+x[^_]A\A]A^A_
+D$(M
+WVSH
+t$`M
+ [^_
+ [^_
+|$`H
+ [^_
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AWAVAUATUWVSH
+D$pH
+D$xH
+D$tH
+D$|H
+D$PH
+L$HI
+T$HH
+[^_]A\A]A^A_
+t$XH
+\$`H
+t$hI
+t$(H
+T$ H
+t$XH
+\$`H
+D$PH
+D$(H
+D$ M
+D$PH
+D$0L
+D$(M
+D$PH
+L$8L
+L$0I
+D$(L
+\$HH
+D$PL
+L$(H
+D$ I
+\$XH
+D$HI
+L$H1
+gvdb/gvdb-builder.c
+GLib-GIO
+size == 0
+index == guint32_from_le (item->assigned_index)
+item->child == NULL && item->table == NULL
+item->table == NULL
+children == i
+!item->value && !item->table && !item->child
+g_str_has_prefix (item->key, parent->key)
+!parent->value && !parent->table
+!item->parent && !item->sibling
+chunk->offset > result->len
+chunk->offset - result->len < 8
+result->len == chunk->offset
+file_builder_serialise
+file_builder_allocate_for_hash
+file_builder_add_hash
+gvdb_item_set_parent
+gvdb_item_set_hash_table
+gvdb_item_set_value
+gresource
+file
+File %s appears multiple times in the resource
+Failed to locate '%s' in any source directory
+Failed to locate '%s' in current directory
+xml-stripblanks
+to-pixdata
+Unknown processing option "%s"
+resource-XXXXXXXX
+Failed to create temp file: %s
+--nonet
+--output
+--noblanks
+to-pixbuf preprocessing requested but GDK_PIXBUF_PIXDATA not set and gdk-pixbuf-pixdata not found in path
+Error reading file %s: %s
+Error compressing file %s
+gresources
+prefix
+preprocess
+compressed
+alias
+Element <%s> not allowed inside <%s>
+Element <%s> not allowed at toplevel
+text may not appear inside <%s>
+extern
+G_GNUC_INTERNAL
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz_
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_
+target
+name of the output file
+FILE
+sourcedir
+The directories where files are to be read from (default to current directory)
+DIRECTORY
+generate
+Generate output in the format selected for by the target filename extension
+generate-header
+Generate source header
+generate-source
+Generate sourcecode used to link in the resource file into your code
+generate-dependencies
+Generate dependency list
+manual-register
+Don't automatically create and register resource
+internal
+Don't export functions; declare them G_GNUC_INTERNAL
+c-name
+C identifier name used for the generated source code
+glib20
+UTF-8
+Compile a resource specification into a resource file.
+Resource specification files have the extension .gresource.xml,
+and the resource file have the extension called .gresource.
+You should give exactly one file name
+XMLLINT
+xmllint
+XMLLINT not set and xmllint not found in path; skipping xml preprocessing.
+GDK_PIXBUF_PIXDATA
+gdk-pixbuf-pixdata
+.xml
+.gresource
+%s: %s.
+(uuay)
+Can't open temp file
+can't write to file %s
+#ifndef __RESOURCE_%s_H__
+#define __RESOURCE_%s_H__
+#include <gio/gio.h>
+%s GResource *%s_get_resource (void);
+%s void %s_register_resource (void);
+%s void %s_unregister_resource (void);
+#endif
+can't read back temporary file
+#include <gio/gio.h>
+#if defined (__ELF__) && ( __GNUC__ > 2 || (__GNUC__ == 2 && __GNUC_MINOR__ >= 6))
+# define SECTION __attribute__ ((section (".gresource.%s"), aligned (8)))
+#else
+# define SECTION
+#endif
+static const SECTION union { const guint8 data[%I64u]; const double alignment; void * const ptr;}  %s_resource_data = { {
+0x%2.2x
+} };
+static GStaticResource static_resource = { %s_resource_data.data, sizeof (%s_resource_data.data), NULL, NULL, NULL };
+%s GResource *%s_get_resource (void);
+GResource *%s_get_resource (void)
+  return g_static_resource_get_resource (&static_resource);
+%s void %s_unregister_resource (void);
+void %s_unregister_resource (void)
+  g_static_resource_fini (&static_resource);
+%s void %s_register_resource (void);
+void %s_register_resource (void)
+  g_static_resource_init (&static_resource);
+#ifdef G_HAS_CONSTRUCTORS
+#ifdef G_DEFINE_CONSTRUCTOR_NEEDS_PRAGMA
+#pragma G_DEFINE_CONSTRUCTOR_PRAGMA_ARGS(resource_constructor)
+#endif
+G_DEFINE_CONSTRUCTOR(resource_constructor)
+#ifdef G_DEFINE_DESTRUCTOR_NEEDS_PRAGMA
+#pragma G_DEFINE_DESTRUCTOR_PRAGMA_ARGS(resource_destructor)
+#endif
+G_DEFINE_DESTRUCTOR(resource_destructor)
+#else
+#warning "Constructor not supported on this compiler, linking in resources will not work"
+#endif
+static void resource_constructor (void)
+  g_static_resource_init (&static_resource);
+static void resource_destructor (void)
+  g_static_resource_fini (&static_resource);
+  If G_HAS_CONSTRUCTORS is true then the compiler support *both* constructors and
+  destructors, in a sane way, including e.g. on library unload. If not you're on
+  your own.
+  Some compilers need #pragma to handle this, which does not work with macros,
+  so the way you need to use this is (for constructors):
+  #ifdef G_DEFINE_CONSTRUCTOR_NEEDS_PRAGMA
+  #pragma G_DEFINE_CONSTRUCTOR_PRAGMA_ARGS(my_constructor)
+  #endif
+  G_DEFINE_CONSTRUCTOR(my_constructor)
+  static void my_constructor(void) {
+   ...
+#ifndef __GTK_DOC_IGNORE__
+#if  __GNUC__ > 2 || (__GNUC__ == 2 && __GNUC_MINOR__ >= 7)
+#define G_HAS_CONSTRUCTORS 1
+#define G_DEFINE_CONSTRUCTOR(_func) static void __attribute__((constructor)) _func (void);
+#define G_DEFINE_DESTRUCTOR(_func) static void __attribute__((destructor)) _func (void);
+#elif defined (_MSC_VER) && (_MSC_VER >= 1500)
+/* Visual studio 2008 and later has _Pragma */
+#define G_HAS_CONSTRUCTORS 1
+/* We do some weird things to avoid the constructors being optimized
+ * away on VS2015 if WholeProgramOptimization is enabled. First we
+ * make a reference to the array from the wrapper to make sure its
+ * references. Then we use a pragma to make sure the wrapper function
+ * symbol is always included at the link stage. Also, the symbols
+ * need to be extern (but not dllexport), even though they are not
+ * really used from another object file.
+/* We need to account for differences between the mangling of symbols
+ * for Win32 (x86) and x64 programs, as symbols on Win32 are prefixed
+ * with an underscore but symbols on x64 are not.
+#ifdef _WIN64
+#define G_MSVC_SYMBOL_PREFIX ""
+#else
+#define G_MSVC_SYMBOL_PREFIX "_"
+#endif
+#define G_DEFINE_CONSTRUCTOR(_func) G_MSVC_CTOR (_func, G_MSVC_SYMBOL_PREFIX)
+#define G_DEFINE_DESTRUCTOR(_func) G_MSVC_DTOR (_func, G_MSVC_SYMBOL_PREFIX)
+#define G_MSVC_CTOR(_func,_sym_prefix) \
+  static void _func(void); \
+  extern int (* _array ## _func)(void);              \
+  int _func ## _wrapper(void) { _func(); g_slist_find (NULL,  _array ## _func); return 0; } \
+  __pragma(comment(linker,"/include:" _sym_prefix # _func "_wrapper")) \
+  __pragma(section(".CRT$XCU",read)) \
+  __declspec(allocate(".CRT$XCU")) int (* _array ## _func)(void) = _func ## _wrapper;
+#define G_MSVC_DTOR(_func,_sym_prefix) \
+  static void _func(void); \
+  extern int (* _array ## _func)(void);              \
+  int _func ## _constructor(void) { atexit (_func); g_slist_find (NULL,  _array ## _func); return 0; } \
+   __pragma(comment(linker,"/include:" _sym_prefix # _func "_constructor")) \
+  __pragma(section(".CRT$XCU",read)) \
+  __declspec(allocate(".CRT$XCU")) int (* _array ## _func)(void) = _func ## _constructor;
+#elif defined (_MSC_VER)
+#define G_HAS_CONSTRUCTORS 1
+/* Pre Visual studio 2008 must use #pragma section */
+#define G_DEFINE_CONSTRUCTOR_NEEDS_PRAGMA 1
+#define G_DEFINE_DESTRUCTOR_NEEDS_PRAGMA 1
+#define G_DEFINE_CONSTRUCTOR_PRAGMA_ARGS(_func) \
+  section(".CRT$XCU",read)
+#define G_DEFINE_CONSTRUCTOR(_func) \
+  static void _func(void); \
+  static int _func ## _wrapper(void) { _func(); return 0; } \
+  __declspec(allocate(".CRT$XCU")) static int (*p)(void) = _func ## _wrapper;
+#define G_DEFINE_DESTRUCTOR_PRAGMA_ARGS(_func) \
+  section(".CRT$XCU",read)
+#define G_DEFINE_DESTRUCTOR(_func) \
+  static void _func(void); \
+  static int _func ## _constructor(void) { atexit (_func); return 0; } \
+  __declspec(allocate(".CRT$XCU")) static int (* _array ## _func)(void) = _func ## _constructor;
+#elif defined(__SUNPRO_C)
+/* This is not tested, but i believe it should work, based on:
+ * http://opensource.apple.com/source/OpenSSL098/OpenSSL098-35/src/fips/fips_premain.c
+#define G_HAS_CONSTRUCTORS 1
+#define G_DEFINE_CONSTRUCTOR_NEEDS_PRAGMA 1
+#define G_DEFINE_DESTRUCTOR_NEEDS_PRAGMA 1
+#define G_DEFINE_CONSTRUCTOR_PRAGMA_ARGS(_func) \
+  init(_func)
+#define G_DEFINE_CONSTRUCTOR(_func) \
+  static void _func(void);
+#define G_DEFINE_DESTRUCTOR_PRAGMA_ARGS(_func) \
+  fini(_func)
+#define G_DEFINE_DESTRUCTOR(_func) \
+  static void _func(void);
+#else
+/* constructors not supported for this compiler */
+#endif
+#endif /* __GTK_DOC_IGNORE__ */
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+g_converter_output_stream_new
+g_io_error_from_errno
+g_io_error_quark
+g_memory_output_stream_get_size
+g_memory_output_stream_new
+g_memory_output_stream_steal_data
+g_output_stream_close
+g_output_stream_write_all
+g_subprocess_new
+g_subprocess_wait_check
+g_zlib_compressor_new
+_glib_get_locale_dir
+g_ascii_table
+g_assertion_message_expr
+g_build_filename
+g_build_path
+g_clear_error
+g_file_get_contents_utf8
+g_file_open_tmp_utf8
+g_file_set_contents
+g_file_test_utf8
+g_find_program_in_path
+g_free
+g_getenv_utf8
+g_hash_table_destroy
+g_hash_table_foreach
+g_hash_table_insert
+g_hash_table_iter_init
+g_hash_table_iter_next
+g_hash_table_lookup
+g_hash_table_new_full
+g_hash_table_ref
+g_hash_table_size
+g_hash_table_unref
+g_malloc
+g_malloc0
+g_malloc0_n
+g_markup_collect_attributes
+g_markup_error_quark
+g_markup_parse_context_end_parse
+g_markup_parse_context_free
+g_markup_parse_context_get_element
+g_markup_parse_context_get_element_stack
+g_markup_parse_context_new
+g_markup_parse_context_parse
+g_mkstemp_utf8
+g_option_context_add_main_entries
+g_option_context_free
+g_option_context_new
+g_option_context_parse
+g_option_context_set_summary
+g_option_context_set_translation_domain
+g_path_get_basename
+g_path_get_dirname
+g_path_is_absolute
+g_print
+g_printerr
+g_queue_free
+g_queue_is_empty
+g_queue_new
+g_queue_pop_head
+g_queue_push_tail
+g_realloc
+g_return_if_fail_warning
+g_set_error
+g_set_error_literal
+g_slice_alloc
+g_slice_alloc0
+g_slice_free1
+g_str_equal
+g_str_has_prefix
+g_str_has_suffix
+g_str_hash
+g_strconcat
+g_strdup
+g_strerror
+g_strfreev
+g_string_append_len
+g_string_free
+g_string_insert_c
+g_string_new
+g_strsplit
+g_unlink
+g_variant_builder_add
+g_variant_builder_add_value
+g_variant_builder_end
+g_variant_builder_init
+g_variant_byteswap
+g_variant_get_normal_form
+g_variant_get_size
+g_variant_new_from_data
+g_variant_new_string
+g_variant_new_variant
+g_variant_ref_sink
+g_variant_store
+g_variant_type_checked_
+g_variant_unref
+g_object_unref
+libintl_bind_textdomain_codeset
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_setlocale
+libintl_textdomain
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_errno
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+abort
+calloc
+exit
+fclose
+fopen
+fprintf
+free
+fwrite
+malloc
+memcpy
+signal
+strchr
+strcmp
+strlen
+strncmp
+vfprintf
+_unlink
+_close
+libgio-2.0-0.dll
+libglib-2.0-0.dll
+libgobject-2.0-0.dll
+libintl-8.dll
+KERNEL32.dll
+msvcrt.dll

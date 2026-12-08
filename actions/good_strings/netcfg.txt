@@ -1,0 +1,459 @@
+!This program cannot be run in DOS mode.
+eRich
+.text
+`.rdata
+@.data
+.pdata
+@.didat
+.rsrc
+@.reloc
+T$8H
+\$0H
+L$ SUVWH
+(_^][
+H SH
+L$R3
+\$PA
+D$@D
+D$@E3
+t$ f
+t$03
+D$ H
+x UATAUAVAWH
+L$R3
+d$PA
+D$@L
+d$@H
+XD9%{
+HfE9 t
+T$HL
+d$H3
+T$@3
+D$(3
+T$@3
+D$0H
+A_A^A]A\]
+UATAUAVAWH
+D$0H
+CD$0H
+D$XH
+CD$XH
+\$pL
+t$hfD
+t$XH
+\$HL
+t$@fD
+t$0H
+A_A^A]A\]
+WAVAWH
+fB9,ru
+\$@H
+t$PH
+l$HH
+ A_A^_
+WAVAWH
+fD9<ru
+>L+w
+\$@H
+l$HH
+t$PH
+ A_A^_
+t$@H
+\$0H
+l$8H
+H9w s
+t$8H
+x AVH
+\$0H
+|$HH
+l$8H
+t$@H
+SVWAVAWH
+`A_A^_^[
+VWAVH
+T$H3
+t$HI
+D$PH
+|$PH
+\$@H
+ A^_^
+UVWATAUAVAWH
+l$(D
+t$ L
+D$@D
+l$(D
+l$(D
+T$@H
+t$@H
+D$@H
+D$@H
+t$@M
+fE94Gu
+t$8H
+D$PL
+t$0E3
+D$ I
+D$PH
+D$0L
+|$(D
+|$@H
+A_A^A]A\_^]
+t$ UWAVH
+} E3
+\$HA
+t$XH
+ A^_]
+L$HD
+D$@A
+D$8L
+D$HH
+|$@H
+WAVAWH
+D$PH
+T$PH
+t$PM
+D$PH
+D$PH
+|$PM
+l$(A
+l$(A
+|$PH
+l$(A
+\$XH
+l$`H
+t$hH
+0A_A^_
+UVWH
+WATAUAVAWH
+D$h3
+D$H 
+\$ M
+T$HH
+\$0L
+L$@D
+l$(H
+T$HE3
+t$ H
+t$0E
+t$(3
+D$H 
+L$hH3
+\$pI
+A_A^A]A\_
+UVWAVAWH
+D$03
+`A_A^_^]
+VWAVH
+u}H!x
+D$PI
+|$PH
+D$XH
+D$XH
+l$HH
+ A^_^
+UVWATAUAVAWH
+D$(3
+D$(3
+@A_A^A]A\_^]
+USVWAVH
+t$(A
+t$(A
+0A^_^[]
+@USVWAVH
+D$ 3
+D$(3
+0A^_^[]
+VWAVH
+D$HH
+|$HH
+l$PH
+ A^_^
+L$(H
+x AVH
+t]fD;1tWH
+tvfD;2tpH
+fD94ru
+sfD;
+\$0H
+l$8H
+t$@H
+|$HH
+UVWATAUAVAWH
+D;uX
+f;E@uLH
+PA_A^A]A\_^]
+@USVWATAVAWH
+fD;!
+D$ H
+0A_A^A\_^[]
+t$ UWAVH
+\$`I
+A^_]
+|$ UAVAWH
+\$`I
+A_A^]
+T$ H
+D$DDtQH
+D$T3
+VWAVH
+D$P3
+|$PH
+\$@H
+l$HH
+ A^_^
+USVWATAUAWH
+t4A9w
+t.HcC<
+Mg9L
+A_A]A\_^[]
+\$HH
+\$HH
+\$HH
+t$PH
+\$HH
+\$HH
+\$HH
+\$HH
+\$HH
+t$PH
+\$0H
+SVWAVH
+hA^_^[
+D$`H
+D$`H
+D$`H
+H9Q r
+t$8H
+\$0H
+T$(H
+T$(H
+H9y s
+l$8H
+\$0H
+t$@H
+w|L;
+\$0H
+l$8H
+t$@H
+rsL+
+\$0H
+t$8H
+` AVH
+D$ I;
+D$ H
+\$@H
+t$HH
+|$PL
+d$XH
+\$0H
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+D$8H
+D$8H
+D$@L
+D$@H
+T$8H
+T$8H
+T$@H
+\$0H
+x AVH
+\$0A
+l$8H
+t$@H
+|$HH
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+L$ H
+D$ f
+L$0f
+T$@f
+\$PH
+oD$ f
+oL$0f
+oT$@f
+o\$PH
+L$pH
+T$xL
+string too long
+invalid string position
+NetSetupApi.dll
+bad allocation
+RSDS
+netcfg.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$r
+.rdata$zzzdbg
+.xdata
+.xdata$x
+.didat$2
+.didat$3
+.didat$4
+.didat$6
+.didat$7
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.data$r
+.bss
+.pdata
+.didat$5
+.rsrc$01
+.rsrc$02
+NetSetupInitialize
+NetSetupClose
+RegOpenKeyW
+RegCloseKey
+ADVAPI32.dll
+FormatMessageW
+SetThreadPreferredUILanguages
+GetConsoleOutputCP
+HeapSetInformation
+GetModuleHandleW
+GetLastError
+ExitProcess
+GetWindowsDirectoryW
+HeapAlloc
+GetProcessHeap
+HeapFree
+ExpandEnvironmentStringsW
+KERNEL32.dll
+??0exception@@QEAA@AEBQEBD@Z
+??1exception@@UEAA@XZ
+??0exception@@QEAA@AEBV0@@Z
+memcpy_s
+memmove_s
+_vsnwprintf
+_putws
+_wsetlocale
+iswprint
+tolower
+exit
+wcscpy_s
+wcschr
+_wcsicmp
+?what@exception@@UEBAPEBDXZ
+wprintf
+wcsstr
+iswspace
+free
+malloc
+??0exception@@QEAA@AEBQEBDH@Z
+_callnewh
+_CxxThrowException
+??0exception@@QEAA@XZ
+__CxxFrameHandler3
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_fmode
+_commode
+msvcrt.dll
+??1type_info@@UEAA@XZ
+_lock
+_unlock
+__dllonexit
+_onexit
+?terminate@@YAXXZ
+CoInitializeEx
+CoUninitialize
+CoTaskMemFree
+CoCreateInstance
+ole32.dll
+OLEAUT32.dll
+SetupCopyOEMInfW
+SetupDiGetClassDevsW
+SetupDiEnumDeviceInfo
+SetupDiGetDeviceInstanceIdW
+SetupDiGetDeviceRegistryPropertyW
+SetupDiDestroyDeviceInfoList
+SETUPAPI.dll
+Sleep
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+VirtualQuery
+FreeLibrary
+ReleaseSRWLockExclusive
+AcquireSRWLockExclusive
+RaiseException
+GetProcAddress
+GetSystemInfo
+LoadLibraryExA
+VirtualProtect
+memset
+.?AVlogic_error@std@@
+.?AVlength_error@std@@
+.?AVout_of_range@std@@
+.?AVbad_alloc@std@@
+.?AVexception@@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    version="5.1.0.0"
+    processorArchitecture="amd64"
+    name="Microsoft.Windows.WindowsDeploymentServices.Management.Netcfg"
+    type="win32"
+<description>Netcfg</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="false"
+            />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+FxN;

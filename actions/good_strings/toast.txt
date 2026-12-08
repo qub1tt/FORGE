@@ -1,0 +1,361 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+-r+s
++arI
+&*Fr
+z*BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+<Module>
+toast.exe
+Program
+toast
+STGM
+ShellHelpers
+ShellIIDGuid
+IShellLinkW
+IPersistFile
+IPropertyStore
+CShellLink
+ErrorHelper
+mscorlib
+System
+Object
+Enum
+APP_ID
+Main
+PrintInstructions
+TryCreateShortcut
+InstallShortcut
+Windows
+Windows.UI.Notifications
+ToastNotification
+ShowToast
+Windows.Data.Xml.Dom
+XmlDocument
+SetSilent
+ToastActivated
+ToastDismissedEventArgs
+ToastDismissed
+ToastFailedEventArgs
+ToastFailed
+.ctor
+value__
+STGM_READ
+STGM_WRITE
+STGM_READWRITE
+STGM_SHARE_DENY_NONE
+STGM_SHARE_DENY_READ
+STGM_SHARE_DENY_WRITE
+STGM_SHARE_EXCLUSIVE
+STGM_PRIORITY
+STGM_CREATE
+STGM_CONVERT
+STGM_FAILIFTHERE
+STGM_DIRECT
+STGM_TRANSACTED
+STGM_NOSCRATCH
+STGM_NOSNAPSHOT
+STGM_SIMPLE
+STGM_DIRECT_SWMR
+STGM_DELETEONRELEASE
+System.Text
+StringBuilder
+GetPath
+GetIDList
+SetIDList
+GetDescription
+SetDescription
+GetWorkingDirectory
+SetWorkingDirectory
+GetArguments
+SetArguments
+GetHotKey
+SetHotKey
+GetShowCmd
+SetShowCmd
+GetIconLocation
+SetIconLocation
+SetRelativePath
+Resolve
+SetPath
+GetCurFile
+IsDirty
+Load
+Save
+SaveCompleted
+GetCount
+Microsoft.WindowsAPICodePack
+Microsoft.WindowsAPICodePack.Shell.PropertySystem
+PropertyKey
+GetAt
+MS.WindowsAPICodePack.Internal
+PropVariant
+GetValue
+SetValue
+Commit
+VerifySucceeded
+args
+shortcutPath
+message
+title
+imageURI
+sound
+useSound
+toastXml
+sender
+pszFile
+System.Runtime.InteropServices
+OutAttribute
+MarshalAsAttribute
+UnmanagedType
+cchMaxPath
+fFlags
+ppidl
+pidl
+cchMaxName
+pszName
+pszDir
+pszArgs
+wHotKey
+iShowCmd
+pszIconPath
+cchIconPath
+iIcon
+pszPathRel
+dwReserved
+hwnd
+pszFileName
+dwMode
+fRemember
+propertyCount
+propertyIndex
+InAttribute
+hresult
+System.Runtime.Versioning
+TargetFrameworkAttribute
+System.Reflection
+AssemblyTitleAttribute
+AssemblyDescriptionAttribute
+AssemblyConfigurationAttribute
+AssemblyCompanyAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+AssemblyTrademarkAttribute
+AssemblyCultureAttribute
+ComVisibleAttribute
+GuidAttribute
+AssemblyVersionAttribute
+AssemblyFileVersionAttribute
+System.Diagnostics
+DebuggableAttribute
+DebuggingModes
+System.Runtime.CompilerServices
+CompilationRelaxationsAttribute
+RuntimeCompatibilityAttribute
+Console
+WriteLine
+String
+op_Equality
+Environment
+Exit
+System.Threading
+Thread
+Sleep
+SpecialFolder
+GetFolderPath
+Concat
+System.IO
+File
+Exists
+Process
+GetCurrentProcess
+ProcessModule
+get_MainModule
+get_FileName
+Microsoft.WindowsAPICodePack.Shell
+SystemProperties
+AppUserModel
+get_ID
+IDisposable
+Dispose
+ToastNotificationManager
+ToastTemplateType
+GetTemplateContent
+XmlNodeList
+GetElementsByTagName
+System.Collections.Generic
+IReadOnlyList`1
+IXmlNode
+get_Item
+XmlNamedNodeMap
+get_Attributes
+GetNamedItem
+put_NodeValue
+XmlText
+CreateTextNode
+AppendChild
+System.Runtime.InteropServices.WindowsRuntime
+EventRegistrationToken
+Windows.Foundation
+TypedEventHandler`2
+add_Activated
+Func`2
+remove_Activated
+Action`1
+WindowsRuntimeMarshal
+AddEventHandler
+add_Dismissed
+remove_Dismissed
+add_Failed
+remove_Failed
+ToastNotifier
+CreateToastNotifier
+Show
+System.Core
+System.Linq
+Enumerable
+IEnumerable`1
+FirstOrDefault
+XmlElement
+CreateElement
+SelectSingleNode
+XmlAttribute
+CreateAttribute
+Boolean
+ToString
+ToLower
+put_Value
+SetNamedItem
+ToastDismissalReason
+get_Reason
+ComImportAttribute
+InterfaceTypeAttribute
+ComInterfaceType
+ClassInterfaceAttribute
+ClassInterfaceType
+UInt32
+Exception
+W'J?
+$000214F9-0000-0000-C000-000000000046
+$0000010b-0000-0000-C000-000000000046
+$886D8EEB-8CF2-4446-8D02-CDBA1DBDCF99
+$00021401-0000-0000-C000-000000000046
+.NETFramework,Version=v4.5
+FrameworkDisplayName
+.NET Framework 4.5
+toast
+Copyright 
+  2013
+$f1a26df0-6d7f-4869-b97c-b481f2ea0f34
+1.0.0.0
+WrapNonExceptionThrows
+RSDSv:
+c:\Projects\toaster\toast\obj\Release\toast.pdb
+_CorExeMain
+mscoree.dll
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+>0<0
+GlobalSign nv-sa1
+Root CA1
+GlobalSign Root CA0
+110413100000Z
+280128120000Z0R1
+GlobalSign nv-sa1(0&
+GlobalSign Timestamping CA - G20
+dZF/
+0Erm9
+b'_o
+@0>0<
+0402
+&https://www.globalsign.com/repository/03
+,0*0(
+"http://crl.globalsign.net/root.crl0
+0L1 0
+GlobalSign Root CA - R31
+GlobalSign1
+GlobalSign0
+110802100000Z
+190802100000Z0Z1
+GlobalSign nv-sa100.
+'GlobalSign CodeSigning CA - SHA256 - G20
+fv_t
+D-ALH
+S+W&
+N@\H
+2k0G
+@0>0<
+0402
+&https://www.globalsign.com/repository/06
+/0-0+
+%http://crl.globalsign.net/root-r3.crl0
+h1.?d
+,zi~
+Z^V3<
+^q;J
+GlobalSign nv-sa1(0&
+GlobalSign Timestamping CA - G20
+160524000000Z
+270624000000Z0`1
+GMO GlobalSign Pte Ltd100.
+'GlobalSign TSA for MS Authenticode - G20
+YR;B
+1R(n]@r<
+`,OX
+.ob]
+)N=S
+E0C0A
+0402
+&https://www.globalsign.com/repository/0
+;0907
+1http://crl.globalsign.com/gs/gstimestampingg2.crl0T
+H0F0D
+8http://secure.globalsign.com/cacert/gstimestampingg2.crt0
+d=h!"
+GlobalSign nv-sa100.
+'GlobalSign CodeSigning CA - SHA256 - G20
+160406144118Z
+170407144118Z0m1
+Wien1
+Wien1
+Jonathan Matthew Burke1
+Jonathan Matthew Burke0
+13t5
+O0M0A
+20402
+&https://www.globalsign.com/repository/0
+;0907
+1http://crl.globalsign.com/gs/gscodesignsha2g2.crl0
+8http://secure.globalsign.com/cacert/gscodesignsha2g2.crt08
+,http://ocsp2.globalsign.com/gscodesignsha2g20
+Cp?+
+Xm!R$
+uN]P
+0p0Z1
+GlobalSign nv-sa100.
+'GlobalSign CodeSigning CA - SHA256 - G2
+0h0R1
+GlobalSign nv-sa1(0&
+GlobalSign Timestamping CA - G2
+160906145113Z0#
+y0l0V
+T0R1
+GlobalSign nv-sa1(0&
+GlobalSign Timestamping CA - G2
+_\Z*[
+,!"vE
+kO{$G

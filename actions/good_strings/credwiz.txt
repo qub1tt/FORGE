@@ -1,0 +1,447 @@
+!This program cannot be run in DOS mode.
+-E/@i$A
+Richi$A
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+VtjA
+l$0H
+l$0E3
+T$xH
+\$PH
+l$XH
+t$`H
+t$ WH
+D$ H
+D$ H
+@USVWAVAWH
+D$ @8}
+A_A^_^[]
+@USVWATAUAVAWH
+D$(H
+L!l$0
+D$(E3
+D9u\t
+t$0H
+D$(H
+9EHu
+D$0H
+D$(A
+D9v 
+d$0H
+D$(H
+D$0H
+D$(A
+xA_A^A]A\_^[]
+\$(H
+\$@H
+D$h3
+L$hH
+\$PH
+uzE3
+\$0H
+l$8H
+t$@H
+t$ UWAWH
+L$ D
+t$ A
+t$xH
+D$8H
+L$ H
+D$pH
+\$PH
+A__]
+\$PH
+\$0H
+l$8H
+t$@H
+t$ UWAWH
+L$ D
+t$ A
+t$xH
+D$8H
+L$ H
+D$pH
+\$PH
+A__]
+x AVH
+t$0E3
+T$XH
+t$0D
+t$0A
+|$hH
+t$`H
+\$0H
+l$8H
+t$@H
+UVWATAUAVAWH
+L$(D
+L$ L
+A_A^A]A\_^]
+t$(H
+\$@H
+x AVH
+L$(L
+D$ L
+\$PH
+l$XH
+t$`H
+|$hH
+x ATAVAWH
+|$xH
+l$hH
+t$pH
+@A_A^A\
+\$0H
+l$8H
+t$@H
+UVWATAUAVAWH
+l$PE
+D$ A
+fD;m
+L$PH
+D$@3
+D$ D
+D$@D
+fD9(t
+L$@H
+A_A^A]A\_^]
+\$0H
+l$8H
+t$@H
+UVWATAUAVAWH
+L$B3
+d$@A
+D$@E
+D$ D
+fD;d$@
+D$@fD9 t
+|$@H
+|$@H
+D$ M
+l$0E3
+|$@D
+A_A^A]A\_^]
+D$ H
+\$@H
+l$HH
+t$PH
+\$PH
+t$`H
+t$ WH
+T$XH
+\$0E3
+\$ H
+\$PH
+l$`H
+t$hH
+@USVWATAVAWH
+L$Bf;
+u]E3
+u#E3
+`A_A^A\_^[]
+x UH
+|$0E
+|$!E3
+|$"A
+|$ 3
+D$!H
+|$`H
+D$hH
+L$0H
+D$@L
+D$0`
+D$Hh
+D8|$!t
+T$"H
+|$"@
+t$ D9
+t1E3
+t$ WH
+D$0E3
+T$0H
+D$8E3
+T$8H
+\$@@
+t$HH
+L$ E3
+\$PH
+\$0@
+t$8H
+t$ WH
+D$0H
+T$0H
+D$8E3
+T$8H
+\$@H
+t$HH
+D$@!D$0H
+|$(H
+D$xH
+D$ L
+D$@H
+L$xH
+\$`H
+t$hH
+D$@!D$0H
+|$(H
+D$xH
+D$ L
+D$@H
+L$xH
+\$`H
+t$hH
+L$ SUVWH
+(_^][
+UVWH
+D$(H
+t$ H
+t$(H
+M7H3
+D$0I;
+D$0H
+; ws
+\$(H
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+x AVH
+l$8H
+t$@H
+|$HH
+@66666
+@666
+@666\[
+RSDS/+
+credwiz.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+GetTokenInformation
+DuplicateToken
+ImpersonateLoggedOnUser
+RevertToSelf
+ADVAPI32.dll
+GetCommandLineW
+GetTempFileNameW
+SetEvent
+SleepEx
+WriteFile
+OpenProcess
+FormatMessageW
+ReadFile
+CreateFileW
+GetOverlappedResult
+GetTempPathW
+GetFileSizeEx
+GetLastError
+SetLastError
+GlobalFree
+LocalAlloc
+CreateEventW
+WaitForMultipleObjects
+CancelIo
+HeapSetInformation
+DuplicateHandle
+CloseHandle
+DeleteFileW
+LocalFree
+CreateThread
+KERNEL32.dll
+GetObjectW
+CreateFontIndirectW
+GDI32.dll
+SetWindowTextW
+EnableWindow
+SendMessageW
+GetDlgItemTextW
+SetWindowLongPtrW
+CheckRadioButton
+ShowWindow
+LoadStringW
+SendDlgItemMessageW
+GetDlgItem
+SetFocus
+GetWindowLongPtrW
+GetParent
+PostMessageW
+USER32.dll
+swscanf
+wcsncmp
+_XcptFilter
+_amsg_exit
+__getmainargs
+__set_app_type
+exit
+_exit
+_cexit
+_ismbblead
+__setusermatherr
+_initterm
+__C_specific_handler
+_acmdln
+_fmode
+_commode
+msvcrt.dll
+?terminate@@YAXXZ
+NetValidatePasswordPolicy
+NetApiBufferFree
+RpcAsyncInitializeHandle
+CryptProtectData
+CryptUnprotectData
+Sleep
+GetStartupInfoW
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+samcli.dll
+netutils.dll
+RPCRT4.dll
+CRYPT32.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-rtlsupport-l1-2-0.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+api-ms-win-core-libraryloader-l1-2-0.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+TpAllocWait
+TpWaitForWait
+TpReleaseWait
+RtlNtStatusToDosError
+NtClose
+NtOpenProcessToken
+TpSetWait
+NtAdjustPrivilegesToken
+NtPrivilegeCheck
+ntdll.dll
+RpcAsyncCancelCall
+RpcAsyncCompleteCall
+Ndr64AsyncClientCall
+I_RpcExceptionFilter
+RpcBindingFromStringBindingW
+RpcStringBindingComposeW
+RpcBindingSetAuthInfoExW
+RpcBindingFree
+RpcStringFreeW
+CredpEncodeSecret
+CredRestoreCredentials
+CredBackupCredentials
+ConvertStringSecurityDescriptorToSecurityDescriptorW
+PropertySheetW
+CreatePropertySheetPageW
+COMCTL32.dll
+GetOpenFileNameW
+GetSaveFileNameW
+COMDLG32.dll
+InitLocalMsCtfMonitor
+UninitLocalMsCtfMonitor
+MsCtfMonitor.DLL
+CommandLineToArgvW
+SHELL32.dll
+HeapAlloc
+HeapFree
+GetProcessHeap
+_vsnwprintf
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity
+    version="5.1.0.0"
+    processorArchitecture="amd64"
+    name="Microsoft.Windows.Security.CredWiz"
+    type="win32"
+    />
+  <description>Credential Backup and Restore Wizard</description>
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity
+        type="win32"
+        name="Microsoft.Windows.Common-Controls"
+        version="6.0.0.0"
+        processorArchitecture="*"
+        publicKeyToken="6595b64144ccf1df"
+        language="*"
+        />
+    </dependentAssembly>
+  </dependency>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel
+          level="asInvoker"
+          uiAccess="false"
+          />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <application  xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+      <dpiAware  xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware>
+    </windowsSettings>
+  </application>
+</assembly>
+,)2;:
+.73/79:
+73571
+73/(
+$+@A
++>= 
+\>]}
+KXKD

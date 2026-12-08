@@ -1,0 +1,375 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+`@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+WVSH
+ [^_
+T$hH
+T$PH
+WVSH
+ [^_
+ [^_
+D$`H
+T$(H
+T$(D
+D$,H
+D$`H
+UWVSH
+([^_]
+([^_]
+AUATUWVSH
+D$ H
+X[^_]A\A]
+FXE1
+D$0H
+FhE1
+D$0H
+T$LH
+T$LH
+ATUWVSH
+D$ H
+P[^_]A\
+t$8A
+T$LH
+T$LH
+UWVSH
+D$ H
+H[^_]
+T$<H
+T$<H
+UWVSH
+[^_]
+[^_]
+AWAVAUATUWVSH
+d$0L
+H[^_]A\A]A^A_
+D$0H
+D$8H
+t$ I
+WVSH
+t$ H
+UWVSH
+([^_]
+([^_]
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-A
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AUATUWVSA
+~PHc
+7~7H
+[^_]A\A]
+WVSH
+T$XL
+D$`H
+t$XL
+L$hH
+t$(H
+0[^_
+AWAVAUATUWVSH
+D$8H
+D$0M
+L$,E
+H[^_]A\A]A^A_
+DD$,
+|$0M
+D$8H
+HcD$<L
+AWAVAUATUWVSH
+8[^_]A\A]A^A_
+T$ L
+UWVSH
+T$(H
+L$(H
+[^_]
+D$DH
+T$(H
+D$DH
+T$(H
+D$DH
+T$(H
+Msg %ld, Level %d, State %d
+Server '%s', 
+Procedure '%s', 
+Line %d
+db-lib: Unable to set hint "%s"
+%d rows sent to SQL Server.
+Msg %d, Level %d
+DB-LIBRARY error:
+FreeBCP
+Can't connect to server "%s".
+set identity_insert %s on
+dbfcmd failed
+dbsqlexec failed
+SET FMTONLY ON %s SET FMTONLY OFF
+SET FMTONLY ON select * from %s SET FMTONLY OFF
+Error in dbnumcols
+Error in bcp_columns.
+Error in bcp_colfmt col %d
+Starting copy...
+bcp copy %s failed
+%d rows copied.
+Starting copy...
+set textsize %d 
+freebcp.c
+setoptions() could not set textsize at %s:%d
+setoptions() failed preparing options at %s:%d
+freebcp
+error reading options file "%s" at %s:%d
+setoptions() failed sending options at %s:%d
+usage:  freebcp [[database_name.]owner.]table_name|query {in | out | queryout } datafile
+        [-m maxerrors] [-f formatfile] [-e errfile]
+        [-F firstrow] [-L lastrow] [-b batchsize]
+        [-n] [-c] [-t field_terminator] [-r row_terminator]
+        [-U username] [-P password] [-I interfaces_file] [-S server] [-D database]
+        [-v] [-d] [-h "hint [,...]" [-O "set connection_option on|off, ...]"
+        [-A packet size] [-T text or image size] [-E]
+        [-i input_file] [-o output_file]
+        
+example: freebcp testdb.dbo.inserttest in inserttest.txt -S mssql -U guest -P password -c
+Out of memory!
+queryout
+Copy direction must be either 'in', 'out' or 'queryout'.
+freetds v1.00.24
+freebcp version %s
+m:f:e:F:L:b:t:r:U:P:i:I:S:h:T:A:o:O:0:C:ncEdvVD:
+DSQUERY
+-S must be supplied.
+Exactly one of options -c, -n, -f must be supplied.
+%s: unable to open %s: %s
+FREEBCP
+User name: "%s"
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+%s: 
+POSIXLY_CORRECT
+unknown option -- %s
+unknown option -- %c
+option doesn't take an argument -- %.*s
+ambiguous option -- %.*s
+option requires an argument -- %s
+option requires an argument -- %c
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+bcp_colfmt
+bcp_columns
+bcp_control
+bcp_exec
+bcp_getbatchsize
+bcp_init
+bcp_options
+bcp_readfmt
+dbcmd
+dbcoltype
+dberrhandle
+dbfcmd
+dbinit
+dblogin
+dbloginfree
+dbmsghandle
+dbnextrow
+dbnumcols
+dbresults
+dbsetifile
+dbsetlbool
+dbsetllong
+dbsetlname
+dbsqlexec
+tdsdbopen
+tdsdump_open
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__argv
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_errno
+_fmode
+_initterm
+_lock
+_onexit
+_strdup
+_stricmp
+_unlock
+abort
+atoi
+calloc
+exit
+fclose
+feof
+fgets
+fopen
+fprintf
+fputc
+free
+freopen
+fwrite
+getenv
+malloc
+memcpy
+memmove
+memset
+perror
+printf
+puts
+setlocale
+signal
+strchr
+strerror
+strlen
+strncmp
+vfprintf
+libsybdb-5.dll
+KERNEL32.dll
+msvcrt.dll

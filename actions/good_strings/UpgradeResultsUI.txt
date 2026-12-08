@@ -1,0 +1,526 @@
+!This program cannot be run in DOS mode.
+Rich1
+.text
+`.imrsiv
+.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+D$0A
+D$4A
+D$8A
+D$<H
+T$0H
+x ATAVAWH
+D$0D
+D$(I
+\$`H
+l$hH
+t$pH
+|$xH
+@A_A^A\
+D$0H
+L$0H
+L$0H
+L$0H
+L$0H
+s WH
+\$HH
+\$HH
+t$HH
+l$PH
+t$XH
+t$ WH
+D$ L
+(D$ H
+L$@H
+|$@H
+l$PH
+t$XH
+L$ UVWATAUAVAWH
+\$pH
+0A_A^A]A\_^]
+SVWAVAWH
+L$0H
+D$8H
+D$(L
+L$0H
+D$xL
+D$8H
+D$ H
+@A_A^_^[
+VWAVH
+!t$(H
+D$ L
+(D$ H
+L$PH
+l$`H
+0A^_^
+\$0H
+t$ WH
+D$hI
+T$0H
+D$4H
+D$8E3
+D$(L
+L$hH3
+\$pI
+t$ WAVAWH
+ Hci
+\$HH
+t$XH
+ A_A^_
+t$ WATAUAVAWH
+D$PH
+\$XH
+t$hH
+ A_A^A]A\_
+p WAVAWH
+\$XH
+(t$ H
+t$hH
+0A_A^_
+t$ WATAUAVAWH
+D$xH
+D$pD
+D$PH
+\$XH
+t$hH
+l$`H
+ A_A^A]A\_
+ Hcy H
+\$0H
+t$8H
+89:u!
+t$8H
+t$8H
+89:u!
+RDu;
+t$8H
+\$0H
+t$8H
+L$*f
+t$ H
+L$ H
+L$(tNH
+T$ H
+T$ E3
+L$0H3
+\$XH
+t$`H
+UVWAVAWH
+M/H3
+A_A^_^]
+UVWATAUAVAWH
+L$`H
+\$pH
+ A_A^A]A\_^]
+H SH
+VWAVH
+fE90t
+t3H+
+\$HH
+ A^_^
+L$ SUVWH
+(_^][
+T$ H
+D$(H
+\$`H
+VWATAVAWH
+\$XH
+ A_A^A\_^
+L$@E3
+L$@H
+\$0H
+\$0H
+t$@H
+WAVAWH
+|$HM
+t$HI
+t$PH
+ A_A^_
+WAVAWH
+\$@H
+t$PH
+l$HH
+ A_A^_
+89:u!
+t$8H
+\$@H
+D$@H
+\$@H
+t$PH
+p WH
+D$@A
+\$@H
+l$PH
+t$XH
+\$@H
+L$@D
+\$0H
+L$ H
+VWAUH
+L$XH
+L$hD
+L$hH
+D$XH
+D$(L
+L$PH
+L$XD
+L$XH
+0A]_^
+\$PH
+L$PH
+D$`H
+D$(A
+D$XE3
+\$@H
+L$HH
+L$HH
+\$@H
+D$PH
+D$0L
+D$(L
+L$PH3
+\$pH
+D$0E3
+D$(L
+T$ H
+L$PH3
+t$8H
+\$0H
+D$0L
+D$(H
+L$PH3
+\$0H
+t$8H
+|$@H
+\$0H
+H9A t
+A H;
+L$ E3
+h VWAVH
+L$`E3
+L$`L
+t$(H
+\$PH
+0A^_^
+UWATAVAWH
+D$ H!]
+D$(L
+\$ H
+D$ D
+D$(L
+M'H3
+A_A^A\_]
+L$@3
+\$0H
+t$8H
+x AVH
+D$PH
+L$PH
+\$0H
+t$@H
+|$HH
+K fE
+VWAVH
+t$xI
+D$`H
+T$hL
+\$PH
+0A^_^
+H SH
+D$03
+T$,H
+L$ A
+D$ 3
+L$0H3
+\$ UVWATAUAVAWH
+D$(M
+T$0L
+l$ L
+d$ A
+D$0H
+T$ I
+D$ H
+A_A^A]A\_^]
+ATAVAWH
+|$ H
+\$0A
+D$$I;
+D$$H
+L$ f
+: wxfD9:t
+D9=pB
+D$ H
+A_A^A\
+D$8H
+D$8H
+D$@L
+D$@H
+T$8H
+T$8H
+T$@H
+\$0H
+D$PH
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+HPQRAPAQH
+ AYAXZYX
+EtwEventRegister
+EtwEventUnregister
+EtwEventEnabled
+EtwEventWrite
+RG_F
+ETW0
+ChangePK_ButtonID
+ButtonID
+ActivityStoppedAutomatically
+UpgradeResultsUI_Stop
+UpgradeResultsUI_Start
+UpgradeResultsUI_UpgradeResults
+Succeeded
+OrignalProductId
+CurrentProductId
+1T>:
+Microsoft.Windows.Licensing.ChangePK
+RSDSq3/
+3o\F
+UpgradeResultsUI.pdb
+GCTL
+.text
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.imrsiv
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zETW0
+.rdata$zETW1
+.rdata$zETW2
+.rdata$zETW9
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+EventWriteTransfer
+RegCloseKey
+RegSetValueExW
+RegDeleteValueW
+RegOpenKeyExW
+RegQueryValueExW
+EventSetInformation
+EventRegister
+EventUnregister
+EventActivityIdControl
+ADVAPI32.dll
+HeapAlloc
+HeapFree
+GetModuleHandleExW
+GetProcessHeap
+GetProcAddress
+GetLastError
+LockResource
+LoadResource
+FindResourceExW
+VirtualQuery
+CloseHandle
+DeleteCriticalSection
+GetProductInfo
+KERNEL32.dll
+PostQuitMessage
+GetMessageW
+TranslateMessage
+DispatchMessageW
+USER32.dll
+memmove
+_purecall
+_vsnwprintf
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_wcmdln
+_fmode
+_commode
+_lock
+_unlock
+__dllonexit
+_onexit
+msvcrt.dll
+__CxxFrameHandler3
+?terminate@@YAXXZ
+ShellExecuteExW
+SHELL32.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+ntdll.dll
+CoCreateInstance
+CoTaskMemFree
+CoTaskMemAlloc
+ole32.dll
+RoInitialize
+RoUninitialize
+api-ms-win-core-winrt-l1-1-0.dll
+?FindDescendent@Element@DirectUI@@QEAAPEAV12@G@Z
+StrToID
+?SetLayoutPos@Element@DirectUI@@QEAAJH@Z
+?SetContentString@Element@DirectUI@@QEAAJPEBG@Z
+?Create@DUIXmlParser@DirectUI@@SAJPEAPEAV12@P6APEAVValue@2@PEBGPEAX@Z2P6AX11H2@Z2@Z
+?SetXMLFromResource@DUIXmlParser@DirectUI@@QEAAJIPEAUHINSTANCE__@@0@Z
+?CreateElement@DUIXmlParser@DirectUI@@QEAAJPEBGPEAVElement@2@1PEAKPEAPEAV32@@Z
+?AddListener@Element@DirectUI@@QEAAJPEAUIElementListener@2@@Z
+?Click@TouchButton@DirectUI@@SA?AVUID@@XZ
+DUI70.dll
+Windows.UI.Immersive.dll
+EventWrite
+Sleep
+GetStartupInfoW
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+UnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+memcpy
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity 
+processorArchitecture="amd64"
+version="5.1.0.0" 
+name="Microsoft.Windows.UpgradeResultsUI" type="win32" />
+<description>Upgrade Results</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="false"
+            />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+<duixml>
+<stylesheets>
+<style resid="PWL_style" base="ressheet(ImmersiveStyles, library(dui70.dll), dark)">
+<if class="norm_text">
+<RichText
+contentalign="topleft | wrapleft"
+accessible="true"
+accRole="statictext"
+</if>
+<if class="pwl_price">
+<RichText
+contentalign="topleft | wrapleft"
+accessible="true"
+accRole="statictext"/>
+</if>
+<if class="pwl_CheckBox">
+<touchcheckbox
+contentalign="topleft | wrapleft"
+ToggleOnClick="true"
+accessible="true"
+foreground="ImmersiveSaturatedPrimaryText"
+accrole="checkbutton"/>
+</if>
+<if class="pwl_progress_ring" >
+<ModernProgressRing
+width="20rp"
+height="20rp"
+foreground="ImmersiveSaturatedPrimaryText"
+margin="rect(20rp, 0rp, 5rp, 25rp)"/>
+</if>
+<if class="pwl_touch_hyper_link">
+<TouchHyperLink
+contentalign="topleft | wrapleft | endellipsis"
+accessible="true"
+cursor="hand"
+accdefaction="click"/>
+<if keyfocused="true">
+<TouchHyperLink
+contentalign="topleft | wrapleft | endellipsis | focusrect"/>
+</if>
+</if>
+<if class="wau_eula_link">
+<TouchHyperLink
+contentalign    = "topleft | wrapleft"
+accessible      = 'true'
+accrole         = 'link'
+cursor = "hand"
+</if>
+</style>
+</stylesheets>
+<Element resid="ResultsPage" id="atom(ResultsPage)" layout="borderlayout()" MinSize ="size(80rp, 249rp)" sheet="PWL_style" accessible="true">
+<Element layout = "flowlayout()" id = "atom(DescriptionMainWrapper)" layoutpos = "top">
+<RichText id = "atom(DescriptionMain)" class = "norm_text" layoutpos = "top" contentalign="wrapleft" overhang = "false"/>
+</Element>
+<Element layoutpos="top" height="20rp"/>
+<Element layout = "flowlayout()" id = "atom(DescriptionWrapper)" layoutpos = "top">
+<RichText id = "atom(ResultsMessage)" class = "norm_text" layoutpos = "top" accessible="true" contentalign="wrapleft" overhang = "false"/>
+</Element>
+<Element layoutpos="top" height="20rp"/>
+<Element layout = "flowlayout()" id = "atom(ErrorWrapper)" layoutpos = "top">
+<TouchHyperLink id = "atom(ErrorMessage)" class = "pwl_touch_hyper_link" layoutpos = "bottom" active="mouse|keyboard|pointer"/>
+</Element>
+<Element layout = "flowlayout()" id = "atom(DescriptionPKWrapper)" layoutpos = "top">
+<RichText id = "atom(DescriptionPK-XXXXX)" class = "norm_text" layoutpos = "top" contentalign="wrapleft" overhang = "false"/>
+</Element>
+<Element layout = "flowlayout()" id = "atom(Errorwrapper)" layoutpos = "bottom">
+<RichText id = "atom(PkeyErrorMsg)" margin = "rect(0rp, 0rp, 10rp, 25rp)" class = "norm_text" accessible="true" contentalign="wrapleft" foreground="ImmersiveStartInlineErrorText" overhang = "false"/>
+</Element>
+</Element>
+</duixml>

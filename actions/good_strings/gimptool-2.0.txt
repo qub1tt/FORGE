@@ -1,0 +1,666 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+`@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+WVSH
+ [^_
+ [^_
+\$ I
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AWAVAUATUWVSH
+|$XI
+d$PH
+l$HL
+t$@H
+t$8H
+|$0H
+D$(H
+h[^_]A\A]A^A_
+T$ L
+\$ H
+T$(L
+WVSH
+t$ I
+0[^_
+WVSH
+ [^_
+WVSH
+ [^_
+AWAVAUATUWVSH
+T$(H
+libgcj-16.dll
+_Jv_RegisterClasses
+gimp-2.8.exe
+gimp.exe
+\bin
+Cannot determine GIMP 2.8 installation location
+Cannot run '%s'
+No output from '%s'
+cmd.exe
+COMSPEC
+%s /c %s
+ -subsystem:windows
+ -link
+ -mwindows
+.cpp
+plug-in source %s is not a C or C++ file?
+.exe
+%s %s %s %s%s %s%s %s%s %s %s
+plug-ins
+gimp
+share
+scripts
+copy
+pkg-config --msvc-syntax
+pkg-config
+--libs gimpui-2.0
+--cflags gimpui-2.0
+prefix
+Usage: gimptool-2.0 [OPTION]...
+General options:
+  --help                  print this message
+  --quiet, --silent       don't echo build commands
+  --version               print the version of GIMP associated with this script
+  -n, --just-print, --dry-run, --recon
+                          don't actually run any commands; just print them
+Developer options:
+  --cflags                print the compiler flags that are necessary to
+                          compile a plug-in
+  --libs                  print the linker flags that are necessary to link a
+                          plug-in
+  --prefix=PREFIX         use PREFIX instead of the installation prefix that
+                          GIMP was built when computing the output for --cflags
+                          and --libs
+  --exec-prefix=PREFIX    use PREFIX instead of the installation exec prefix
+                          that GIMP was built when computing the output for
+                          --cflags and --libs
+  --msvc-syntax           print flags in MSVC syntax
+Installation directory options:
+  --prefix --exec-prefix --bindir --sbindir --libexecdir --datadir --sysconfdir
+  --sharedstatedir --localstatedir --libdir --infodir --mandir --includedir
+  --gimpplugindir --gimpdatadir
+The --cflags and --libs options can be appended with -noui to get appropriate
+settings for plug-ins which do not use GTK+.
+User options:
+  --build plug-in.c               build a plug-in from a source file
+  --install plug-in.c             same as --build, but installs the built
+                                  plug-in as well
+  --install-bin plug-in           install a compiled plug-in
+  --install-script script.scm     install a script-fu script
+  --uninstall-bin plug-in         remove a plug-in again
+  --uninstall-script plug-in      remove a script-fu script
+The --install and --uninstall options have "admin" counterparts (with
+prefix --install-admin instead of --install) that can be used instead to
+install/uninstall a plug-in or script in the machine directory instead of a
+user directory.
+For plug-ins which do not use GTK+, the --build and --install options can be
+appended with -noui for appropriate settings. For plug-ins that use GTK+ but
+not libgimpui, append -nogimpui.
+--just-print
+--dry-run
+--recon
+--help
+--prefix=
+--exec-prefix=
+--msvc-syntax
+cl -MD
+x86_64-w64-mingw32-gcc
+clang
+CFLAGS
+LDFLAGS
+LIBS
+/win32dev/_newdev/output/gimp/2.8.22/amd64
+${exec_prefix}
+--silent
+--version
+%d.%d.%d
+--includedir
+--variable=includedir gimp-2.0
+--cflags
+--cflags-noui
+--cflags gimp-2.0
+--cflags-nogimpui
+--cflags gimp-2.0 gtk+-2.0
+--libs
+--libs-noui
+--libs gimp-2.0
+--libs-nogimpui
+--libs gimp-2.0 gtk+-2.0
+--build
+--build-noui
+--build-nogimpui
+--install
+--install-noui
+--install-nogimpui
+--install-admin
+--install-admin-noui
+--install-admin-nogimpui
+--install-bin
+--install-admin-bin
+--uninstall-bin
+--uninstall-admin-bin
+--install-script
+--install-admin-script
+--uninstall-script
+--uninstall-admin-script
+Unrecognized switch %s
+--quiet
+${prefix}
+exec-prefix
+bindir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/bin
+sbindir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/sbin
+libexecdir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/libexec
+datadir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/share
+datarootdir
+sysconfdir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/etc
+sharedstatedir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/com
+localstatedir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/var
+libdir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/lib
+infodir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/share/info
+mandir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/share/man
+gimpplugindir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/lib/gimp/2.0
+gimpdatadir
+/win32dev/_newdev/output/gimp/2.8.22/amd64/share/gimp/2.0
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 5.4.0-r3 p1.3, pie-0.6.5) 5.4.0
+GCC: (Gentoo 5.4.0-r3 p1.3, pie-0.6.5) 5.4.0
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 5.4.0-r3 p1.3, pie-0.6.5) 5.4.0
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 4.9.3 p1.0, pie-0.6.2) 4.9.3
+GCC: (Gentoo 5.4.0-r3 p1.3, pie-0.6.5) 5.4.0
+gimp_directory
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleHandleA
+GetProcAddress
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_lock
+_onexit
+_pclose
+_popen
+_unlock
+abort
+calloc
+exit
+fgets
+fprintf
+free
+fwrite
+getenv
+malloc
+memcpy
+signal
+strchr
+strcmp
+strlen
+strncmp
+strrchr
+system
+vfprintf
+g_ascii_strcasecmp
+g_ascii_strncasecmp
+g_build_filename
+g_build_path
+g_find_program_in_path
+g_mkdir_with_parents
+g_print
+g_printerr
+g_shell_quote
+g_str_has_prefix
+g_strconcat
+g_strdup
+g_strdup_printf
+libgimpbase-2.0-0.dll
+KERNEL32.dll
+msvcrt.dll
+libglib-2.0-0.dll
+gimptool-2.0.exe.debug
+.gnu_debuglink
+__imp_GetStartupInfoA
+__imp_g_shell_quote
+__imp_abort
+__lib64_libkernel32_a_iname
+__imp__fmode
+__imp__lock
+__imp_RtlVirtualUnwind
+__imp_calloc
+__imp___dllonexit
+__imp__acmdln
+__imp_DeleteCriticalSection
+__imp_g_ascii_strcasecmp
+__imp__amsg_exit
+__imp_g_strdup
+__imp__pclose
+__imp_g_str_has_prefix
+__imp_getenv
+libglib_2_0_0_dll_iname
+__imp_g_printerr
+__imp_GetCurrentThreadId
+__imp_g_mkdir_with_parents
+__imp_strcmp
+__imp___C_specific_handler
+__imp_strrchr
+__imp_GetLastError
+__imp_free
+__imp_RtlLookupFunctionEntry
+__imp_g_find_program_in_path
+__imp_LeaveCriticalSection
+__imp_GetTickCount
+__imp_g_print
+__imp_GetSystemTimeAsFileTime
+__imp_gimp_directory
+__IAT_end__
+__imp_memcpy
+__imp_RtlAddFunctionTable
+_head_libglib_2_0_0_dll
+__imp_fwrite
+__imp___getmainargs
+_head_lib64_libkernel32_a
+__imp_g_build_filename
+_head_lib64_libmsvcrt_a
+__imp_EnterCriticalSection
+__imp_system
+__imp_GetCurrentProcessId
+__imp___lconv_init
+__imp_TerminateProcess
+__imp_GetProcAddress
+__imp_signal
+__imp_GetModuleHandleA
+__imp_QueryPerformanceCounter
+__imp_g_ascii_strncasecmp
+__imp_strlen
+__imp_malloc
+__imp_InitializeCriticalSection
+__imp_exit
+__imp_vfprintf
+__imp___initenv
+__IAT_start__
+__imp_g_build_path
+__imp__cexit
+__imp_UnhandledExceptionFilter
+__imp_SetUnhandledExceptionFilter
+__imp__onexit
+__imp_Sleep
+__imp___setusermatherr
+__imp_TlsGetValue
+__imp_fprintf
+__imp_VirtualProtect
+__imp_g_strconcat
+__imp_VirtualQuery
+__imp__initterm
+__imp___iob_func
+__imp_strncmp
+__imp_strchr
+__imp__popen
+__imp__unlock
+__imp___set_app_type
+__imp_fgets
+_head_libgimpbase_2_0_0_dll
+__imp_RtlCaptureContext
+__imp_GetCurrentProcess
+libgimpbase_2_0_0_dll_iname
+__imp_g_strdup_printf
+__lib64_libmsvcrt_a_iname
+>0<0
+AddTrust AB1&0$
+AddTrust External TTP Network1"0 
+AddTrust External CA Root0
+050607080910Z
+200530104838Z0
+Salt Lake City1
+The USERTRUST Network1!0
+http://www.usertrust.com1
+UTN-USERFirst-Object0
+=0;09
+3http://crl.usertrust.com/AddTrustExternalCARoot.crl05
+)0'0%
+http://ocsp.usertrust.com0
+9f*<Z,m
+&I+j
+9%^c
+Salt Lake City1
+The USERTRUST Network1!0
+http://www.usertrust.com1
+UTN-USERFirst-Object0
+151231000000Z
+190709184036Z0
+Greater Manchester1
+Salford1
+COMODO CA Limited1*0(
+!COMODO SHA-1 Time Stamping Signer0
+RSBm"
+tPC}
+*TzP
+WvBo
+k-3k
+;0907
+1http://crl.usertrust.com/UTN-USERFirst-Object.crl05
+)0'0%
+http://ocsp.usertrust.com0
+3$@@
+HA=\
+Salt Lake City1
+The USERTRUST Network1!0
+http://www.usertrust.com1
+UTN-USERFirst-Object0
+110824000000Z
+200530104838Z0{1
+Greater Manchester1
+Salford1
+COMODO CA Limited1!0
+COMODO Code Signing CA 20
+"%jl
+O1[P!
+w#*OY
+;0907
+1http://crl.usertrust.com/UTN-USERFirst-Object.crl0t
+h0f0=
+1http://crt.usertrust.com/UTNAddTrustObject_CA.crt0%
+http://ocsp.usertrust.com0
+]ZB^
+Y.yI
+mP5\
+=q/;
+<a~^I
+Greater Manchester1
+Salford1
+COMODO CA Limited1!0
+COMODO Code Signing CA 20
+160328000000Z
+190328235959Z0
+10001
+Ljubljana1
+Herbersteinova 291
+Jernej Simon
+Jernej Simon
+Fbm~
+%S lU
+b*ZCAD
+?0=0;
+0+0)
+https://secure.comodo.net/CPS0A
+:0806
+0http://crl.comodoca.com/COMODOCodeSigningCA2.crl0r
+f0d0<
+0http://crt.comodoca.com/COMODOCodeSigningCA2.crt0$
+http://ocsp.comodoca.com0
+jernej@simoncic.si0
+ioQVm
+Greater Manchester1
+Salford1
+COMODO CA Limited1!0
+COMODO Code Signing CA 2
+RL|/m
+Salt Lake City1
+The USERTRUST Network1!0
+http://www.usertrust.com1
+UTN-USERFirst-Object
+9%^c
+170510150830Z0#
+A4K0
+~8x"
+;4=#
+W?sz
+8dlC
+N0L0
+wqE[
+Greater Manchester1
+Salford1
+COMODO CA Limited1#0!
+COMODO RSA Code Signing CA0
+160325000000Z
+210325235959Z0
+10001
+Ljubljana1
+Herbersteinova 291
+Jernej Simon
+Jernej Simon
+N&uz
+?0=0;
+0+0)
+https://secure.comodo.net/CPS0C
+<0:08
+2http://crl.comodoca.com/COMODORSACodeSigningCA.crl0t
+h0f0>
+2http://crt.comodoca.com/COMODORSACodeSigningCA.crt0$
+http://ocsp.comodoca.com0
+jernej@simoncic.si0
+AqAthzjp
+R6/s/;
+/Y[;
+Greater Manchester1
+Salford1
+COMODO CA Limited1+0)
+"COMODO RSA Certification Authority0
+130509000000Z
+280508235959Z0}1
+Greater Manchester1
+Salford1
+COMODO CA Limited1#0!
+COMODO RSA Code Signing CA0
+#KKc
+:3FPs
+^Lby
+E0C0A
+;http://crl.comodoca.com/COMODORSACertificationAuthority.crl0q
+e0c0;
+/http://crt.comodoca.com/COMODORSAAddTrustCA.crt0$
+http://ocsp.comodoca.com0
+TQ-R
+DvWj
+~ wa
+zi'e
+{:Q9
+SN20s
+Greater Manchester1
+Salford1
+COMODO CA Limited1#0!
+COMODO RSA Code Signing CA
+wqE[
+tdG0
+\p. 
+sq}`
+20170510154034Z
+Greater Manchester1
+Salford1
+COMODO CA Limited1,0*
+#COMODO SHA-256 Time Stamping Signer
+9Uw0
+Salt Lake City1
+The USERTRUST Network1!0
+http://www.usertrust.com1
+UTN-USERFirst-Object0
+151231000000Z
+190709184036Z0
+Greater Manchester1
+Salford1
+COMODO CA Limited1,0*
+#COMODO SHA-256 Time Stamping Signer0
+z%$"
+Q@5g
+9sI9
+fO\r6{
+'1Oqtn
+lZGfD{
+;0907
+1http://crl.usertrust.com/UTN-USERFirst-Object.crl05
+)0'0%
+http://ocsp.usertrust.com0
+Salt Lake City1
+The USERTRUST Network1!0
+http://www.usertrust.com1
+UTN-USERFirst-Object
+9Uw0
+170510154034Z0+
+6R}O
+R`=?
+*,P:
+;k'T
+eS0~whW
+Eg@R
+Ns2:
+t!|3
+!`%Z

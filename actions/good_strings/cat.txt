@@ -1,0 +1,206 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$@`@
+$g`@
+$Dc@
+$|c@
+$2d@
+[^_]
+,[^_]
+$2d@
+$2d@
+$ae@
+$ae@
+$`2@
+= `@
+$2d@
+[^_]
+$#f@
+[^_]
+}$@;E
+9Wtb
+[^_]
+$4f@
+$Uf@
+$pf@
+$$g@
+$Dg@
+$hg@
+[^_]
+$Hi@
+$ti@
+$Tj@
+5,`@
+ [^]
+ [^]
+[^_]
+[^_]
+<[^_]
+<[^_]
+$~k@
+=~k@
+,[^_]
+[^_]
+=0`@
+54`@
+[^_]
+[^_]
+[^_]
+[^_]
+C,HQ@
+C0PQ@
+C pH@
+C8tn@
+[^_]
+$@n@
+                 0
+Try `%s --help' for more information.
+Usage: %s [OPTION] [FILE]...
+Concatenate FILE(s), or standard input, to standard output.
+  -A, --show-all           equivalent to -vET
+  -b, --number-nonblank    number nonblank output lines
+  -e                       equivalent to -vE
+  -E, --show-ends          display $ at end of each line
+  -n, --number             number all output lines
+  -s, --squeeze-blank      never more than one single blank line
+  -t                       equivalent to -vT
+  -T, --show-tabs          display TAB characters as ^I
+  -u                       (ignored)
+  -v, --show-nonprinting   use ^ and M- notation, except for LFD and TAB
+      --help     display this help and exit
+      --version  output version information and exit
+With no FILE, or when FILE is -, read standard input.
+Examples:
+  %s f - g  Output f's contents, then standard input, then g's contents.
+  %s        Copy standard input to standard output.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+write error
+number-nonblank
+number
+squeeze-blank
+show-nonprinting
+show-ends
+show-tabs
+show-all
+help
+version
+coreutils
+/usr/share/locale
+benstuvAET
+closing standard input
+%s: input file is output file
+Richard M. Stallman
+Torbjorn Granlund
+5.97
+GNU coreutils
+standard output
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+memory exhausted
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+_read
+_write
+abort
+atexit
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fflush
+fputs
+free
+fstat
+getenv
+getpagesize
+malloc
+memcpy
+memmove
+memset
+open
+putc
+realloc
+setlocale
+strchr
+strcmp
+strerror
+strlen
+strncmp
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

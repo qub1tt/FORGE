@@ -1,0 +1,585 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+7^Z*
+"uys
+*B\@
+}-JG
+&+?~
++!(J
+BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+<Module>
+PdbDownloader.exe
+PdbDownloaderCommand
+Microsoft.ConcurrencyVisualizer
+PdbInfo
+PdbDownloader
+SymRegisterCallbackProc64
+SymFindFileInPathProc
+SymbolServerCallback
+PdbDownloaderNativeMethods32
+PdbDownloaderNativeMethods64
+Microsoft.ConcurrencyVisualizer.Common
+CommandReader
+mscorlib
+System
+Object
+MulticastDelegate
+.ctor
+get_Debug
+set_Debug
+get_PdbFile
+set_PdbFile
+Guid
+get_PdbGuid
+set_PdbGuid
+get_PdbAge
+set_PdbAge
+get_SymPath
+set_SymPath
+get_ImageFile
+set_ImageFile
+get_PdbDestination
+set_PdbDestination
+ReadCommandErrors
+get_ParsingResults
+set_ParsingResults
+SetProperties
+<Debug>k__BackingField
+<PdbFile>k__BackingField
+<PdbGuid>k__BackingField
+<PdbAge>k__BackingField
+<SymPath>k__BackingField
+<ImageFile>k__BackingField
+<PdbDestination>k__BackingField
+<ParsingResults>k__BackingField
+Debug
+PdbFile
+PdbGuid
+PdbAge
+SymPath
+ImageFile
+PdbDestination
+ParsingResults
+get_Name
+set_Name
+get_Signature
+set_Signature
+get_Age
+set_Age
+<Name>k__BackingField
+<Signature>k__BackingField
+<Age>k__BackingField
+Name
+Signature
+SSRVOPTGUIDPTR
+fakeHandle
+extraSearchPaths
+command
+IDiaDataSource
+Dia2Lib
+diaDataSource
+Main
+HandleCommandLineError
+System.Collections.Generic
+IEnumerable`1
+DisplayParametersOnSameTypeOfError
+GenerateHelpString
+Func`1
+RunAndDisplayLastWin32Error
+InitializeSymbolApi
+SetDebugModeOnDbgHelp
+SetDebugModeOnSymSrv
+DownloadPdb
+IsNotValidPdb
+IsSymbolStore
+GetHeaderString
+Invoke
+IAsyncResult
+AsyncCallback
+BeginInvoke
+EndInvoke
+SymInitializeW
+SymSetOptions
+SymGetOptions
+System.Text
+StringBuilder
+SymFindFileInPathW
+SymRegisterCallbackW64
+SymbolServerSetOptions
+SymSrvIsStoreW
+args
+value
+name
+signature
+errorMessage
+parameters
+function
+friendlyErrorMsg
+fileName
+pdbInfo
+pathFragment
+object
+method
+hProcess
+ActionCode
+CallbackData
+UserContext
+callback
+result
+System.Runtime.InteropServices
+MarshalAsAttribute
+UnmanagedType
+info
+action
+data
+context
+processHandle
+userSearchPath
+invadeProcess
+symOptions
+searchPath
+three
+flags
+filePath
+process
+callbackFunction
+userContext
+options
+path
+System.Runtime.Versioning
+TargetFrameworkAttribute
+ComVisibleAttribute
+CLSCompliantAttribute
+System.Reflection
+AssemblyTitleAttribute
+AssemblyDescriptionAttribute
+AssemblyDefaultAliasAttribute
+AssemblyCompanyAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+AssemblyVersionAttribute
+AssemblyFileVersionAttribute
+AssemblyInformationalVersionAttribute
+System.Resources
+SatelliteContractVersionAttribute
+NeutralResourcesLanguageAttribute
+AssemblyDelaySignAttribute
+AssemblyKeyFileAttribute
+AssemblySignatureKeyAttribute
+System.Runtime.CompilerServices
+RuntimeCompatibilityAttribute
+AssemblyConfigurationAttribute
+AssemblyTrademarkAttribute
+AssemblyCultureAttribute
+System.Security.Permissions
+SecurityPermissionAttribute
+SecurityAction
+System.Diagnostics
+DebuggableAttribute
+DebuggingModes
+CompilationRelaxationsAttribute
+ReadCommand
+CompilerGeneratedAttribute
+VerbatimStringTryParser
+TryParser`1
+GetMandatoryParameter
+TryParse
+Empty
+Int32
+GetOptionalParameter
+GetQualifier
+String
+IsNullOrWhiteSpace
+ArgumentException
+Equals
+ToString
+Concat
+<>c__DisplayClass1
+pdbFile
+<Main>b__0
+Console
+WriteLine
+System.IO
+Path
+GetFileName
+Write
+Directory
+Exists
+DirectoryInfo
+CreateDirectory
+Combine
+File
+Copy
+Exception
+get_Message
+GetMissedMandatoryParameters
+GetParseFailures
+GetDuplicatedParameters
+IEnumerator`1
+GetEnumerator
+get_Current
+System.Collections
+IEnumerator
+MoveNext
+IDisposable
+Dispose
+Assembly
+GetExecutingAssembly
+get_FullName
+get_WindowWidth
+Module
+get_ManifestModule
+HelpString
+IOException
+Marshal
+GetLastWin32Error
+System.ComponentModel
+Win32Exception
+Utils
+get_IsProcess32Bit
+<SetDebugModeOnDbgHelp>b__3
+Process
+CS$<>9__CachedAnonymousMethodDelegate4
+UIntPtr
+op_Explicit
+IntPtr
+Zero
+Microsoft.ConcurrencyVisualizer.Profiling.Symbols
+DiaLoader
+GetDiaSourceObject
+set_Length
+GetExtension
+IsNullOrEmpty
+get_Chars
+Substring
+Char
+Split
+loadAndValidateDataFromPdb
+COMException
+StringComparison
+IndexOf
+StartsWith
+System.Globalization
+CultureInfo
+get_CurrentCulture
+get_Location
+FileVersionInfo
+GetVersionInfo
+get_ProductVersion
+IFormatProvider
+Format
+.cctor
+DllImportAttribute
+ref/x86/dbghelp.dll
+ref/x86/symsrv.dll
+ref/X86/dbghelp.dll
+ref/AMD64/dbghelp.dll
+ref/AMD64/symsrv.dll
+_VtblGap1_2
+pdbPath
+pcsig70
+GuidAttribute
+TypeIdentifierAttribute
+ComImportAttribute
+InterfaceTypeAttribute
+ComInterfaceType
+System.Security
+UnverifiableCodeAttribute
+RSA1
+(]b,
+=t]o-
+$79F1BB5F-B66E-48E5-B6A9-1545C323CA3D
+).NETFramework,Version=v4.5,Profile=Client
+FrameworkDisplayName
+PdbDownloader.exe
+Microsoft Corporation
+ Microsoft
+ Visual Studio
+ 2012
+ Microsoft Corporation. All rights reserved.
+11.0.50727.1
+11.0.0.0
+en-US
+%F:\dd\tools\devdiv\FinalPublicKey.snk
+@002400000c800000140100000602000000240000525341310008000001000100613399aff18ef1a2c2514a273a42d9042b72321f1757102df9ebada69923e2738406c21e5b801552ab8d200a65a235e001ac9adc25f2d811eb09496a4c6a59d4619589c69f5baf0c4179a47311d92555cd006acc8b5959f2bd6e10e360c34537a1d266da8085856583c85d81da7f3ec01ed9564c58d93d713cd0172c8e23a10f0239b80c96b07736f5d8b022542a4e74251a5f432824318b3539a5a087f8e53d2f135f9ca47f3bb2e10aff0af0849504fb7cea3ff192dc8de0edad64c68efde34c56d302ad55fd6e80f302d5efcdeae953658d3452561b5f36c542efdbdd9f888538d374cef106acf7d93a4445c3c73cd911f0571aaf3d54da12b11ddec375b3
+a5a866e1ee186f807668209f3b11236ace5e21f117803a3143abb126dd035d7d2f876b6938aaf2ee3414d5420d753621400db44a49c486ce134300a2106adb6bdb433590fef8ad5c43cba82290dc49530effd86523d9483c00f458af46890036b0e2c61d077d7fbac467a506eba29e467a87198b053c749aa2a4d2840c784e6d
+WrapNonExceptionThrows
+System.Security.Permissions.SecurityPermissionAttribute, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+SkipVerification
+RSDSu^
+f:\binaries\Intermediate\ConcurrencyVisualizer\razzle.pdbdownloader.csproj_1158249414\objr\x86\PdbDownloader.pdb
+_CorExeMain
+mscoree.dll
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="1.0.0.0" name="MyApplication.app"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+>0<0
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+111010203225Z
+130110203225Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+r>}.
+C$dZ
+AeGn7
+k.[0
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+ldr(
+=Em,
+L;>/
+mM7X
+4]Z%
+1QVd
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+110725204219Z
+121025204219Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:9E78-864B-039D1%0#
+Microsoft Time-Stamp Service0
+MVqS
+? }m/X
+68Z0
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+100831221932Z
+200831222932Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+`  B
+vSl>
+_F1P
+`@V'
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+ycVD
+ED/_
+N=|)H
+`Ge`@N
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+1@0>
+http://microsoft.com0
+Wa7r
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+120727014751Z0#
+%t~}
+tg>P
+q!R"G
+N0L0
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+120707001432Z
+131007001432Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+=X?,
+]::H
+*D>8
+M0K0I
+Chttp://www.microsoft.com/pkiops/crl/MicCodSigPCA2011_2011-07-08.crl0a
+U0S0Q
+Ehttp://www.microsoft.com/pkiops/certs/MicCodSigPCA2011_2011-07-08.crt0
+s{B.>[
+A'MP
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20110
+110708205909Z
+260708210909Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+nd5x
+!t%_
+'(8%
+!K>R
+x X,
+S0Q0O
+Ihttp://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^
+R0P0N
+Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0
+3http://www.microsoft.com/pkiops/docs/primarycps.htm0@
+e_.,>
+D=xz#
+*?*kXIc
+QEX82q'
+,: i
+WqVNHE
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2011
+1@0>
+http://microsoft.com0
+tc&y
+20120727014753.546Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:31C5-30BA-7C911%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+120109213534Z
+130409214534Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:31C5-30BA-7C911%0#
+Microsoft Time-Stamp Service0
+la>I
+Vv~_3
+SX"|
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:31C5-30BA-7C911%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:B027-C6F8-1D881+0)
+"Microsoft Time Source Master Clock0
+^^0"
+20120727002502Z
+20120728002502Z0t0:
+1,0*0
+1(0&0
+7kr^
+'xJ,
+^SGj]K
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+X|D#
+m7"V
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+lk~%
+ZA2O
+Y)hl
+|E14

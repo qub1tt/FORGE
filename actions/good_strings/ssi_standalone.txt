@@ -1,0 +1,520 @@
+!This program cannot be run in DOS mode.
+[H[A:&
+RichA:&
+.text
+`.rdata
+@.data
+.pdata
+\$0H
+l$8H
+t$@H
+\$HH
+t$PI
+\$HH
+t$PH
+\$HH
+t$PH
+\$HH
+t$PH
+t$@H
+\$0H
+l$8H
+\$@H
+D$Pf
+L$XH
+L$(H
+\$@H
+\$@H
+D$Pf
+L$XH
+L$(H
+\$@H
+\$0H
+t$8H
+\$0H
+t$8H
+L$ L
+SVWH
+D$`H
+|$ D
+L$hL
+L$hL
+T$XH
+0_^[
+tuWH
+\$0H
+t$8H
+t$8H
+\$0H
+H;8u
+t$8H
+|$@H
+\$0M
+WATAUAVAWH
+L$0H
+L$0H
+t$pI
+L;9u9
+D$(L
+t$ M
+T$pH
+D$(L
+t$ M
+T$pH
+\$xH
+@A_A^A]A\_
+D$XM
+D$(L
+L$XM
+D$(H
+L$ L
+SVWH
+D$PH;
+|$XH
+|$`H
+0_^[
+D$(H
+T$XH
+T$XH
+T$XH
+T$XH
+T$XH
+T$XH
+T$XH
+T$XH
+T$XH
+\$HH
+\$HH
+\$0H
+D$0H
+\$HH
+\$HH
+\$PH
+t$XH
+\$PH
+t$XH
+T$0H
+T$0H
+\$0H
+\$0H
+K(H;
+KHH;
+KhH;
+t$8H
+\$0H
+|$0H
+\$8H
+\$8H
+\$0H
+\$0H
+\$0H
+\$0H
+D$HH
+D$HH
+SVWAVH
+\$`H
+t$pH
+|$hL
+t$xH
+8A^_^[
+tuWH
+\$0H
+t$8I
+t$8H
+\$0H
+l$03
+l$0H
+\$8H
+t$@H
+\$ WH
+l$03
+t$8H
+t$@L
+t$@H
+l$0H
+\$HH
+@VWAVH
+\$`H
+t$pH
+D$pH
+D$(H
+L$hL
+\$`H
+@A^_^
+shL+
+T$0M
+t$0H
+t$0H
+\$8H
+t$ AVH
+|$0H
+|$0H
+l$@H
+t$HH
+\$8H
+\$8H
+l$@H
+|$0H
+|$0H
+l$@H
+\$8H
+l$8H
+t$@H
+\$0H
+\$0H
+t$8H
+\$0H
+t$8H
+\$0H
+t$8H
+t$8H
+\$0H
+\$0H
+t$8H
+\$0H
+t$8H
+t$0H
+|$8H;
+|$PH;
+|$8H
+|$8H
+t$0H
+\$0H
+L$ L
+uAL;
+\$8H
+L$@L
+L$@H
+T$0L
+D$@L;D$Hu
+\$8L
+AVAWH
+\$@H
+t$HI
+D$PL
+D$PH
+H93u
+H92u,
+H90u
+|$ r
+t$HH
+\$@H
+D$PI
+(A_A^
+\$0H
+\$0H
+\$0H
+\$0H
+(H9Q
+D$ H
+\$@H
+D$ A
+\$@H
+\$PH
+w;H+
+L$@H
+L$HH
+/H;C
+L$@H
+L$HH
+\$PH
+|$ AVH
+t$@H
+|$HH
+\$0H
+l$8L;
+wVI+
+@8+u
+\$0H
+l$8H
+t$@H
+|$HH
+USVWATAVAWH
+D8;u
+D$ L
+L$XE3
+D$8f
+L$0f
+T$(H
+D$XH
+D$ L
+D$@L
+|$PH
+D$XL
+D$@H
+L$HH;
+D$XL;
+|$XI+
+T$PH;
+s`I+
+L$HL
+D$@H
+T$PH;
+s[I+
+L$HH
+L$HH
+L$HH
+D$XL
+D$@H
+L$HH;
+D$XL;
+|$XI+
+T$PH;
+s\I+
+L$HL
+D$@H
+T$PH;
+sWI+
+L$HH
+L$HH
+L$HH
+L$@L
+SVWAVH
+|$px
+\$`H
+8A^_^[
+8csm
+VWAVH
+|$px
+\$`H
+\$hH
+@A^_^
+D$8H
+D$8H
+D$@H
+D$@H
+\$0H
+t$8H
+8csm
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+H3E H3E
+\$HH
+\$0H
+\$0H
+SUVWH
+}`H;
+8csm
+Y/}J
+rLp>B
+1eaB@
+generic
+unknown error
+iostream
+iostream stream error
+system
+win64
+INSTALL_STANDALONE
+workflowType
+Installing Support Packages
+en-us
+ui/install/supportsoftwareclient/supportsoftwareclient/index.html
+initializeLoginServices
+com/mathworks/matlab_login/MatlabLogin
+initializeSSCServices
+com/mathworks/supportsoftwareclient/SupportSoftwareClient
+java/config/supportsoftwareinstaller_launcher/pathlist.jar
+invalid string position
+string too long
+vector<T> too long
+map/set<T> too long
+9.2.0.518641
+Jan 19 2017
+bin\win64\ssi_standalone.exe
+RSDS@*
+B:\matlab\bin\win64\ssi_standalone.pdb
+ssi_standalone.exe
+??0JailContainerLauncherProperties@@QEAA@AEBV0@@Z
+??4JailContainerLauncherProperties@@QEAAAEAV0@AEBV0@@Z
+??_7JailContainerLauncherProperties@@6B@
+ssi_standalone_build_date
+ssi_standalone_relative_path
+ssi_standalone_version
+??0JailContainerLauncherProperties@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@000FFAEBV?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@@std@@@2@@2@@Z
+??1JailContainerLauncherProperties@@UEAA@XZ
+?getIndexDotHtml@JailContainerLauncherProperties@@UEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ
+?getWebRoot@JailContainerLauncherProperties@@UEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ
+?getLocale@JailContainerLauncherProperties@@UEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ
+?getWindowTitle@JailContainerLauncherProperties@@UEBAAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ
+?getWindowWidth@JailContainerLauncherProperties@@UEBA?BFXZ
+?getWindowHeight@JailContainerLauncherProperties@@UEBA?BFXZ
+?getAdditionalQueryParameters@JailContainerLauncherProperties@@UEBA?BV?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@@std@@@2@@std@@XZ
+??0JailContainerLauncher@@QEAA@XZ
+?displayInitializedJailContainer@JailContainerLauncher@@UEAAHAEBVJailContainerLauncherProperties@@PEBDAEBV?$vector@U?$pair@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@@std@@V?$allocator@U?$pair@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@@std@@@2@@std@@@Z
+??1JailContainerLauncher@@UEAA@XZ
+?parseCommandLineArguments@JailContainerLauncher@@SA?AV?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@@std@@@2@@std@@HPEAPEBD@Z
+jail_container.dll
+GetModuleFileNameA
+KERNEL32.dll
+?_Xbad_alloc@std@@YAXXZ
+?_Xlength_error@std@@YAXPEBD@Z
+?_Xout_of_range@std@@YAXPEBD@Z
+?_Syserror_map@std@@YAPEBDH@Z
+?_Winerror_map@std@@YAPEBDH@Z
+MSVCP120.dll
+_purecall
+??2@YAPEAX_K@Z
+??3@YAXPEAX@Z
+exit
+_hypot
+memmove
+??_V@YAXPEAX@Z
+_CxxThrowException
+__CxxFrameHandler3
+memcmp
+memcpy
+?terminate@@YAXXZ
+__C_specific_handler
+MSVCR120.dll
+_lock
+_unlock
+_calloc_crt
+__dllonexit
+_onexit
+_XcptFilter
+_amsg_exit
+__getmainargs
+__set_app_type
+_exit
+_cexit
+_configthreadlocale
+__setusermatherr
+_initterm_e
+_initterm
+__initenv
+_fmode
+_commode
+?_type_info_dtor_internal_method@type_info@@QEAAXXZ
+__crtSetUnhandledExceptionFilter
+EncodePointer
+DecodePointer
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+.?AVerror_category@std@@
+.?AV_Generic_error_category@std@@
+.?AV_Iostream_error_category@std@@
+.?AV_System_error_category@std@@
+.?AVJailContainerLauncherProperties@@
+.?AVtype_info@@
+N0L0
+Symantec Corporation1
+Symantec Trust Network100.
+'Symantec Class 3 SHA256 Code Signing CA0
+160429000000Z
+190708235959Z0r1
+Massachusetts1
+Natick1
+The MathWorks, Inc.1
+The MathWorks, Inc.0
+lu(y}73
+YBu.
+H(Co
+Oe:w6O
+$0"0 
+http://sv.symcb.com/sv.crl0a
+Z0X0V
+0L0#
+https://d.symcb.com/cps0%
+https://d.symcb.com/rpa0
+K0I0
+http://sv.symcd.com0&
+http://sv.symcb.com/sv.crt0
+!;R^c
+XfcU
+P06j
+zk0y
+RyNV
+bqZe
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2006 VeriSign, Inc. - For authorized use only1E0C
+<VeriSign Class 3 Public Primary Certification Authority - G50
+131210000000Z
+231209235959Z0
+Symantec Corporation1
+Symantec Trust Network100.
+'Symantec Class 3 SHA256 Code Signing CA0
+XM#bj
+1-=n
++ojr\`
+#0!0
+http://s2.symcb.com0
+e0c0a
+0R0&
+http://www.symauth.com/cps0(
+http://www.symauth.com/rpa00
+)0'0%
+http://s1.symcb.com/pca3-g5.crl0
+SymantecPKI-1-5670
+3130
+5/3X
+Symantec Corporation1
+Symantec Trust Network100.
+'Symantec Class 3 SHA256 Code Signing CA
+[KG|E/
+fS2BH
+x\ PW
+20170119210837Z0
+Symantec Corporation1
+Symantec Trust Network110/
+(Symantec SHA256 TimeStamping Signer - G1
+IhQD
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2008 VeriSign, Inc. - For authorized use only1806
+/VeriSign Universal Root Certification Authority0
+160112000000Z
+310111235959Z0w1
+Symantec Corporation1
+Symantec Trust Network1(0&
+Symantec SHA256 TimeStamping CA0
+^m@8
+_0]0[
+0L0#
+https://d.symcb.com/cps0%
+https://d.symcb.com/rpa0.
+"0 0
+http://s.symcd.com06
+/0-0+
+%http://s.symcb.com/universal-root.crl0
+TimeStamp-2048-30
+cH9@!
+xlBn
+Symantec Corporation1
+Symantec Trust Network1(0&
+Symantec SHA256 TimeStamping CA0
+160112000000Z
+270411235959Z0
+Symantec Corporation1
+Symantec Trust Network110/
+(Symantec SHA256 TimeStamping Signer - G10
+_lBe
+_0]0[
+0L0#
+https://d.symcb.com/cps0%
+https://d.symcb.com/rpa0@
+90705
+/http://ts-crl.ws.symantec.com/sha256-tss-ca.crl0
+k0i0*
+http://ts-ocsp.ws.symantec.com0;
+/http://ts-aia.ws.symantec.com/sha256-tss-ca.cer0(
+TimeStamp-2048-40
+?A_V
+XKpK
+45tI
+Symantec Corporation1
+Symantec Trust Network1(0&
+Symantec SHA256 TimeStamping CA
+170119210837Z0/
+/1(0&0$0"
+.4IJ
+uh:}0
+vm=_WoO'
+wrzQ
+J7?8
+i:2AV

@@ -1,0 +1,376 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+P@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AWAVAUATUWVSH
+)t$P
+)|$`D
+)D$pA
+(t$P1
+(|$`D
+(D$pH
+[^_]A\A]A^A_
+|$@H
+t$81
+|$(H
+t$ H
+l$@H
+d$8f
+|$@H
+t$81
+L$@H
+D$8H
+l$HH
+|$@H
+t$81
+T$HH
+D$8f
+K E1
+uDH9
+Error: arguments should be %s
+Usage: gsl-randist seed n DIST param1 param2 ...
+Generates n samples from the distribution DIST with parameters param1,
+param2, etc. Valid distributions are,
+  beta
+  binomial
+  bivariate-gaussian
+  cauchy
+  chisq
+  dir-2d
+  dir-3d
+  dir-nd
+  erlang
+  exponential
+  exppow
+  fdist
+  flat
+  gamma
+  gaussian-tail
+  gaussian
+  geometric
+  gumbel1
+  gumbel2
+  hypergeometric
+  laplace
+  landau
+  levy
+  levy-skew
+  logarithmic
+  logistic
+  lognormal
+  negative-binomial
+  pareto
+  pascal
+  poisson
+  rayleigh-tail
+  rayleigh
+  tdist
+  ugaussian-tail
+  ugaussian
+  weibull
+overriding GSL_RNG_SEED with command line value, seed = %ld
+bernoulli
+p = probability of success
+beta
+a,b = shape parameters
+binomial
+p = probability, N = number of trials
+cauchy
+a = scale parameter
+chisq
+nu = degrees of freedom
+erlang
+a = scale parameter, b = order
+exponential
+mu = mean value
+exppow
+a = scale parameter, b = power (1=exponential, 2=gaussian)
+fdist
+nu1, nu2 = degrees of freedom parameters
+flat
+a = lower limit, b = upper limit
+gamma
+a = order, b = scale
+gaussian
+sigma = standard deviation
+gaussian-tail
+a = lower limit, sigma = standard deviation
+sigma
+ugaussian
+unit gaussian, no parameters required
+ugaussian-tail
+a = lower limit
+bivariate-gaussian
+sigmax = x std.dev., sigmay = y std.dev., rho = correlation
+sigmay
+%g %g
+dir-2d
+dir-3d
+%g %g %g
+dir-nd
+n1 = number of dimensions of hypersphere
+geometric
+p = bernoulli trial probability of success
+gumbel1
+a = order, b = scale parameter
+gumbel2
+hypergeometric
+n1 = tagged population, n2 = untagged population, t = number of trials
+laplace
+landau
+no arguments required
+levy
+c = scale, a = power (1=cauchy, 2=gaussian)
+levy-skew
+c = scale, a = power (1=cauchy, 2=gaussian), b = skew
+logarithmic
+p = probability
+logistic
+lognormal
+zeta = location parameter, sigma = scale parameter
+negative-binomial
+p = probability, a = order
+pareto
+a = power, b = scale parameter
+pascal
+p = probability, n = order (integer)
+poisson
+mu = scale parameter
+rayleigh
+sigma = scale parameter
+rayleigh-tail
+a = lower limit, sigma = scale parameter
+tdist
+weibull
+a = scale parameter, b = exponent
+Error: unrecognized distribution: %s
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+gsl_ran_bernoulli
+gsl_ran_beta
+gsl_ran_binomial
+gsl_ran_bivariate_gaussian
+gsl_ran_cauchy
+gsl_ran_chisq
+gsl_ran_dir_2d
+gsl_ran_dir_3d
+gsl_ran_dir_nd
+gsl_ran_erlang
+gsl_ran_exponential
+gsl_ran_exppow
+gsl_ran_fdist
+gsl_ran_flat
+gsl_ran_gamma
+gsl_ran_gaussian
+gsl_ran_gaussian_tail
+gsl_ran_geometric
+gsl_ran_gumbel1
+gsl_ran_gumbel2
+gsl_ran_hypergeometric
+gsl_ran_landau
+gsl_ran_laplace
+gsl_ran_levy
+gsl_ran_levy_skew
+gsl_ran_logarithmic
+gsl_ran_logistic
+gsl_ran_lognormal
+gsl_ran_negative_binomial
+gsl_ran_pareto
+gsl_ran_pascal
+gsl_ran_poisson
+gsl_ran_rayleigh
+gsl_ran_rayleigh_tail
+gsl_ran_tdist
+gsl_ran_ugaussian
+gsl_ran_ugaussian_tail
+gsl_ran_weibull
+gsl_rng_alloc
+gsl_rng_default
+gsl_rng_default_seed
+gsl_rng_env_setup
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+abort
+atof
+atoi
+atol
+calloc
+exit
+fprintf
+free
+fwrite
+malloc
+memcpy
+printf
+putchar
+puts
+signal
+strcmp
+strlen
+strncmp
+vfprintf
+libgsl-19.dll
+KERNEL32.dll
+msvcrt.dll

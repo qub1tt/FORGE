@@ -1,0 +1,203 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$(a@
+$La@
+$@c@
+ [^]
+ [^]
+$#e@
+$-e@
+[^_]
+$Ce@
+[^_]
+}$@;E
+9Wtb
+[^_]
+$Te@
+$ue@
+$Df@
+$df@
+[^_]
+[^_]
+[^_]
+$ g@
+$$g@
+[^_]
+$0h@
+$dh@
+$,i@
+$Hi@
+$_i@
+5 `@
+ [^]
+ [^]
+<[^_]
+<[^_]
+$^j@
+=^j@
+$`j@
+=`j@
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+C0 P@
+C @G@
+[^_]
+$4m@
+$`m@
+group
+groups
+name
+real
+user
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]... [USERNAME]
+Print information for USERNAME, or the current user.
+  -a              ignore, for compatibility with other versions
+  -g, --group     print only the effective group ID
+  -G, --groups    print all group IDs
+  -n, --name      print a name instead of a number, for -ugG
+  -r, --real      print the real ID instead of the effective ID, with -ugG
+  -u, --user      print only the effective user ID
+      --help     display this help and exit
+      --version  output version information and exit
+Without any OPTION, print some useful set of identified information.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+coreutils
+/usr/share/locale
+agnruG
+extra operand %s
+cannot print only user and only group
+cannot print only names or real IDs in default format
+David MacKenzie
+Arnold Robbins
+5.97
+GNU coreutils
+%s: No such user
+cannot find name for user ID %lu
+cannot find name for group ID %lu
+cannot get supplemental group list
+uid=%lu
+(%s)
+ gid=%lu
+ euid=%lu
+ egid=%lu
+ groups=
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+memory exhausted
+literal
+shell
+shell-always
+escape
+locale
+clocale
+Copyright %s %d Free Software Foundation, Inc.
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+endgrent
+exit
+fclose
+fflush
+fputs
+free
+getegid
+getenv
+geteuid
+getgid
+getgrent
+getgrgid
+getgroups
+getpwnam
+getpwuid
+getuid
+malloc
+memcpy
+memset
+putc
+realloc
+setgrent
+setlocale
+strchr
+strcmp
+strerror
+strlen
+strncmp
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

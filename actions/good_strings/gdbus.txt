@@ -1,0 +1,564 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+p@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+WVSH
+D$ L
+0[^_
+ATUWVSH
+L$ L
+L$(H
+D$0M
+@[^_]A\
+UWVSH
+D$ I
+8[^_]
+AVAUATUWVSH
+D$0H
+l$PH
+D$ L
+t$pH
+\$xM
+L$pH
+D$0H
+l$PH
+D$ L
+L$pH
+[^_]A\A]A^
+D$hH
+UWVSH
+D$hH
+D$hH
+D$0H
+t$PH
+D$xH
+L$xH
+[^_]
+D$pH
+D$pH
+AWAVAUATUWVSH
+D$(H
+D$ H
+t$x1
+t(E1
+D$0I
+D$(H
+[^_]A\A]A^A_
+D$(H
+T$hH
+t/E1
+D$tf.
+D$tE
+t2E1
+t$tE
+D$ A
+T$hu
+D$(H
+l$0H
+D$ H
+D$hH
+L$xH
+AWAVAUATUWVSH
+tWE1
+t$ E
+8[^_]A\A]A^A_
+8u&H
+8[^_]A\A]A^A_
+ATUWVSH
+D$0H
+t$PH
+D$ H
+D$hH
+L$hH
+p[^_]A\
+T$hH
+D$`H
+p[^_]A\
+D$`H
+UWVSH
+([^_]
+tzHc
+WVSH
+0[^_
+AUATUWVSH
+D$0H
+t$PH
+D$ L
+D$hH
+L$hH
+x[^_]A\A]
+x[^_]A\A]
+D$`H
+D$`H
+D$8H
+\$ E1
+ATUWVSH
+0[^_]A\
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-1
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AWAVAUATUWVSH
+D$hD
+L$xI
+[^_]A\A]A^A_
+|$hu
+|$hu
+L$xE1
+L$h1
+L$hL
+D$pH
+D$pH
+L$xH
+L$pH
+D$0H
+L$PH
+L$hH
+T$pH
+L$h1
+D$pL
+L$hL
+|$(H
+|$ H
+L$hI
+L$pH
+\$(I
+|$ E1
+D$pH
+D$pH
+D$pH
+L$pI
+L$PH
+L$hL
+d$(H
+D$pH
+D$pI
+L$pH
+|$pH
+L$pH
+\$ I
+D$xH
+D$pH
+L$h1
+L$hA
+%*s@%s("%s")
+%*s%s%s %s%s
+Options specifying the connection endpoint
+Connection Endpoint Options:
+connection
+glib20
+%s: %s.%s %s
+(as)
+org.freedesktop.DBus
+/org/freedesktop/DBus
+ListNames
+Error: %s
+ListActivatableNames
+org.freedesktop.DBus.Introspectable
+Introspect
+(&s)
+Error parsing introspection XML: %s
+%s.%s 
+readonly
+writeonly
+readwrite
+org.freedesktop.DBus.Properties
+GetAll
+(a{sv})
+{sv}
+%*sinterface %s {
+(ss)
+%*s  methods:
+%*s%s(
+in  
+out 
+%*s  signals:
+%*s};
+%*s  properties:
+gdbus-tool.c
+GLib-GIO
+%*s%s %s %s = %s;
+%*s%s %s %s;
+(not set)
+%*snode %s
+Skipping path %s that is not enclosed by parent %s
+%s/%s
+The name %s does not have an owner
+COMMAND
+Commands:
+  help         Shows this information
+  introspect   Introspect a remote object
+  monitor      Monitor a remote object
+  call         Invoke a method on a remote object
+  emit         Emit a signal
+Use "%s COMMAND --help" to get help on each command.
+num <= (*argc)
+g_strcmp0 ((*argv)[1], command) == 0
+%s %s
+Error: %s is not a valid name
+The name %s is owned by %s
+monitor_filter_id == 0
+No connection endpoint specified
+Multiple connection endpoints specified
+UTF-8
+help
+emit
+Emit a signal.
+--address
+unix:
+tcp:
+nonce-tcp:
+--system 
+--session 
+--address 
+Error connecting: %s
+Error: object path not specified.
+Error: %s is not a valid object path
+Error: signal not specified.
+Error: signal must be the fully-qualified name.
+Error: %s is not a valid interface name
+Error: %s is not a valid member name
+Error: %s is not a valid unique bus name.
+Error parsing parameter %d: %s
+Error flushing connection: %s
+call
+Invoke a method on a remote object.
+--dest
+--object-path
+--method
+--dest 
+Error: Destination is not specified
+Error: %s is not a valid bus name
+--object-path 
+Error: Object path is not specified
+--method 
+Error: Method name is not specified
+Error: Method name '%s' is invalid
+Warning: According to introspection data, interface '%s' does not exist
+Warning: According to introspection data, method '%s' does not exist on interface '%s'
+Warning: Introspection data indicates %d parameters but more was passed
+Error parsing parameter %d of type '%s': %s
+(According to introspection data, you need to pass '%s')
+introspect
+Introspect a remote object.
+--recurse 
+--only-properties 
+monitor
+Monitor a remote object.
+Monitoring signals on object %s owned by %s
+Monitoring signals from all objects owned by %s
+complete
+help 
+emit 
+call 
+introspect 
+monitor 
+Unknown command '%s'
+monitor_on_name_appeared
+dump_property
+remove_arg
+modify_argv0_for_command
+dest
+Destination name to monitor
+object-path
+Object path to monitor
+Destination name to introspect
+Object path to introspect
+Print XML
+recurse
+Introspect children
+only-properties
+Only print properties
+Destination name to invoke method on
+Object path to invoke method on
+method
+Method and interface name
+timeout
+Timeout in seconds
+Optional destination for signal (unique name)
+Object path to emit signal on
+signal
+Signal and interface name
+system
+Connect to the system bus
+session
+Connect to the session bus
+address
+Connect to given D-Bus address
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+g_bus_get_sync
+g_bus_watch_name_on_connection
+g_dbus_connection_call_sync
+g_dbus_connection_emit_signal
+g_dbus_connection_flush_sync
+g_dbus_connection_get_unique_name
+g_dbus_connection_new_for_address_sync
+g_dbus_connection_signal_subscribe
+g_dbus_connection_signal_unsubscribe
+g_dbus_interface_info_lookup_method
+g_dbus_is_interface_name
+g_dbus_is_member_name
+g_dbus_is_name
+g_dbus_is_unique_name
+g_dbus_node_info_lookup_interface
+g_dbus_node_info_new_for_xml
+g_dbus_node_info_unref
+g_io_error_quark
+_glib_get_locale_dir
+g_ascii_table
+g_assertion_message_expr
+g_error_free
+g_free
+g_hash_table_get_keys
+g_hash_table_insert
+g_hash_table_lookup
+g_hash_table_new_full
+g_hash_table_unref
+g_list_free
+g_list_sort
+g_main_loop_new
+g_main_loop_run
+g_main_loop_unref
+g_option_context_add_group
+g_option_context_add_main_entries
+g_option_context_free
+g_option_context_get_help
+g_option_context_new
+g_option_context_parse
+g_option_context_set_description
+g_option_context_set_help_enabled
+g_option_context_set_ignore_unknown_options
+g_option_context_set_summary
+g_option_group_add_entries
+g_option_group_new
+g_option_group_set_translation_domain
+g_path_get_basename
+g_print
+g_printerr
+g_ptr_array_add
+g_ptr_array_new_with_free_func
+g_ptr_array_unref
+g_set_error
+g_shell_parse_argv
+g_str_equal
+g_str_has_prefix
+g_str_hash
+g_strcmp0
+g_strdup
+g_strdup_printf
+g_string_append
+g_string_append_len
+g_string_free
+g_string_insert_c
+g_string_new
+g_strndup
+g_variant_builder_add_value
+g_variant_builder_clear
+g_variant_builder_end
+g_variant_builder_init
+g_variant_get
+g_variant_is_object_path
+g_variant_is_of_type
+g_variant_iter_free
+g_variant_iter_loop
+g_variant_iter_next_value
+g_variant_new
+g_variant_parse
+g_variant_parse_error_print_context
+g_variant_print
+g_variant_ref
+g_variant_ref_sink
+g_variant_type_checked_
+g_variant_type_dup_string
+g_variant_type_free
+g_variant_type_get_string_length
+g_variant_type_new
+g_variant_type_peek_string
+g_variant_unref
+g_object_unref
+libintl_bind_textdomain_codeset
+libintl_bindtextdomain
+libintl_gettext
+libintl_setlocale
+libintl_textdomain
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+abort
+calloc
+exit
+fprintf
+free
+fwrite
+malloc
+memcpy
+signal
+strlen
+strncmp
+strrchr
+strtol
+vfprintf
+libgio-2.0-0.dll
+libglib-2.0-0.dll
+libgobject-2.0-0.dll
+libintl-8.dll
+KERNEL32.dll
+msvcrt.dll

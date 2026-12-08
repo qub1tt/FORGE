@@ -1,0 +1,474 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+p@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+AWAVAUATUWVSH
+D$HH
+D$XI
+D$X1
+t$pL
+d$`L
+|$VL
+L$LH
+t$(L
+d$ I
+D$\9
+9\$X
+L$HM
+t$(D
+t$ L
+L$LH
+t$(L
+9\$X
+[^_]A\A]A^A_
+AVAUATUWVSH
+t$0L
+l$(L
+d$ D
+@[^_]A\A]A^
+d$ D
+t$(L
+d$ A
+UWVSH
+([^_]
+AWAVAUATUWVSH
+D$XH
+D$xH
+D$8H
+D$0H
+D$(H
+D$8H
+D$0I
+D$(H
+D$ I
+D$pH
+D$xI
+D$XA
+D$@H
+D$8I
+D$(H
+D$pH
+t$0H
+D$(D
+T$ E
+u I9u
+\$(H
+t$ A
+0;T$d
+\$ D
+t$ I
+[^_]A\A]A^A_
+u I9u
+AUAT
+UWVS
+[^_]A\A]
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-Q
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+UAUATWVSH
+[^_A\A]]
+d$!I
+/t+E
+[^_A\A]]
+AUATUWVSA
+~PHc
+7~7H
+[^_]A\A]
+WVSH
+T$XL
+D$`H
+t$XL
+L$hH
+t$(H
+0[^_
+AWAVAUATUWVSH
+D$8H
+D$0M
+L$,E
+H[^_]A\A]A^A_
+DD$,
+|$0M
+D$8H
+HcD$<L
+AWAVAUATUWVSH
+8[^_]A\A]A^A_
+T$ L
+ATUWVSH
+|$@1
+t$0D
+d$(H
+\$ I
+[^_]A\
+UWVSH
+D$,H
+D$,E
+8[^_]
+ATUWVSH
+t$pL
+D$pL
+L$xI
+$t0H
+0[^_]A\
+AWAVAUATUWVSH
+|$HH
+D$PL
+|$XL
+T$xA
+D$XH
+D$HH
+<rt<<t
+D$h1
+L$hA
+T$hL
+L$pH
+T$pI
+L$xA
+t$ H
+[^_]A\A]A^A_
+t$ H
+T$hL
+t$(A
+|$ I
+bsqlodbc.c
+ret == SQL_SUCCESS
+"%s"
+%s: error %d: %s: %s
+SQL_SUCCESS_WITH_INFO
+SQL_ERROR
+SQL_STILL_EXECUTING
+func && msg
+%s: error %d: %s: invalid handle: %s
+%s: error: %d is an unknown return code for %s
+%s: error %d: %s: %s: %s
+SQL_UNKNOWN_TYPE
+SQL_CHAR
+SQL_NUMERIC
+SQL_DECIMAL
+SQL_INTEGER
+SQL_SMALLINT
+SQL_FLOAT
+SQL_REAL
+SQL_DOUBLE
+SQL_DATETIME
+SQL_VARCHAR
+SQL_TYPE_DATE
+SQL_TYPE_TIME
+SQL_TYPE_TIMESTAMP
+SQL_INTERVAL
+SQL_TIMESTAMP
+SQL_LONGVARCHAR
+SQL_BINARY
+SQL_VARBINARY
+SQL_LONGVARBINARY
+SQL_BIGINT
+SQL_TINYINT
+SQL_BIT
+SQL_GUID
+%%%u.%us%s
+%%-%u.%us%s
+unknown
+SQL_INVALID_HANDLE
+SQLNumResultCols
+failed
+metadata
+data
+Metadata
+name
+%-6s  %-30s  %-10s  %-18s  %-6s  %-6s  
+varies
+size
+type name
+type value
+%.6s  %.30s  %.10s  %.18s  %.6s  %.6s  
+SQLDescribeCol
+namelen < sizeof(name)
+SQLGetStmtAttr
+SQLGetDescField
+unknown: %d
+%6d  %30s  %10d  %18s  %6lu  %6d  
+%%s%s
+%s:%d: asprintf(), column %d failed
+data[c].buffer
+SQLBindCol
+SQLFetch
+NULL
+data[c].len >= 0
+error:%d: prret cannot interpret SQLRETURN code %d
+SQLMoreResults returned %s
+SQLMoreResults
+SQL_SUCCESS
+SQL_NO_DATA
+%s:%d: Query:
+%s:%d: could not allocate memory
+%s:%d: next_query() failed
+options && argv
+%s: unable to allocate login structure
+unable to get hostname
+bsqlodbc, line %d: NULL terminators ('\0') not yet supported.
+warning: -V must be 2 or 3, not %s.  Using default of 3
+usage:  %s 
+        [-U username] [-P password]
+        [-S servername] [-D database]
+        [-i input filename] [-o output filename] [-e error filename]
+U:P:S:d:D:i:o:e:t:V:hqv
+%s: unable to open %s: %s
+%s:%d unable to open %s for verbose operation: %s
+%s:%d: Verbose operation enabled
+SQLAllocHandle
+failed to allocate an environment
+hEnv
+SQLSetEnvAttr
+failed to set SQL_OV_ODBC3
+failed to allocate a connection
+hDbc
+SQLConnect
+failed to allocate a statement handle
+SQLPrepare
+SQLExecute: continuing...
+SQLExecute
+SQLFreeHandle
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+/dev/null
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+%s: 
+POSIXLY_CORRECT
+unknown option -- %s
+unknown option -- %c
+option doesn't take an argument -- %.*s
+ambiguous option -- %.*s
+option requires an argument -- %s
+option requires an argument -- %c
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleFileNameW
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__argv
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_errno
+_exit
+_fmode
+_initterm
+_lock
+_onexit
+_snwprintf
+_strdup
+_strnicmp
+_unlock
+_vsnprintf
+abort
+calloc
+exit
+feof
+ferror
+fgets
+fopen
+fprintf
+fputc
+free
+freopen
+fwprintf
+fwrite
+getenv
+isspace
+malloc
+mbstowcs
+memcpy
+memmove
+memset
+perror
+raise
+realloc
+setlocale
+signal
+sprintf
+strcat
+strchr
+strcpy
+strerror
+strlen
+strncmp
+strtol
+vfprintf
+wcscpy
+wcstombs
+_strdup
+SQLAllocHandle
+SQLBindCol
+SQLConnect
+SQLDescribeCol
+SQLDisconnect
+SQLExecute
+SQLFetch
+SQLFreeHandle
+SQLGetDescField
+SQLGetDiagField
+SQLGetDiagRec
+SQLGetStmtAttr
+SQLMoreResults
+SQLNumResultCols
+SQLPrepare
+SQLSetEnvAttr
+MessageBoxW
+gethostname
+KERNEL32.dll
+msvcrt.dll
+ODBC32.dll
+USER32.dll
+WS2_32.dll

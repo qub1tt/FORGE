@@ -1,0 +1,391 @@
+!This program cannot be run in DOS mode.
+86I6
+.text
+P`.data
+.data_cy
+.bss
+.edata
+0@.idata
+.reloc
+h+P@
+= p@
+Qh@P@
+PVhcP@
+= p@
+[^_]
+PShyP@
+ZYPh
+[^_]
+= p@
+[^_]
+[^_]
+ZYPh
+= p@
+PPSV
+= p@
+[^_]
+= p@
+PPSV
+= p@
+PSh7Q@
+ZYPh
+[^_]
+hLQ@
+= p@
+[^_]
+QSRh
+[^_]
+[^_]
+h/R@
+WhRR@
+h_R@
+hRR@
+hxR@
+hRR@
+hRR@
+hRR@
+hRR@
+PPh$S@
+[^_]
+hMR@
+PhPS@
+Vj"j
+t5Ph
+h(p@
+$(p@
+t5Qh
+h(p@
+$(p@
+t5Ph
+h(p@
+$(p@
+XZVS
+[^_]
+[^_]
+~~SS
+t"QQh
+QPjdj
+[^_]
+PPQS
+[^_]
+VPRSj
+WRPj
+[^_]
+[^_]
+[^_]
+~yRR1
+~=PP1
+t5Sh
+h(p@
+$(p@
+t5Sh
+h(p@
+$(p@
+PPSh
+Y^SP
+t5Ph
+h(p@
+$(p@
+[^_]
+h(T@
+[^_]
+hTT@
+QQSP
+[^_]
+[^_]
+h|T@
+uPPR
+[^_]
+[^_]
+QQPV
+[^_]
+[^_]
+h#U@
+h$U@
+[^_]
+hPU@
+ZYPS
+[^_]
+[^_]
+[^_]
+[^_]
+h0#@
+h#V@
+h7V@
+hHV@
+hp%@
+hXV@
+hjV@
+hP2@
+hxV@
+hp1@
+hp-@
+h#W@
+h:W@
+hSW@
+hkW@
+h`<@
+C, L@
+C0(L@
+C$`q@
+[^_]
+[^_]
+$4X@
+=hq@
+perlmain.c
+DynaLoader::boot_DynaLoader
+Win32CORE::bootstrap
+DynaLoader: stored error msg '%s'
+dl_load_file(%s,%x):
+ libref=%lx
+Usage: DynaLoader::dl_load_file(filename, flags=0)
+dl_unload_file(%lx):
+ retval = %d
+Usage: DynaLoader::dl_unload_file(libref)
+dl_find_symbol(handle=%lx, symbol=%s)
+  symbolref = %lx
+Usage: DynaLoader::dl_find_symbol(libhandle, symbolname)
+Usage: DynaLoader::dl_undef_symbols()
+DynaLoader
+dl_install_xsub(name=%s, symref=%llx)
+Usage: DynaLoader::dl_install_xsub(perl_name, symref, filename="$Package")
+Usage: DynaLoader::dl_error()
+1.05
+DynaLoader.c
+DynaLoader::dl_load_file
+DynaLoader::dl_unload_file
+DynaLoader::dl_find_symbol
+DynaLoader::dl_undef_symbols
+DynaLoader::dl_install_xsub
+DynaLoader::dl_error
+DynaLoader::dl_debug
+PERL_DL_NONLAZY
+DynaLoader bind mode is 'non-lazy'
+%s object version %s does not match %s%s%s%s %_
+XS_VERSION
+%s::%s
+VERSION
+bootstrap parameter
+usage: Win32::SetLastError($error)
+netapi32.dll
+NetApiBufferFree
+NetWkstaGetInfo
+usage: Win32::FormatMessage($errno)
+usage: Win32::Spawn($cmdName, $args, $PID)
+usage: Win32::SetCurrentDirectory($cwd)
+!((sv)->sv_flags & 0x00080000) || !((XRV*) (sv)->sv_any)->xrv_rv
+Assertion %s failed: file "Win32CORE.c", line %d
+usage: Win32::CopyFile($from, $to, $overwrite)
+usage: Win32::GetFullPathName($filename)
+usage: Win32::GetShortPathName($longPathName)
+usage: Win32::GetLongPathName($pathname)
+usage: Win32::SetChildShowWindow($showwindow)
+usage: Win32::Sleep($milliseconds)
+Win32CORE.c
+Win32::GetLastError
+Win32::SetLastError
+Win32::LoginName
+Win32::NodeName
+Win32::DomainName
+Win32::FsType
+Win32::GetCwd
+Win32::SetCwd
+Win32::GetOSVersion
+Win32::FormatMessage
+Win32::Spawn
+Win32::GetTickCount
+Win32::IsWinNT
+Win32::IsWin95
+Win32::CopyFile
+Win32::GetFullPathName
+Win32::GetLongPathName
+Win32::GetNextAvailDrive
+Win32::GetShortPathName
+Win32::SetChildShowWindow
+Win32::Sleep
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+perl.exe
+XS_DynaLoader_dl_error
+XS_DynaLoader_dl_find_symbol
+XS_DynaLoader_dl_install_xsub
+XS_DynaLoader_dl_load_file
+XS_DynaLoader_dl_undef_symbols
+XS_DynaLoader_dl_unload_file
+boot_DynaLoader
+boot_Win32CORE
+w32_CopyFile
+w32_DomainName
+w32_FormatMessage
+w32_FsType
+w32_GetCwd
+w32_GetFullPathName
+w32_GetLastError
+w32_GetLongPathName
+w32_GetNextAvailDrive
+w32_GetOSVersion
+w32_GetShortPathName
+w32_GetTickCount
+w32_IsWin95
+w32_IsWinNT
+w32_LoginName
+w32_NodeName
+w32_SetChildShowWindow
+w32_SetCwd
+w32_SetLastError
+w32_Sleep
+w32_Spawn
+__errno
+__main
+abort
+atoi
+calloc
+chdir
+cygwin_conv_to_posix_path
+cygwin_internal
+dlclose
+dlerror
+dll_crt0__FP11per_process
+dlopen
+dlsym
+exit
+free
+getenv
+malloc
+memcpy
+memset
+realloc
+signal
+strcpy
+strlen
+vsnprintf
+GetUserNameA
+LookupAccountNameA
+CloseHandle
+CopyFileA
+CreateProcessA
+FindClose
+FindFirstFileA
+FormatMessageA
+FreeLibrary
+GetComputerNameA
+GetCurrentDirectoryA
+GetDriveTypeA
+GetFullPathNameA
+GetLastError
+GetModuleFileNameA
+GetModuleHandleA
+GetProcAddress
+GetShortPathNameA
+GetStdHandle
+GetTickCount
+GetVersionExA
+GetVolumeInformationA
+LoadLibraryA
+SetLastError
+Sleep
+VirtualProtect
+VirtualQuery
+WideCharToMultiByte
+WriteFile
+MallocCfg_ptr
+PL_do_undump
+PL_exit_flags
+PL_markstack_ptr
+PL_op
+PL_perl_destruct_level
+PL_sigfpe_saved
+PL_stack_base
+PL_stack_max
+PL_stack_sp
+PL_sv_no
+PL_sv_undef
+PL_sv_yes
+PL_tainting
+PerlIO_printf
+Perl_PerlIO_stderr
+Perl_block_gimme
+Perl_croak
+Perl_doing_taint
+Perl_form
+Perl_get_sv
+Perl_malloc
+Perl_mfree
+Perl_mg_set
+Perl_newRV
+Perl_newSViv
+Perl_newSVnv
+Perl_newSVpv
+Perl_newSVpvn
+Perl_newXS
+Perl_pad_sv
+Perl_stack_grow
+Perl_sv_2bool
+Perl_sv_2iv
+Perl_sv_2mortal
+Perl_sv_2pv_flags
+Perl_sv_grow
+Perl_sv_mortalcopy
+Perl_sv_newmortal
+Perl_sv_setiv
+Perl_sv_setpv
+Perl_sv_setpvn
+Perl_sv_taint
+Perl_sv_upgrade
+Perl_vmess
+perl_alloc
+perl_construct
+perl_destruct
+perl_free
+perl_parse
+perl_run
+msys-1.0.dll
+ADVAPI32.DLL
+KERNEL32.dll
+msys-perl5_8.dll
+050p0
+1I1O1]1b1g1l1
+2;2A2P2
+3+393s3
+4>4U4c4
+545\5
+6 686I6W6p6
+7 7+797K7g7m7{7
+8%8B8q8
+9;9A9P9m9
+:+:0:?:w:
+;";/;4;9;G;S;[;d;
+;#<C<R<X<k<r<x<
+=!=+=5=F=L=[=f=q={=
+>!>+>3>
+3&333<3L3|3
+4%404I4]4k4v4
+505>5I5~5
+7"8K8Y8d8s8
+829g9
+< <G<U<[<
+=%=3=9=}=
+>V>d>o>
+0_0m0x0
+0#11171w1}1
+282^2r2
+3C3N3Y3i3n3y3
+5&515
+7E7j7w7
+8?8D8O8Z8
+:!:':;:|:
+;5;B;Y;_;{;
+<%<0<P<c<m<|<
+=%=*=/=<=A=F=S=X=]=j=o=t=
+>">'>,>9>>>C>P>U>Z>g>l>q>~>
+?"?*?2?:?B?J?R?Z?b?j?r?z?
+0"0*020:0B0
+1"1*121:1B1J1
+2$2+2G2A3
+3)4r4
+96:F:W:a:l:r:
+;";*;2;:;B;J;R;Z;b;j;r;z;
+h8l8p8t8x8

@@ -1,0 +1,483 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+L$0H
+l$8H
+t$@H
+\$0H
+l$8H
+t$@H
+\$0H
+l$8H
+t$@H
+\$0H
+\$ H
+\$ H
+\$0H
+\$ A
+\$ H
+@USVWAVH
+D$HH
+D$@H
+|$8H
+D$( 
+|$ E3
+xG;C
+A^_^[]
+SUVWAVAWH
+|$0I
+|$HL
+|$PL
+D$ A
+t$@D
+|$HH
+D$(L
+t$ L
+fA9lF
+hA_A^_^][
+USVWATAUAVAWH
+M`H;
+M`L;
+]`I+
+sMI+
+E`fD
+6HcQ
+E`;p
+E`E3
+XA_A^A]A\_^[]
+@UVWATAUAVAWH
+t3I;
+A_A^A]A\_^]
+USVWATAUAVAWH
+D$ D
+D$8H
+t$0H
+t$(H
+t$ L
+D$ D
+MoE3
+D$(H
+|$ L
+D$ H
+A_A^A]A\_^[]
+\$0H
+D$ H
+D$0H
+D$8H
+D$@H
+D$HH
+D$PH
+D$XH
+D$0f
+T$0H
+@USVWAVH
+`A^_^[]
+@VWAVH
+|$@H
+|$8H
+|$0H
+|$(H
+f9<Au
+f9<Au
+D$XH
+D$`H
+T$pH
+T$PH
+D$PH
+D$PH
+A^_^
+@SVWH
+l$PL
+t$XL
+4AHcA
+|$`H
+,AL;
+t$XH
+l$PL
+|$`H
+0_^[
+\$0H
+\$XH
+t$`H
+|$hI
+\$0H
+\$ L
+\$XH
+t$`H
+|$hH
+\$0H
+\$0H
+D$ ;
+\$@H
+|$PH
+t$HH
+t$ ATAVAWH
+ Hcl$`Ic
+|$@+H
+|$@;p
+\$HH
+t$X3
+ A_A^A\
+|$ AVH
+\$0H
+l$8H
+t$@H
+|$HH
+t$0H
+t$03
+\$8H
+l$ WH
+\$@H
+l$HH
+t$0H
+t$8D
+t$0H
+\$@3
+t$8H
+\$0H
+\$0H
+ATAVAWH
+\$`H
+t$pH
+|$xL
+|$hH
+D$hH
+t.I;
+\$`H
+t$pH
+|$xH
+@A_A^A\
+L$ L
+uAL;
+\$8H
+L$@L
+L$@H
+T$0L
+D$@L;D$Hu
+\$8L
+l$0+H
+fA9,@u
+PuIH
+l$0H
+\$8H
+t$@H
+\$8H
+t$@3
+xS;X
+\$0H
+t$8H
+l$ VWAWH
+d$HE3
+t$PH
+\$@C
+,pIc
+t$PH
+\$@fD
+d$HH
+ A__^
+AVAWH
+\$@H
+t$HI
+D$PL
+D$PH
+H93u
+H92u,
+H90u
+t$HH
+D$PI
+(A_A^
+\$0H
+t$8H
+L$ H
+\$HI
+\$HH
+@UVWH
+t$HI
+|$PLcx
+\$@B
+t$HL
+\$@3
+ _^]
+\$@H
+t$HH
+D$Pf
+\$XH
+\$(H
+\$@H
+t$HH
+@WAVAWH
+\$hH
+t$pI
+D$(M
+T$`I
+C H+
+D$(M
+T$8I
+\$hH
+t$pH
+@A_A^_
+\$0H
+TUUUUUU
+|$0H
+|$XH
+|$0L
+\$XH
+L$ L
+SVWAVAWH
+|$`H
+|$pI
+0A_A^_^[
+\$0H
+;^Xu&H
+\$0H
+l$8H
+t$@H
+D$8H
+D$8H
+D$@H
+D$@H
+\$0H
+t$8H
+D$8H
+D$8H
+D$@H
+SVWAVH
+|$px
+\$`H
+8A^_^[
+VWAVH
+|$px
+\$`H
+\$hH
+@A^_^
+8csm
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+H3E H3E
+\$HH
+\$0H
+\$0H
+x AVH
+\$0H
+l$8H
+t$@H
+|$HA
+SUWH
+}pH;
+8csm
+vector<T> too long
+map/set<T> too long
+RSDS
+lro@
+D:\waldo\v1700\Release\Filters64\CorelPS2PDF-APP.pdb
+HeapReAlloc
+GetNativeSystemInfo
+FindResourceExW
+FindResourceW
+LoadResource
+CreateProcessW
+HeapAlloc
+HeapFree
+WaitForSingleObject
+GetProcessHeap
+SizeofResource
+HeapDestroy
+GetExitCodeProcess
+InitializeCriticalSectionEx
+RaiseException
+GetLastError
+HeapSize
+LockResource
+DecodePointer
+DeleteCriticalSection
+CloseHandle
+IsDebuggerPresent
+OutputDebugStringW
+EnterCriticalSection
+LeaveCriticalSection
+KERNEL32.dll
+RegQueryValueExW
+RegOpenKeyExW
+RegEnumKeyExW
+RegCloseKey
+ADVAPI32.dll
+?_Xbad_alloc@std@@YAXXZ
+?_Xlength_error@std@@YAXPEBD@Z
+MSVCP120.dll
+??3@YAXPEAX@Z
+memmove_s
+_vscwprintf
+_wtoi
+wmemcpy_s
+free
+wprintf_s
+wcsnlen
+_wsplitpath_s
+_wstat64i32
+vswprintf_s
+_wcslwr_s
+memcpy_s
+wcsspn
+wcscspn
+??2@YAPEAX_K@Z
+memset
+MSVCR120.dll
+_lock
+_unlock
+_calloc_crt
+__dllonexit
+__C_specific_handler
+_onexit
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+_configthreadlocale
+__setusermatherr
+_initterm_e
+_initterm
+__winitenv
+_fmode
+_commode
+__crt_debugger_hook
+__crtUnhandledException
+__crtTerminateProcess
+__crtCapturePreviousContext
+?terminate@@YAXXZ
+?_type_info_dtor_internal_method@type_info@@QEAAXXZ
+__crtSetUnhandledExceptionFilter
+EncodePointer
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+_CxxThrowException
+__CxxFrameHandler3
+.?AVtype_info@@
+.?AVCWin32Heap@ATL@@
+.?AUIAtlMemMgr@ATL@@
+.?AUIAtlStringMgr@ATL@@
+.?AVCAtlStringMgr@ATL@@
+.?AVCAtlException@ATL@@
+PA<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><dependency><dependentAssembly><assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0" processorArchitecture="*" publicKeyToken="6595b64144ccf1df" language="*"></assemblyIdentity></dependentAssembly></dependency><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel></requestedPrivileges></security></trustInfo><application xmlns="urn:schemas-microsoft-com:asm.v3"><windowsSettings><dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true</dpiAware></windowsSettings></application></assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDING
+Z0X03
+>0!0
+Western Cape1
+Durbanville1
+Thawte1
+Thawte Certification1
+Thawte Timestamping CA0
+121221000000Z
+201230235959Z0^1
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G20
+"W*o
+]jxdE
+`F~T
+&0$0"
+http://ocsp.thawte.com0
+80604
+.http://crl.thawte.com/ThawteTimestampingCA.crl0
+TimeStamp-2048-10
+y@b%
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G20
+121018000000Z
+201229235959Z0b1
+Symantec Corporation1402
++Symantec Time Stamping Services Signer - G40
+2oNW
+a;EQ
+g0e0*
+http://ts-ocsp.ws.symantec.com07
++http://ts-aia.ws.symantec.com/tss-ca-g2.cer0<
+50301
++http://ts-crl.ws.symantec.com/tss-ca-g2.crl0(
+TimeStamp-2048-20
+b07x
+,&c3
+\vnO^
+EFAn
+y3+.{
+>"hcS
+.Ms]
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA0
+130625000000Z
+160724235959Z0
+Ontario1
+Ottawa1
+Corel Corporation1>0<
+5Digital ID Class 3 - Microsoft Software Validation v21
+Corel Corporation0
+90705
+/http://csc3-2010-crl.verisign.com/CSC3-2010.crl0D
+=0;09
+0*0(
+https://www.verisign.com/rpa0
+e0c0$
+http://ocsp.verisign.com0;
+/http://csc3-2010-aia.verisign.com/CSC3-2010.cer0
+0v]r*
+})R`
+RJ`H
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2006 VeriSign, Inc. - For authorized use only1E0C
+<VeriSign Class 3 Public Primary Certification Authority - G50
+100208000000Z
+200207235959Z0
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA0
+&J@<
+z;T0S
+i0g0e
+0V0(
+https://www.verisign.com/cps0*
+https://www.verisign.com/rpa0
+[0Y0W0U
+image/gif0!0
+#http://logo.verisign.com/vslogo.gif04
+-0+0)
+#http://crl.verisign.com/pca3-g5.crl04
+(0&0$
+http://ocsp.verisign.com0
+VeriSignMPKI-2-80
+3130
+G8J-l
+B=e6
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA
+.Ms]
+1J0H
+>mLy*
+57EQ
+HWKT
+h3K(
+0r0^1
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G2
+140315041423Z0#
+c?w.
+tj52
+Ka~"-
+BwH2
+p9Lk:

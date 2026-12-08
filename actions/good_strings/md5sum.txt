@@ -1,0 +1,203 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+[^_]
+[^_]
+[^_]
+,[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+#Eg1
+[^_]
+,[^_]
+,[^_]
+QZ^&
+[^_]
+[^_]
+ [^]
+ [^]
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+binary
+check
+status
+text
+warn
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION] [FILE]...
+Print or check %s (%d-bit) checksums.
+With no FILE, or when FILE is -, read standard input.
+SHA1
+  -b, --binary            read in binary mode (default unless reading tty stdin)
+  -c, --check             read %s sums from the FILEs and check them
+  -t, --text              read in text mode (default if reading tty stdin)
+The following two options are useful only when verifying checksums:
+      --status            don't output anything, status code shows success
+  -w, --warn              warn about improperly formatted checksum lines
+      --help     display this help and exit
+      --version  output version information and exit
+The sums are computed as described in %s.  When checking, the input
+should be a former output of this program.  The default mode is to print
+a line with checksum, a character indicating type (`*' for binary, ` ' for
+text), and name for each FILE.
+RFC 1321
+FIPS-180-1
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+0123456789abcdefstandard input
+%s: FAILED open or read
+WARNING: %llu of %llu computed checksums did NOT match
+WARNING: %llu of %llu computed checksum did NOT match
+%s: too many checksum lines
+%s: %llu: improperly formatted %s checksum line
+%s: read error
+FAILED
+%s: %s
+%s: no properly formatted %s checksum lines found
+WARNING: %llu of %llu listed files could not be read
+WARNING: %llu of %llu listed file could not be read
+/usr/share/locale
+coreutils
+bctw
+%02x
+the --binary and --text options are meaningless when verifying checksums
+the --status option is meaningful only when verifying checksums
+Scott Miller
+Ulrich Drepper
+5.97
+GNU coreutils
+md5sum
+sha1sum
+the --warn option is meaningful only when verifying checksums
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+memory exhausted
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fcntl
+fdopen
+fflush
+fileno
+fopen
+fputs
+fread
+free
+fwrite
+getc
+getenv
+malloc
+memcpy
+memset
+putc
+realloc
+setlocale
+strchr
+strcmp
+strerror
+strlen
+strncmp
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_ngettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

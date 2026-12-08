@@ -1,0 +1,646 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+D$0H
+L$0H
+L$0H
+L$0H
+L$0H
+t$ UWATAVAWH
+\$@A
+A_A^A\_]
+\$03
+t$8H
+t$8H
+|$@H
+t$8H
+WAVAWH
+\$@H
+t$PH
+ A_A^_
+D$X3
+D$P3
+t$ WH
+D$@H
+81uAH
+D$Hh
+D$Li
+T$HH
+\$@H
+\$P3
+t$XH
+t99q
+D$Hj
+D$Lk
+T$HH
+t$8H
+WATAUAVAWH
+ Hci
+t@Hcn
+\$PH
+t$`H
+ A_A^A]A\_
+L$ H
+\$03
+t$ WAVAWH
+ Hci
+t$@D;
+x5A;
+l$PH
+t$XH
+ A_A^_
+x ATAVAWH
+l$HH
+t$PH
+\$@H
+|$XH
+ A_A^A\
+l$ VWAWH
+ Hci
+a9|$P
+x3;|$P|
+l$XH
+ A__^
+\$ UVWAVAWH
+D$ M
+pA_A^_^]
+WATAUAVAWH
+|$pH
+fD90t
+D$ I
+A_A^A]A\_
+t$ UWATAVAWH
+D$pL
+)D$`3
+L$rA
+d$8L
+d$(L
+d$0fD9!t
+D$`J
+D$HH
+T$@L
+D$8I
+|$ H
+t$8H
+d$ H
+D$ 3
+|$(H
+t$ H
+d$(H
+T$(H
+|$0H
+t$(H
+d$0H
+D$HH
+T$@L
+D$0H
+|$0H
+D$`H
+fD9$Xu
+D$HH
+T$@M
+t$0H
+d$0H
+t$(H
+d$(H
+t$ H
+d$ H
+t$8H
+d$8H
+A_A^A\_]
+UVWATAUAVAWH
+pA_A^A]A\_^]
+UWAVH
+t$XH
+0A^_]
+UVWATAUAVAWH
+A_A^A]A\_^]
+\$0H
+l$8H
+t$@H
+UVWATAUAVAWH
+!|$pL
+H!8I
+H!;H
+D$pL
+D$(L
+\$xH
+0A_A^A]A\_^]
+UWAVH
+)D$`
+)L$p
+L$PL
+t$@f
+D$XL
+D$HA
+L$@E3
+L$@H
+D$PH
+D$0L
+D$`H
+D$ H
+L$@H
+A^_]
+x UAVAWH
+|$@L
+|$0L
+|$PL
+|$HD
+|$8H
+D$XH
+D$`H
+D$hH
+D$pH
+D$xH
+D$@L
+D$ H
+\$@H
+\$@H
+\$@H
+D$HH
+\$HH
+T$8H
+t$8H
+t$8H
+\$@H
+D$0H
+D$xH
+D$pH
+\$0H
+D$`H
+D$XH
+D$`H
+\$0H
+D$XH
+\$0H
+\$@H
+D$PH
+\$PH
+\$HH
+|$HH
+\$PH
+|$PH
+\$0H
+|$0H
+\$@H
+A_A^]
+UWAUAVAWH
+A_A^A]_]
+WAVAWH
+tX9=
+l$HH
+t$PH
+ A_A^_
+x UATAUAVAWH
+L$PE3
+l$8A
+l$@A
+D$LA
+\$0A
+L$PfD9)t
+fB;D|Nt
+fB;D|Nu
+D$0A
+\$0A
+T$0H
+T$0L
+D$@H
+|$@A
+L$LH
+|$ L
+D$8I
+A_A^A]A\]
+\$0H
+L$$D
+D$0H
+L$ H
+D$ p
+T$0H
+\$8H
+\$0H
+t$8H
+l$ VWAWH
+ Hci
+a9|$P
+x3;|$P|
+l$XH
+ A__^
+|$@H
+t$8H
+VWAUAVAWH
+0Lcy
+\$`H
+T$`H
+T$`I
+l$ E
+\$`H
+l$pH
+0A_A^A]_^
+\$0H
+|$@H
+\$0H
+t$8H
+t$ WATAUAVAWH
+\$XH
+t$hH
+ A_A^A]A\_
+VWAVH
+\$HH
+ A^_^
+SUVWATAUAVAWH
+!Y8H
+L$ E
+L$ Ic
+8A_A^A]A\_^][
+WAVAWH
+l$HH
+t$PH
+ A_A^_
+9)t2
+\$0H
+l$8H
+t$@H
+\$@H
+|$PH
+\$@H
+|$PH
+UVWATAUAVAWH
+N(E3
+N(E3
+N0E3
+N(E3
+M9n0t|L
+N0E3
+M9n8tpL
+N8E3
+PA_A^A]A\_^]
+t$ UWATH
+H!u 
+@H9_Ht<H
+\$`H
+0A\_]
+UVWAVAWH
+M@E3
+\$pH
+@A_A^_^]
+\$0H
+|$@H
+t$8H
+UATAUAVAWH
+D$8M
+A_A^A]A\]
+UVWATAUAVAWH
+fD9)
+fD9+
+t|L+
+tRfD9.tLH
+@A_A^A]A\_^]
+WAVAWH
+a9|$X
+x3;|$X|
+t$PH
+ A_A^_
+t$ H
+l$PH
+t$XH
+VWAVH
+t$ H
+l$XH
+0A^_^
+VWATAVAWH
+\$XH
+ A_A^A\_^
+H SUVWAUAVAWH
+L99u'
+y@=z
+ A_A^A]_^][
+USWH
+H!]8E3
+H!]0E3
+!\$ 
+p_[]
+VWAVH
+\$PH!|$P
+L$PH
+H!|$P
+l$`H
+0A^_^
+WAVAWH
+fD99t
+|$ L
+\$XH
+t$hH
+0A_A^_
+UWAVH
+L$(H
+L$(H
+T$(H
+T$(L
+D$ H
+A^_]
+T$ 3
+L$(H
+\$`H
+UVWH
+T$pH
+L$h3
+H!\$hA
+L$ E3
+\$hH
+L$hH
+D$`H
+|$XE3
+|$PE3
+|$H3
+|$@H
+|$8H
+|$0H
+|$(H
+D$`A
+T$pH
+\$@H
+L$@H
+D$`A
+D$(E3
+t$ H
+l$PH
+t$XH
+\$0H
+\$0H
+WAVAWH
+\$@H
+t$XH
+ A_A^_
+t$@H
+l$8H
+\$ UVWATAUAVAWH
+D$ M
+|$(3
+|$ 3
+L$ M
+T$ I
+T$ L
+D$(I
+T$ H
+T$ H
+L$0M
+A_A^A]A\_^]
+H SH
+UVWATAUAVAWH
+L$`H
+\$pH
+ A_A^A]A\_^]
+H SH
+L$ SUVWH
+(_^][
+UVWH
+f9)t
+\$HH
+ _^]
+VWATAVAWH
+\$XH
+ A_A^A\_^
+L$*f
+t$ H
+L$ H
+H95#G
+L$(tNH
+T$ H
+T$ E3
+L$0H3
+\$XH
+t$`H
+D$PH
+L$PH
+\$0H
+t$@H
+K fE
+VWAVH
+t$xI
+D$`H
+T$hL
+\$PH
+0A^_^
+D$0I;
+D$0H
+; ws
+\$(H
+D$8H
+D$8H
+D$@L
+D$@H
+T$8H
+T$8H
+T$@H
+\$0H
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+EtwEventRegister
+EtwEventUnregister
+EtwEventEnabled
+EtwEventWrite
+f+Su
+RSDS
+FodHelper.pdb
+GCTL
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+RegCloseKey
+RegSetKeySecurity
+RegQueryInfoKeyW
+RegEnumKeyW
+RegSetValueExW
+RegCreateKeyExW
+RegOpenKeyExW
+RegDeleteKeyW
+ADVAPI32.dll
+HeapAlloc
+HeapFree
+GetModuleHandleExW
+GetProcessHeap
+GetProcAddress
+EnterCriticalSection
+LeaveCriticalSection
+SetEvent
+InitializeCriticalSectionAndSpinCount
+GetLastError
+InitializeCriticalSectionEx
+DeleteCriticalSection
+HeapSetInformation
+GetCommandLineW
+EncodePointer
+RaiseException
+CloseHandle
+CreateEventW
+WaitForSingleObject
+CreateThread
+ResumeThread
+GetFileAttributesW
+K32GetModuleFileNameExW
+GetCurrentProcess
+DecodePointer
+GetSystemDirectoryW
+WaitForMultipleObjects
+GetModuleFileNameW
+VirtualQuery
+LocalFree
+KERNEL32.dll
+_vsnwprintf
+memcpy_s
+_wcsicmp
+memmove
+wcschr
+towupper
+_XcptFilter
+_amsg_exit
+__getmainargs
+__set_app_type
+exit
+_exit
+_cexit
+_ismbblead
+__setusermatherr
+_initterm
+__C_specific_handler
+_acmdln
+_fmode
+_commode
+_lock
+_unlock
+__dllonexit
+_onexit
+msvcrt.dll
+?terminate@@YAXXZ
+CoAddRefServerProcess
+CoReleaseServerProcess
+CoSuspendClassObjects
+RoInitialize
+RoUninitialize
+CoInitializeSecurity
+CoInitializeEx
+WindowsCreateStringReference
+CoCreateInstance
+CoTaskMemAlloc
+PropVariantClear
+CoUninitialize
+CoRegisterClassObject
+CoResumeClassObjects
+CoRevokeClassObject
+CoTaskMemFree
+RpcStringFreeW
+UuidToStringW
+RoGetActivationFactory
+Sleep
+GetStartupInfoW
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+TerminateProcess
+FindResourceExW
+LoadResource
+LockResource
+api-ms-win-core-com-l1-1-1.dll
+api-ms-win-core-winrt-l1-1-0.dll
+api-ms-win-core-winrt-string-l1-1-0.dll
+RPCRT4.dll
+OLEAUT32.dll
+api-ms-win-core-synch-l1-2-0.dll
+api-ms-win-core-processthreads-l1-1-2.dll
+api-ms-win-core-errorhandling-l1-1-1.dll
+api-ms-win-core-libraryloader-l1-2-0.dll
+api-ms-win-core-profile-l1-1-0.dll
+api-ms-win-core-sysinfo-l1-2-1.dll
+api-ms-win-core-rtlsupport-l1-2-0.dll
+RtlPublishWnfStateData
+ntdll.dll
+CommandLineToArgvW
+SHGetKnownFolderPath
+ShellExecuteExW
+SHELL32.dll
+memcmp
+memcpy
+memset
+wcscmp
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly
+   xmlns="urn:schemas-microsoft-com:asm.v1"
+   xmlns:asmv3="urn:schemas-microsoft-com:asm.v3"
+   manifestVersion="1.0">
+ <assemblyIdentity type="win32" publicKeyToken="6595b64144ccf1df" name="Microsoft.Windows.FodHelper" version="5.1.0.0" processorArchitecture="amd64"/>
+ <description>Features On Demand Helper UI</description>
+ <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+  <security>
+      <requestedPrivileges>
+          <requestedExecutionLevel
+            level="requireAdministrator"
+          />
+      </requestedPrivileges>
+  </security>
+ </trustInfo>
+ <asmv3:application>
+    <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">
+        <dpiAware>true</dpiAware>
+        <autoElevate>true</autoElevate>
+    </asmv3:windowsSettings>
+ </asmv3:application>
+</assembly>

@@ -1,0 +1,498 @@
+!This program cannot be run in DOS mode.
+Rich!
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+SVWATAUAVAWH
+L$0H
+L$ H
+t9(H
+HHu5D
+d$0H
+$HcH
+L!HH
+@A_A^A]A\_^[
+VWATAVAWH
+\$xL
+L$(I
+L1PH
+@t9f
+T1XH
+T1XH
+\$xH
+\$xL
+t$(H
+L1HH
+@A_A^A\_^
+VWATAVAWH
+\$xD
+L$(H
+L1PH
+|1(H
+T1XH
+T1XH
+|$(H
+L9HH
+\$xH
+@A_A^A\_^
+VWATAVAWH
+\$x8
+|1(H
+t$(H
+L1HH
+L1PH
+@t3H
+T1XH
+T1XH
+\$xH
+\$xL
+d$(H
+$HcH
+L!HH
+@A_A^A\_^
+\$`H
+t$hH
+D$XH
+\$XH
+\$XH
+\$`H
+t$hH
+\$0H
+\$HH
+\$HH
+\$HH
+t$XH
+\$HA
+\$HH
+\$HH
+\$HH
+\$0H
+\$0H
+\$0H
+SVWAVH
+\$`H
+t$pH
+|$hL
+t$xH
+8A^_^[
+@8z$t
+\$0H
+\$ WH
+l$03
+t$8H
+t$@L
+t$@H
+l$0H
+\$HH
+|$0I
+|$0H
+\$8H
+l$@H
+t$0H
+t$0H
+\$8H
+|$0H
+|$0H
+l$@H
+\$8H
+l$8H
+t$@H
+\$0H
+\$0H
+t$8H
+\$0H
+t$8H
+\$0H
+t$8H
+t$8H
+\$0H
+\$0H
+\$0H
+\$0H
+\$0H
+\$0H
+(H9Q
+\$@H
+D$ A
+\$@H
+L$HE
+\$xH
+@SAVH
+(A^[
+(A^[
+AhI;
+AXHc
+CXHc
+(A^[
+|$PH
+CXHc8H
+H+8H
+|$PH
+(A^[
+l$@H
+t$H3
+|$ L
+C8I+
+CPD+
+|$ H
+t$HH
+l$@H
+|$PD
+(A^[
+H9Ahs
+\$0H
+JhH+
+BhH+
+J8Hc
+BXHc
+JhH+
+BhH+
+J@Hc
+H9Ahs
+ChH+
+K8Hc
+CXHc
+ChH+
+CXA+
+K@Hc
+A M;
+APLc
+|$hH
+\$`H
+QPIc
+t*L;
+H9Qhv
+L9Ahs
+AhA+
+@SVWATAUAVAW
+\$ L
+L$`E
+T$hH
+CT$hH
+\$ L
+D$xI
+\$ L
+L$`A
+T$@H
+D$@H
+CD$@H
+T$@H
+T$hH
+CT$hH
+\$ L
+D$xI
+\$ L
+L$`A
+d$0H
+D$(H
+D$ L
+T$hH
+CT$hH
+\$ L
+D$xI
+T$@H
+L$@H
+CL$@
+A_A^A]A\_^[
+\$0H
+D$8H
+D$8H
+D$@H
+D$@H
+\$0H
+t$8H
+SVWAVH
+|$px
+\$`H
+8A^_^[
+8csm
+VWAVH
+|$px
+\$`H
+\$hH
+@A^_^
+8csm
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+H3E H3E
+\$HH
+\$0H
+\$0H
+8csm
+generic
+unknown error
+iostream
+iostream stream error
+system
+bad cast
+string too long
+invalid string position
+9.2.0.518641
+Jan 19 2017
+bin\win64\MathWorks_Privileged_Operation.exe
+RSDSg
+B:\matlab\bin\win64\MathWorks_Privileged_Operation.pdb
+MathWorks_Privileged_Operation.exe
+MathWorks_Privileged_Operation_build_date
+MathWorks_Privileged_Operation_relative_path
+MathWorks_Privileged_Operation_version
+utFree
+utCalloc
+libut.dll
+?uiwCheckPushd@@YAPEAD_N@Z
+?uiwCheckPopd@@YAXPEAD@Z
+?uiwStartUserProcess@@YAPEAXPEBDGQEAPEAX1AEAPEAXPEAD3@Z
+uiw.dll
+WNetAddConnection2A
+WNetCancelConnectionA
+MPR.dll
+?system_category@system@boost@@YAAEBVerror_category@12@XZ
+?generic_category@system@boost@@YAAEBVerror_category@12@XZ
+boost_system-vc120-mt-1_56.dll
+CreateFileA
+FlushFileBuffers
+ReadFile
+WriteFile
+CloseHandle
+GetLastError
+OpenEventA
+TerminateProcess
+GetExitCodeProcess
+WaitForMultipleObjects
+TerminateJobObject
+KERNEL32.dll
+??0_Lockit@std@@QEAA@H@Z
+??1_Lockit@std@@QEAA@XZ
+?uncaught_exception@std@@YA_NXZ
+?_Xbad_alloc@std@@YAXXZ
+?_Xlength_error@std@@YAXPEBD@Z
+?_Xout_of_range@std@@YAXPEBD@Z
+??Bid@locale@std@@QEAA_KXZ
+?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ
+?_Getcat@?$ctype@D@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
+?_Syserror_map@std@@YAPEBDH@Z
+?_Winerror_map@std@@YAPEBDH@Z
+?getloc@ios_base@std@@QEBA?AVlocale@2@XZ
+?_Ios_base_dtor@ios_base@std@@CAXPEAV12@@Z
+??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ
+??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ
+?sgetc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ
+?snextc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ
+?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHD@Z
+?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAA_JPEBD_J@Z
+?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ
+??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ
+?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z
+?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAXXZ
+?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@XZ
+?_Ipfx@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA_N_N@Z
+??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z
+??1?$basic_iostream@DU?$char_traits@D@std@@@std@@UEAA@XZ
+?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
+?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
+?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z
+?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z
+?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ
+?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ
+?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ
+?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z
+?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z
+?_BADOFF@std@@3_JB
+?id@?$ctype@D@std@@2V0locale@2@A
+??_7ios_base@std@@6B@
+??_7?$basic_ios@DU?$char_traits@D@std@@@std@@6B@
+MSVCP120.dll
+_purecall
+??2@YAPEAX_K@Z
+??3@YAXPEAX@Z
+atoi
+memmove
+??0bad_cast@std@@QEAA@PEBD@Z
+_hypot
+??0bad_cast@std@@QEAA@AEBV01@@Z
+??0exception@std@@QEAA@AEBV01@@Z
+??1bad_cast@std@@UEAA@XZ
+_CxxThrowException
+__CxxFrameHandler3
+memcpy
+memset
+MSVCR120.dll
+_lock
+_unlock
+_calloc_crt
+__dllonexit
+__C_specific_handler
+_onexit
+_XcptFilter
+_amsg_exit
+__getmainargs
+__set_app_type
+exit
+_exit
+_cexit
+_configthreadlocale
+__setusermatherr
+_initterm_e
+_initterm
+__initenv
+_fmode
+_commode
+?terminate@@YAXXZ
+?_type_info_dtor_internal_method@type_info@@QEAAXXZ
+__crtSetUnhandledExceptionFilter
+EncodePointer
+DecodePointer
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+.?AVexception@std@@
+.?AVbad_cast@std@@
+.?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+.?AVios_base@std@@
+.?AV?$_Iosb@H@std@@
+.?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_istream@DU?$char_traits@D@std@@@std@@
+.?AVerror_category@std@@
+.?AV_Generic_error_category@std@@
+.?AV_Iostream_error_category@std@@
+.?AV_System_error_category@std@@
+.?AVtype_info@@
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPAD
+N0L0
+$`-8
+Symantec Corporation1
+Symantec Trust Network100.
+'Symantec Class 3 SHA256 Code Signing CA0
+160429000000Z
+190708235959Z0r1
+Massachusetts1
+Natick1
+The MathWorks, Inc.1
+The MathWorks, Inc.0
+lu(y}73
+YBu.
+H(Co
+Oe:w6O
+$0"0 
+http://sv.symcb.com/sv.crl0a
+Z0X0V
+0L0#
+https://d.symcb.com/cps0%
+https://d.symcb.com/rpa0
+K0I0
+http://sv.symcd.com0&
+http://sv.symcb.com/sv.crt0
+!;R^c
+XfcU
+P06j
+zk0y
+RyNV
+bqZe
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2006 VeriSign, Inc. - For authorized use only1E0C
+<VeriSign Class 3 Public Primary Certification Authority - G50
+131210000000Z
+231209235959Z0
+Symantec Corporation1
+Symantec Trust Network100.
+'Symantec Class 3 SHA256 Code Signing CA0
+XM#bj
+1-=n
++ojr\`
+#0!0
+http://s2.symcb.com0
+e0c0a
+0R0&
+http://www.symauth.com/cps0(
+http://www.symauth.com/rpa00
+)0'0%
+http://s1.symcb.com/pca3-g5.crl0
+SymantecPKI-1-5670
+3130
+5/3X
+Symantec Corporation1
+Symantec Trust Network100.
+'Symantec Class 3 SHA256 Code Signing CA
+1nFJ
+1B0@
+oxR}
+$C#y
++H'J
+w<on
+20170119195202Z0
+Symantec Corporation1
+Symantec Trust Network110/
+(Symantec SHA256 TimeStamping Signer - G1
+IhQD
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2008 VeriSign, Inc. - For authorized use only1806
+/VeriSign Universal Root Certification Authority0
+160112000000Z
+310111235959Z0w1
+Symantec Corporation1
+Symantec Trust Network1(0&
+Symantec SHA256 TimeStamping CA0
+^m@8
+_0]0[
+0L0#
+https://d.symcb.com/cps0%
+https://d.symcb.com/rpa0.
+"0 0
+http://s.symcd.com06
+/0-0+
+%http://s.symcb.com/universal-root.crl0
+TimeStamp-2048-30
+cH9@!
+xlBn
+Symantec Corporation1
+Symantec Trust Network1(0&
+Symantec SHA256 TimeStamping CA0
+160112000000Z
+270411235959Z0
+Symantec Corporation1
+Symantec Trust Network110/
+(Symantec SHA256 TimeStamping Signer - G10
+_lBe
+_0]0[
+0L0#
+https://d.symcb.com/cps0%
+https://d.symcb.com/rpa0@
+90705
+/http://ts-crl.ws.symantec.com/sha256-tss-ca.crl0
+k0i0*
+http://ts-ocsp.ws.symantec.com0;
+/http://ts-aia.ws.symantec.com/sha256-tss-ca.cer0(
+TimeStamp-2048-40
+?A_V
+XKpK
+45tI
+Symantec Corporation1
+Symantec Trust Network1(0&
+Symantec SHA256 TimeStamping CA
+170119195202Z0/
+/1(0&0$0"
+#itx
+s&TBP
+g{l:nZ
+%Ivu
+fcA7

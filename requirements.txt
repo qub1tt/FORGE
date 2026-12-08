@@ -1,0 +1,12 @@
+# Core
+torch
+numpy
+scipy
+lightgbm
+lief            # the modification code uses the older LIEF Python API (lief.PE.MACHINE_TYPES, lief.PE.Builder); use a release that still provides it
+pefile
+signify         # used by EMBER_features.py
+thompson-sampling   # provides thompson_sampling.bernoulli.BernoulliExperiment (Beta bandit)
+pyyaml
+requests
+matplotlib

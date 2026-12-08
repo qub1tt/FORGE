@@ -1,0 +1,247 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+P@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+UVSH
+\$ I
+\$ I
+\$ I
+E H;E
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+dbus-update-activation-environment
+%s: 
+--all
+--systemd
+not on Linux, ignoring --systemd argument
+--verbose
+%1$s: update environment variables that will be set for D-Bus
+    session services
+%1$s [options] VAR[=VAL] [VAR2[=VAL2] ...]
+    Add specified variables to D-Bus activation environment.
+    If omitted, values are taken from current environment;
+    variables not found in the environment are ignored.
+%1$s --all
+    Add entire current environment to D-Bus activation
+    environment.
+Options:
+--all
+    Upload all environment variables.
+--systemd
+    Also update the 'systemd --user' environment
+    if possible.
+--verbose
+    Talk about it.
+%s: error: --all cannot be used with VAR or VAR=VAL arguments
+%s: error: unable to connect to D-Bus: %s
+UpdateActivationEnvironment
+org.freedesktop.DBus
+/org/freedesktop/DBus
+updating environment
+{ss}
+%s: warning: environment variable not UTF-8: %s
+%s: warning: environment variable without '=': %s
+%s: warning: environment variable not UTF-8: %s=%s
+setting %s=%s
+%s: error sending to dbus-daemon: %s: %s
+%s: error from dbus-daemon: %s: %s
+OOM while %s
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+dbus_bus_get
+dbus_connection_send_with_reply_and_block
+dbus_connection_unref
+dbus_message_get_args
+dbus_message_iter_append_basic
+dbus_message_iter_close_container
+dbus_message_iter_init_append
+dbus_message_iter_open_container
+dbus_message_new_method_call
+dbus_message_unref
+dbus_validate_utf8
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_environ
+_errno
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+_write
+abort
+calloc
+exit
+fprintf
+fputc
+free
+fwrite
+getenv
+malloc
+memcpy
+signal
+strchr
+strcmp
+strlen
+strncmp
+vfprintf
+_strdup
+libdbus-1-3.dll
+KERNEL32.dll
+msvcrt.dll

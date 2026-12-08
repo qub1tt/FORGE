@@ -1,0 +1,560 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+t+L+
+f99t
+L$ SUVWH
+(_^][
+UATAUAVAWH
+l$@E
+D$XL
+D$\H
+D$`A
+|$PH
+D$pH
+D$XH
+D$0H
+D$DH
+D$(H
+D$XH
+D$0L
+D$DH
+D$(L
+L$x3
+D$XH
+D$0L
+D$DH
+D$(L
+D$PA
+D$ H
+L$PH
+D$HH
+D$(H
+D$ E3
+E9l$
+A9|$
+\$@D
+L$PH
+D$HH
+D$(H
+L$PH
+A_A^A]A\]
+UATAUAVAWH
+L$b3
+t$`E
+D$PL
+t$PA
+D$ E3
+L$PH
+D$@H
+D$(H
+D$ E3
+fE;0
+L$PH
+D$@H
+D$(H
+D$@P
+D$ E3
+fD;t$`u
+L$PH
+D$@H
+D$(H
+d$@E3
+D$ E3
+fD;u
+D$ E3
+L$PH
+D$@H
+D$(H
+D$HD
+D$ E3
+\$HE3
+D9t$H|63
+}#D9t$L|
+L$LA
+\$HD
+\$LH
+t$(D
+A_A^A]A\]
+\$0H
+p UH
+L$r3
+t$pA
+t$@H
+D$PH
+D$8H
+t$0E3
+t$ L
+L$PH
+D$ H
+t$ D
+D$ L
+t$pD
+L$PH
+D$(H
+D$pH
+UWATAVAWH
+L$@E3
+L$@H
+T$LL
+L$B3
+t$@E
+t$+;
+D$8L
+t$8A
+D$ E3
+L$8H
+D$0H
+D$(H
+D$0P
+D$ E3
+\$ L
+L$8H
+D$0H
+D$(H
+D$ E3
+fD93u
+fD93t
+T$@H
+v8fA
+D$ A
+D$8A
+D$ H
+L$8H
+D$0H
+D$(H
+D$ E3
+U@fD
+L$8H
+D$0H
+D$(H
+D$0P
+D$ E3
+fD9u@t
+T$@H
+|$ L
+A_A^A\_]
+\$0H
+t$8H
+UVWATAUAVAWH
+d$PL
+d$@D
+d$8D
+l$0L
+d$(D
+\$0D
+d$(D
+D9%Ei
+A_A^A]A\_^]
+fE9't
+L$PH
+k VWATAVAWH
+D$@L
+L$@H3
+\$PI
+A_A^A\_^
+D9g v
+D$pH
+t+E3
+T$ H
+L$pH3
+UWAVH
+D$PL
+t$@H
+D$8E3
+t$0E3
+t$ L
+T$`H
+L$PE
+D$(H
+D$`H
+L$PE
+D$(H
+D$`H
+L$(3
+t$Pu
+D$PA
+D$(H
+t$ 3
+A^_]
+ t=I
+@t0L;
+\$0H
+t$8H
+@USVWATAUAVH
+L$pM
+fC94 
+VPf93u.K
+D$XH
+t$@H
+D$8E3
+t$0E3
+t$ H
+L$XH
+D$(H
+D$hH
+L$XH
+D$(H
+D$hH
+f90t
+L$pI
+\$XD
+D$hH
+t$hA
+D$ E3
+D$PL
+D$PH
+L$`H
+L$(H
+L$hE3
+D$`P
+D$pH
+D$pf90u
+D$PH
+fB94 
+D\$P
+\$PL
+L$(H
+L$hE3
+D$xH
+D$pH
+f;0u
+\$XA
+t$ A
+t$ D
+A^A]A\_^[]
+UVWATAUAVAWH
+D$PH
+|$@H
+D$8E3
+|$0E3
+|$ H
+fD9e
+fE9 t
+fA;8u]D
+L$PH
+L$PH
+fD9e
+fD9&t
+L$PH
+D$(H
+T$(H
+L$ H
+f9>u
+T$`H
+D$`H
+L$b3
+|$`D
+D$XE3
+L$XH
+D$PH
+D$(H
+D$PP
+D$ E3
+|$ D
+|$ D
+A_A^A]A\_^]
+@SUVWH
+!T$(D
+!T$ 
+D$03
+L$D3
+T$@H
+u/9=
+t)E3
+_^][
+x ATAVAWH
+;5`V
+\$@H
+l$HH
+t$PH
+|$XH
+ A_A^A\
+WATAUAVAWH
+\$(D
+D;3vrH
+D;%bF
+\$`H
+l$hH
+t$pH
+0A_A^A]A\_
+t&=E
+x ATAVAWH
+d$(D
+\$`H
+l$hH
+t$pH
+|$xH
+@A_A^A\
+\$ UVWATAUAVAWH
+T$HH
+V1E3
+L$`D
+t$`L
+D$(M
+L$0fD
+D$0H
+T$ A
+D$ H
+D$P9D$ 
+D$@H
+L$0H
+D$0H
+T$ A
+D$ H
+D$P9D$ 
+} Hc
+T$(H
+A_A^A]A\_^]
+D$"H
+D$&uaD
+LD A
+L$(H3
+UVWATAUAVAWH
+L$HH
+|$0D
+D$@H
+A_A^A]A\_^]
+\$HHc
+D$PD
+L$PH
+D$PfA+
+D$VfA+
+fD99t
+L$PH+
+D$VI
+L$PH
+t$^H
+D$PA
+Q&fD9
+BfD9
+D$0I;
+D$0H
+; ws
+\$(H
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+RSDS
+dialer.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+RegCreateKeyExW
+RegQueryValueExW
+RegDeleteValueW
+RegOpenKeyExW
+RegCloseKey
+RegSetValueExW
+ADVAPI32.dll
+CreateMutexW
+GetModuleHandleW
+GetTickCount
+FormatMessageW
+lstrcmpW
+lstrlenW
+GetLastError
+LocalAlloc
+HeapSetInformation
+CloseHandle
+LocalFree
+KERNEL32.dll
+GetStockObject
+SelectObject
+SetBkColor
+CreateFontIndirectW
+LPtoDP
+GetTextExtentPoint32W
+GDI32.dll
+DispatchMessageW
+WinHelpW
+EnableWindow
+UpdateWindow
+SendMessageW
+SetDlgItemTextW
+GetDlgItemTextW
+GetSystemMetrics
+RegisterClassW
+MessageBoxW
+GetActiveWindow
+CreateDialogParamW
+GetSysColorBrush
+ShowWindow
+LoadStringW
+CheckDlgButton
+SetWindowPos
+GetSysColor
+SendDlgItemMessageW
+EndDialog
+GetDlgItem
+EnableMenuItem
+ReleaseDC
+PeekMessageW
+SystemParametersInfoW
+GetClipboardData
+LoadIconW
+IsDialogMessageW
+LoadAcceleratorsW
+TranslateMessage
+GetDC
+BeginPaint
+SetFocus
+GetClientRect
+FindWindowW
+DrawIcon
+LoadCursorW
+GetParent
+IsClipboardFormatAvailable
+DialogBoxParamW
+GetFocus
+SetForegroundWindow
+DefDlgProcW
+PostMessageW
+FillRect
+IsIconic
+PostQuitMessage
+GetMessageW
+GetWindowRect
+TranslateAcceleratorW
+GetWindowTextLengthW
+DestroyWindow
+EndPaint
+USER32.dll
+memmove
+_wtoi
+_vsnwprintf
+_itow
+wcsspn
+wcscspn
+_XcptFilter
+_amsg_exit
+__getmainargs
+__set_app_type
+exit
+_exit
+_cexit
+_ismbblead
+__setusermatherr
+_initterm
+__C_specific_handler
+_acmdln
+_fmode
+_commode
+msvcrt.dll
+?terminate@@YAXXZ
+ShellAboutW
+SHELL32.dll
+lineTranslateDialogW
+lineClose
+lineInitializeExW
+lineGetDevCapsW
+lineNegotiateAPIVersion
+lineTranslateAddressW
+lineRegisterRequestRecipient
+lineGetAppPriorityW
+lineGetAddressCapsW
+lineOpenW
+lineGetRequestW
+lineMakeCallW
+lineSetAppPriorityW
+lineShutdown
+lineDrop
+lineConfigDialogW
+lineGetTranslateCapsW
+lineDeallocateCall
+TAPI32.dll
+Sleep
+GetStartupInfoW
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+    <assemblyIdentity name="Microsoft.Windows.Networking.Dialer" processorArchitecture="amd64" type="win32" version="1.0.0.0"/>
+    <description>Phone Dialer</description>
+    <dependency>
+        <dependentAssembly>
+        <assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0" language="*" processorArchitecture="*" publicKeyToken="6595b64144ccf1df"/>
+        </dependentAssembly>
+    </dependency>
+    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+        <security>
+            <requestedPrivileges>
+                <requestedExecutionLevel
+                    level="asInvoker"
+                    uiAccess="false"
+                />
+            </requestedPrivileges>
+        </security>
+    </trustInfo>
+</assembly>
+;ssp
+xxxxxp

@@ -1,0 +1,282 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$dw@
+$,x@
+$Sx@
+$,y@
+$hy@
+$hy@
+$` @
+$ry@
+$yy@
+[^_]
+$)z@
+$,z@
+$:z@
+$=z@
+$@z@
+$Cz@
+$Fz@
+$Iz@
+$Lz@
+$Oz@
+$Rz@
+$Yz@
+$nz@
+$qz@
+$nz@
+[^_]
+[^_]
+[^_]
+[^_]
+t1@O
+t)@O
+t)@O
+[^_]
+[^_]
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+,[^_]
+,[^_]
+,[^_]
+,[^_]
+,[^_]
+[^_]
+uu;]
+[^_]
+\[^_]
+C,(k@
+C00k@
+CDpb@
+[^_]
+diff-program
+expand-tabs
+help
+ignore-all-space
+ignore-blank-lines
+ignore-case
+ignore-matching-lines
+ignore-space-change
+ignore-tab-expansion
+left-column
+minimal
+output
+speed-large-files
+strip-trailing-cr
+suppress-common-lines
+tabsize
+text
+version
+width
+-o FILE  --output=FILE  Operate interactively, sending output to FILE.
+-i  --ignore-case  Consider upper- and lower-case to be the same.
+-E  --ignore-tab-expansion  Ignore changes due to tab expansion.
+-b  --ignore-space-change  Ignore changes in the amount of white space.
+-W  --ignore-all-space  Ignore all white space.
+-B  --ignore-blank-lines  Ignore changes whose lines are all blank.
+-I RE  --ignore-matching-lines=RE  Ignore changes whose lines all match RE.
+--strip-trailing-cr  Strip trailing carriage return on input.
+-a  --text  Treat all files as text.
+-w NUM  --width=NUM  Output at most NUM (default 130) print columns.
+-l  --left-column  Output only the left column of common lines.
+-s  --suppress-common-lines  Do not output common lines.
+-t  --expand-tabs  Expand tabs to spaces in output.
+--tabsize=NUM  Tab stops are every NUM (default 8) print columns.
+-d  --minimal  Try hard to find a smaller set of changes.
+-H  --speed-large-files  Assume large files and many scattered small changes.
+--diff-program=PROGRAM  Use PROGRAM to compare files.
+-v  --version  Output version info.
+--help  Output this help.
+Usage: %s [OPTION]... FILE1 FILE2
+Side-by-side merge of file differences.
+  %s
+Report bugs to <bug-gnu-utils@gnu.org>.
+Exit status is 0 if inputs are the same, 1 if different, 2 if trouble.
+If a FILE is `-', read standard input.
+subsidiary program `%s' could not be invoked
+subsidiary program `%s' not found
+subsidiary program `%s' failed
+subsidiary program `%s' failed (exit status %d)
+fclose
+read failed
+write failed
+cannot interactively merge standard input
+/usr/share/locale
+diffutils
+EDITOR
+/usr/bin/diff
+abBdEHiI:lo:stvw:W
+missing operand after `%s'
+Try `%s --help' for more information.
+--tabsize
+--strip-trailing-cr
+Thomas Lord
+2.8.7-cvs
+GNU diffutils
+sdiff
+--left-column
+--sdiff-merge-assist
+standard output
+waitpid
+fdopen
+extra operand `%s'
+fork
+pipe
+both files to be compared are directories
+--suppress-common-lines
+Edit then use both versions, each decorated with a header.
+Edit then use both versions.
+el or e1:
+Edit then use the left version.
+er or e2:
+Edit then use the right version.
+Discard both versions then edit a new one.
+l or 1:
+Use the left version.
+r or 2:
+Use the right version.
+Silently include common lines.
+Verbosely include common lines.
+Quit.
++++ %s %ld,%ld
+--- %s %ld,%ld
++++ %s %ld
+--- %s %ld
+mkstemp
+TMPDIR
+%s/sdiffXXXXXX
+/tmp
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+%s (%s) %s
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s.
+Written by %s and %s.
+Written by %s, %s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+%s %s
+Report bugs to <%s>.
+bug-gnu-utils@gnu.org
+%s home page: <http://www.gnu.org/software/%s/>.
+diffutils
+GNU diffutils
+General help using GNU software: <http://www.gnu.org/gethelp/>.
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+memory exhausted
+Copyright %s %d Free Software Foundation, Inc.
+Unknown error (%d)
+Value too large for defined data type
+Operation canceled
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__errno
+__main
+_ctype_
+_exit
+abort
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+dup2
+execvp
+exit
+fclose
+fcntl
+fdopen
+fflush
+fopen
+fputs
+fread
+free
+fwrite
+getc
+getenv
+getpid
+kill
+malloc
+memchr
+memcpy
+memset
+mkstemp
+pipe
+putc
+puts
+raise
+realloc
+setlocale
+sigaction
+sigaddset
+sigemptyset
+signal
+sigprocmask
+sprintf
+stat
+strchr
+strcmp
+strerror
+strlen
+strncmp
+unlink
+vfork
+vsnprintf
+waitpid
+write
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_sprintf
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

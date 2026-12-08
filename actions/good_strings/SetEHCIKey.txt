@@ -1,0 +1,383 @@
+!This program cannot be run in DOS mode.
+Rich 6P
+.text
+`.rdata
+@.data
+.rsrc
+@.reloc
+Shpa@
+hPa@
+Sh0a@
+h0a@
+^[_3
+YQPVh
+^_[3
+8csm
+uTVWh
+j h0y@
+5L`@
+h|k@
+PPPPP
+<v*V
+htk@
+hlk@
+h k@
+^SSSSS
+t$<"u
+t?VSP
+Y[_^
+PPPPP
+>"u&
+< tK<
+wf93t
+f90u
+f90u
+=d`@
+VVV+
+@PSVV
+t*VV
+j@j ^V
+SWf9M
+j@j 
+hPy@
+hxy@
+5@`@
+5|`@
+=L`@
+Y__^[
+9csm
+t!Ht
+PPPPP
+5L`@
+=|`@
+_^[]
+h z@
+Y_^[
+Y_^[
+u}h0m@
+=@`@
+h$m@
+5|`@
+5L`@
+_^[]
+t'Ou
+h@z@
+h`z@
+Fh=0
+u,9E
+_^[]
+Y_^[]
+Fpt"
+URPQQh
+L$,3
+UVWS
+[_^]
+SVWj
+_^[]
+9]$u
+9](SS
+t"SS9] u
+9] SS
+woVW
+v4;5
+vL;5
+SVWUj
+]_^[
+;t$,v-
+UQPXY]Y[
+oV f
+o^0f
+of@f
+onPf
+ov`f
+o~pf
+FGIu
+X^_]
+FGIu
+ForceHCResetOnResume
+Host Controller
+DriverDesc
+SYSTEM\CurrentControlSet\Control\Class\{36FC9E60-C465-11CF-8056-444553540000}
+CorExitProcess
+FlsFree
+FlsSetValue
+FlsGetValue
+FlsAlloc
+GetProcessWindowStation
+GetUserObjectInformationW
+GetLastActivePopup
+GetActiveWindow
+MessageBoxW
+HH:mm:ss
+dddd, MMMM dd, yyyy
+MM/dd/yy
+December
+November
+October
+September
+August
+July
+June
+April
+March
+February
+January
+Saturday
+Friday
+Thursday
+Wednesday
+Tuesday
+Monday
+Sunday
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+RegCloseKey
+RegDeleteValueA
+RegSetValueExA
+RegEnumValueA
+RegEnumKeyA
+RegOpenKeyExA
+ADVAPI32.dll
+GetCommandLineA
+HeapSetInformation
+GetStartupInfoW
+TerminateProcess
+GetCurrentProcess
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+IsDebuggerPresent
+IsProcessorFeaturePresent
+GetProcAddress
+GetModuleHandleW
+ExitProcess
+DecodePointer
+WriteFile
+GetStdHandle
+GetModuleFileNameW
+GetModuleFileNameA
+FreeEnvironmentStringsW
+WideCharToMultiByte
+GetEnvironmentStringsW
+SetHandleCount
+InitializeCriticalSectionAndSpinCount
+GetFileType
+DeleteCriticalSection
+EncodePointer
+TlsAlloc
+TlsGetValue
+TlsSetValue
+TlsFree
+InterlockedIncrement
+SetLastError
+GetCurrentThreadId
+GetLastError
+InterlockedDecrement
+HeapCreate
+QueryPerformanceCounter
+GetTickCount
+GetCurrentProcessId
+GetSystemTimeAsFileTime
+LeaveCriticalSection
+EnterCriticalSection
+LoadLibraryW
+GetCPInfo
+GetACP
+GetOEMCP
+IsValidCodePage
+HeapFree
+Sleep
+RtlUnwind
+HeapSize
+LCMapStringW
+MultiByteToWideChar
+GetStringTypeW
+HeapAlloc
+HeapReAlloc
+KERNEL32.dll
+                          
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+                          
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>PAPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPAD
+0$0/0t0
+0"111t1
+314V4e4m4z4
+7&7+717;7D7O7[7`7p7u7{7
+7b8g8
+8q9y9
+:):1:A:G:X:
+;"<:<D<_<g<m<{<
+?c?r?
+383^3d3
+364@4k4
+555X5^5r5w5
+6!6-636@6J6P6Z6|6
+6'7-737I7a7
+8$8.8f8n8
+9%91969;9A9E9K9P9V9[9j9
+:9:E:Q:n:
+;.<H<k<x<
+="='=3=:=D=V=m={=
+?0?6?>?
+P0Y0_0
+2L2S2`2f2
+3,333;3
+4d4j4p4
+5/5M5a5g5d6
+7"7-7h7
+;W;n;
+<)=6=@=N=W=a=
+>;>p>
+\0h0{0
+1!101W1
+1O2X2d2
+5!6e6q6|7
+8<8T8[8c8h8l8p8
+9J9P9T9X9\9
+:G:y:
+?2?8?G?
+B0H0T0
+0<4N4`4r4
+5(5:5L5^5p5
+1t:|:
+8$9(9H9h9t9
+:4:8:X:x:
+3 3$3X7X8\8`8d8h8l8p8t8x8|8
+9 9$9(9,9094989<9@9D9H9L9P9T9X9\9`9d9h9l9p9t9x9|9
+:(:8:H:X:|:
+Z0X03
+>0!0
+Western Cape1
+Durbanville1
+Thawte1
+Thawte Certification1
+Thawte Timestamping CA0
+121221000000Z
+201230235959Z0^1
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G20
+"W*o
+]jxdE
+`F~T
+&0$0"
+http://ocsp.thawte.com0
+80604
+.http://crl.thawte.com/ThawteTimestampingCA.crl0
+TimeStamp-2048-10
+y@b%
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G20
+121018000000Z
+201229235959Z0b1
+Symantec Corporation1402
++Symantec Time Stamping Services Signer - G40
+2oNW
+a;EQ
+g0e0*
+http://ts-ocsp.ws.symantec.com07
++http://ts-aia.ws.symantec.com/tss-ca-g2.cer0<
+50301
++http://ts-crl.ws.symantec.com/tss-ca-g2.crl0(
+TimeStamp-2048-20
+b07x
+,&c3
+\vnO^
+EFAn
+y3+.{
+>"hcS
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA0
+130513000000Z
+160711235959Z0
+Taiwan1
+Hsinchu1#0!
+Realtek Semiconductor Corp1>0<
+5Digital ID Class 3 - Microsoft Software Validation v21#0!
+Realtek Semiconductor Corp0
+YLQM
+90705
+/http://csc3-2010-crl.verisign.com/CSC3-2010.crl0D
+=0;09
+0*0(
+https://www.verisign.com/rpa0
+e0c0$
+http://ocsp.verisign.com0;
+/http://csc3-2010-aia.verisign.com/CSC3-2010.cer0
+_v~,,.
+;<b>Bn
+H9tKS
+y^w"w^
+Washington1
+Redmond1
+Microsoft Corporation1)0'
+ Microsoft Code Verification Root0
+110222192517Z
+210222193517Z0
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2006 VeriSign, Inc. - For authorized use only1E0C
+<VeriSign Class 3 Public Primary Certification Authority - G50
+CcjRK
+{]KV
+3130
+N0L0J
+Dhttp://crl.microsoft.com/pki/crl/products/MicrosoftCodeVerifRoot.crl0
+,N<jPl
+3BH8Q:|8
+$"(@
+:'jI
+#(2v
+wha3
+\J$jg
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2006 VeriSign, Inc. - For authorized use only1E0C
+<VeriSign Class 3 Public Primary Certification Authority - G50
+100208000000Z
+200207235959Z0
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA0
+&J@<
+z;T0S
+i0g0e
+0V0(
+https://www.verisign.com/cps0*
+https://www.verisign.com/rpa0
+[0Y0W0U
+image/gif0!0
+#http://logo.verisign.com/vslogo.gif04
+-0+0)
+#http://crl.verisign.com/pca3-g5.crl04
+(0&0$
+http://ocsp.verisign.com0
+VeriSignMPKI-2-80
+3130
+G8J-l
+B=e6
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA
+O3c;
+GDC/
+>HP`t
+Do2P
+0r0^1
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G2
+150916090346Z0#
+[PmDT

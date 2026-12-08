@@ -1,0 +1,313 @@
+!This program cannot be run in DOS mode.
+2Rich
+.text
+`.rdata
+@.data
+.idata
+.rsrc
+_^[]
+QNVW3
+|ESVW
+PQVW3
+=Lq@
+=Hq@
+Vh\X@
+PhhX@
+VWS3
+TSVWj@
+h`Z@
+vWSh
+Rh8Y@
+PWWj
+PhH[@
+WQWWj
+=@q@
+SVWj
+Ph<\@
+_^[]
+V QR
+^$SP
+Ph ]@
+FhDq@
+t]F;u
+=Dq@
+Ph``@
+=@q@
+Php^@
+Ph ^@
+PhhX@
+hXq@
+hXq@
+PSSj
+PhXb@
+PWSj
+PhXb@
+SSSS
+QPSSj
+Phta@
+Ph<a@
+$lr@
+5xr@
+h\r@
+h`r@
+hXr@
+5tr@
+5\r@
+5`r@
+5Xr@
+=$p@
+h&+@
+= p@
+8csm
+ht'@
+h(l@
+_^[]
+hHl@
+Y_^[
+Y_^[
+Y__^[
+h(p@
+VVVVV
+5(p@
+5,p@
+=|s@
+%ps@
+-ls@
+hTc@
+HELPER_QUIT
+PROCESS_END
+PROCESS_CHECK
+PROCESS_BEGIN
+REQUEST_PROCESS
+RSDS
+d:\build\ob\bora-2954912\cds\build\release\windows\x86\apps\vmUpdateLauncher\vmUpdateLauncher.pdb
+calloc
+free
+realloc
+_vsnwprintf
+_time64
+fflush
+vfwprintf
+fwprintf
+wprintf
+_wfopen
+_wgetenv
+memset
+_wcsdup
+exit
+wcspbrk
+_exit
+MSVCR90.dll
+_amsg_exit
+__wgetmainargs
+_cexit
+_XcptFilter
+__winitenv
+_initterm
+_initterm_e
+_configthreadlocale
+__setusermatherr
+_adjust_fdiv
+__p__commode
+__p__fmode
+_encode_pointer
+__set_app_type
+?terminate@@YAXXZ
+_unlock
+__dllonexit
+_lock
+_onexit
+_decode_pointer
+_except_handler4_common
+_invoke_watson
+_controlfp_s
+_crt_debugger_hook
+SetSecurityInfo
+SetEntriesInAclW
+GetSecurityInfo
+ConvertStringSidToSidW
+ADVAPI32.dll
+CertGetNameStringW
+CertFindCertificateInStore
+CryptMsgGetParam
+CryptQueryObject
+CRYPT32.dll
+WinVerifyTrust
+WINTRUST.dll
+GetCurrentProcessId
+CloseHandle
+GetLastError
+DisconnectNamedPipe
+SetEvent
+ConnectNamedPipe
+CreateProcessW
+LocalFree
+ReadFileEx
+CreateNamedPipeW
+GetExitCodeProcess
+GetProcessId
+GetOverlappedResult
+WaitForMultipleObjectsEx
+CreateEventW
+WriteFileEx
+GlobalFree
+FormatMessageW
+WideCharToMultiByte
+MultiByteToWideChar
+GlobalAlloc
+InterlockedExchange
+Sleep
+InterlockedCompareExchange
+SetUnhandledExceptionFilter
+QueryPerformanceCounter
+GetTickCount
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+TerminateProcess
+GetCurrentProcess
+UnhandledExceptionFilter
+IsDebuggerPresent
+KERNEL32.dll
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity type="win32" name="Microsoft.VC90.CRT" version="9.0.30729.4148" processorArchitecture="x86" publicKeyToken="1fc8b3b9a1e18e3b"></assemblyIdentity>
+    </dependentAssembly>
+  </dependency>
+</assembly>PADPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPAD
+Z0X03
+>0!0
+Western Cape1
+Durbanville1
+Thawte1
+Thawte Certification1
+Thawte Timestamping CA0
+121221000000Z
+201230235959Z0^1
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G20
+"W*o
+]jxdE
+`F~T
+&0$0"
+http://ocsp.thawte.com0
+80604
+.http://crl.thawte.com/ThawteTimestampingCA.crl0
+TimeStamp-2048-10
+y@b%
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G20
+121018000000Z
+201229235959Z0b1
+Symantec Corporation1402
++Symantec Time Stamping Services Signer - G40
+2oNW
+a;EQ
+g0e0*
+http://ts-ocsp.ws.symantec.com07
++http://ts-aia.ws.symantec.com/tss-ca-g2.cer0<
+50301
++http://ts-crl.ws.symantec.com/tss-ca-g2.crl0(
+TimeStamp-2048-20
+b07x
+,&c3
+\vnO^
+EFAn
+y3+.{
+>"hcS
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA0
+131017000000Z
+161115235959Z0
+California1
+Palo Alto1
+VMware, Inc.1>0<
+5Digital ID Class 3 - Microsoft Software Validation v21
+VMware, Inc.0
+#:7C
+tlEy
+M5Su
+90705
+/http://csc3-2010-crl.verisign.com/CSC3-2010.crl0D
+=0;09
+0*0(
+https://www.verisign.com/rpa0
+e0c0$
+http://ocsp.verisign.com0;
+/http://csc3-2010-aia.verisign.com/CSC3-2010.cer0
+ePBPc
+Washington1
+Redmond1
+Microsoft Corporation1)0'
+ Microsoft Code Verification Root0
+110222192517Z
+210222193517Z0
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2006 VeriSign, Inc. - For authorized use only1E0C
+<VeriSign Class 3 Public Primary Certification Authority - G50
+CcjRK
+{]KV
+3130
+N0L0J
+Dhttp://crl.microsoft.com/pki/crl/products/MicrosoftCodeVerifRoot.crl0
+,N<jPl
+3BH8Q:|8
+$"(@
+:'jI
+#(2v
+wha3
+\J$jg
+VeriSign, Inc.1
+VeriSign Trust Network1:08
+1(c) 2006 VeriSign, Inc. - For authorized use only1E0C
+<VeriSign Class 3 Public Primary Certification Authority - G50
+100208000000Z
+200207235959Z0
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA0
+&J@<
+z;T0S
+i0g0e
+0V0(
+https://www.verisign.com/cps0*
+https://www.verisign.com/rpa0
+[0Y0W0U
+image/gif0!0
+#http://logo.verisign.com/vslogo.gif04
+-0+0)
+#http://crl.verisign.com/pca3-g5.crl04
+(0&0$
+http://ocsp.verisign.com0
+VeriSignMPKI-2-80
+3130
+G8J-l
+B=e6
+VeriSign, Inc.1
+VeriSign Trust Network1;09
+2Terms of use at https://www.verisign.com/rpa (c)101.0,
+%VeriSign Class 3 Code Signing 2010 CA
+http://www.vmware.com/0
+M2-IH
+I:C\
+0r0^1
+Symantec Corporation100.
+'Symantec Time Stamping Services CA - G2
+150804010058Z0#
+pDoEs
+'rXO
+@n)q
+Fj27
+M[j9]0
+k%25

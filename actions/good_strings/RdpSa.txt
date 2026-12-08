@@ -1,0 +1,577 @@
+!This program cannot be run in DOS mode.
+gmeRich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+\$0H
+\$0H
+L$ H
+\$HL
+T$@L
+L$8H
+D$0H
+\$(H
+x AVH
+\$0H
+l$8H
+t$@H
+|$HH
+L$`H
+D$`P
+D$hH
+|$xH
+t$XE3
+D$PH
+\$H3
+x AVH
+\$(H
+D$ H
+\$@H
+t$PH
+l$HH
+|$XH
+p AWH
+t$(H
+D$ H
+t$HH
+|$PL
+t$XH
+WAVAWH
+D$ H
+|$ L
+t$`H
+l$XH
+0A_A^_
+WAVAWH
+t$hI
+t$(H
+D$ H
+t$`H
+l$XH
+0A_A^_
+WAVAWH
+|$(H
+D$ H
+t$hH
+l$XH
+t$`H
+0A_A^_
+VWATAVAWH
+T$xH
+T$hI
+T$hL
+L$xM
+\$(H
+D$ H
+\H;~
+\$`H
+0A_A^A\_^
+D$83
+D$ H
+D$,H
+D$43
+L$ H
+D$(H
+L$8H3
+\$0H
+t$8H
+UATAUAVAWH
+D$8H
+d$0H
+d$(H
+D$ L
+|$(H
+D$ H
+d$0E3
+A_A^A]A\]
+\$0H
+\$0H
+l$8H
+t$@H
+u H9B
+t$8H
+WAVAWH
+vkE3
+\$@H
+l$HH
+t$PH
+ A_A^_
+UVWATAUAVAWH
+|$ H
+D$ H
+D$0D
+D$(L
+L!|$ 3
+D$ P
+\$(H
+D$ H
+\$ H
+A_A^A]A\_^]
+x AVH
+t$(H
+D$ H
+t$PH
+l$HH
+|$XH
+H9i@
+l$(H
+D$ H
+l$HH
+t$PH
+\$(H
+D$ H
+t$(H
+D$ H
+t$HH
+|$PH
+@USVWATAUAVAWH
+D$0t
+L$0D
+|$(H
+D$ H
+D9d$0
+D$ W
+A_A^A]A\_^[]
+L$0E
+|$(H
+D$ H
+9\$0
+T$%H
+D$(M
+T$8H
+H9\$8u!H
+D$8H
+@USVWAVH
+|$ H
+D$0E3
+E8E3
+\$HG
+D$8H
+L$(3
+pA^_^[]
+S0!\$ L
+D$ W
+\$XH
+VWAVH
+!\$`I
+S3!\$ L
+f9t$`rRH
+L$`H
+\$hH
+@A^_^
+WATAUAVAWH
+t$`H
+D!t$ D
+D$`H
+\$(H
+D$ H
+t$`H
+yVH;
+\$(H
+D$ H
+|DH;
+\$hH
+t$xH
+0A_A^A]A\_
+D$@H
+\$HH
+t$ H
+UWAVH
+|$(H
+D$ H
+t$xH
+@A^_]
+D$@3
+!|$0!|$(H!|$ 
+t;8X
+\$ H
+UVWAVAWH
+L$b3
+|$`A
+D$HL
+|$8H
+|$@H
+D$0H
+|$(H
+D$ H
+\$0H
+T$8H
+T$8I
+T$0L
+D$@H
+L$`H
+D$HH
+D$(H
+L$ H
+t$8H
+|$8H
+t$0H
+|$0H
+A_A^_^]
+UVWAVAWH
+L$b3
+|$`A
+|$0L
+|$8L
+|$@L
+D$PH
+D$@H
+\$@H
+T$0H
+\$0H
+T$8H
+T$8I
+T$0L
+D$HH
+L$`H
+D$PH
+D$(H
+L$ H
+t$(H
+D$ H
+|$@H
+|$@H
+|$8H
+|$8H
+|$0H
+|$0H
+A_A^_^]
+M/E8ZXu
+L$(I
+M7H3
+L$ SUVWH
+(_^][
+\$0H
+\$0H
+\$0H
+t$8H
+\$0H
+t$HH
+VWAVH
+D$HH
+|$HL
+|$HH
+l$PH
+ A^_^
+l$8H
+t$@H
+\$0H
+x AVH
+)D$0
+L$@H
+T$0H
+f;E0u
+fA;F0
+t$pH
+l$hH
+|$xH
+UWATAVAWH
+e@E3
+D$ A
+D$8H
+d$0H
+D$(A
+d$ E
+fD;a
+d$0L
+|$(H
+d$ A
+A_A^A\_]
+\$ H
+UWAVH
+t$0H
+L$bL
+t$@3
+t$HA
+T$0D
+t$P3
+T$HH
+D$HL
+L$0L
+L$@L
+D$PH
+|$@H
+T$0H
+D$8L
+D$ E3
+|$8H
+|$(H
+D$ H
+t$8H
+t$@H
+t$0H
+L$HH
+A^_]
+\$0H
+ATAVAWH
+|$ H
+\$0A
+D$$I;
+D$$H
+L9=\K
+L$ f
+: wxfD9:t
+D9=MD
+D9= D
+D$ H
+A_A^A\
+D$8H
+D$8H
+D$@L
+D$@H
+T$8H
+T$8H
+T$@H
+\$0H
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+NULL
+OnTimer failed
+m_pRdpSessionAgent->CheckAttendees failed!
+FindEmptySlot failed!
+No matching invitation found
+Invitation could not be revoked
+get_ConnectionString failed
+Advapi32.dll
+EventActivityIdControl
+s_RestrictProcessDacl failed!
+CoInitializeEx failed!
+CoInitializeSecurity failed!
+pSessionAgent->Initialize failed!
+d'V-\,G
+m_InvitationManager.Initialize failed!
+CoCreateInSession failed!
+CreateInstance CLSID_RDPSession failed!
+IRDPSRAPISharingSession::Open failed!
+IRDPSRAPISharingSession::Close failed!
+WinStationShadowStop2 failed
+ReleaseSharer failed!
+RequestPermission failed!
+CreateSharer failed!
+StringCchPrintf failed!
+get_Invitations failed!
+CreateInvitation failed!
+get_ConnectionString failed!
+m_InvitationManager.AddInvitation failed!
+GetGroupPolicyRegSetting failed!
+GetGroupPolicySetting failed!
+get_ConnectivityInfo failed
+QueryInterface failed
+get_PeerIP failed
+StringCchCopyW failed
+put_ControlLevel failed
+get_Invitation failed
+OnAttendeeConnected failed
+get_Attendee failed
+OnAttendeeDisconnected failed
+CheckAttendees failed!
+2$uC
+keBp
+CreateBindCtx
+StringFromCLSID
+StringCchPrintf
+MkParseDisplayName
+pMoniker->BindToObject
+pClassFactory->CreateInstance
+RSDS
+RdpSa.pdb
+GCTL
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+TraceMessage
+GetTraceLoggerHandle
+GetTraceEnableLevel
+GetTraceEnableFlags
+RegisterTraceGuidsW
+UnregisterTraceGuids
+OpenProcessToken
+RegOpenKeyExW
+RegNotifyChangeKeyValue
+RegGetValueW
+ADVAPI32.dll
+HeapFree
+GetProcessHeap
+HeapAlloc
+FreeLibrary
+GetProcAddress
+GetModuleHandleExA
+GetLastError
+HeapReAlloc
+HeapSetInformation
+GetCurrentProcess
+CloseHandle
+ProcessIdToSessionId
+GetCurrentProcessId
+CreateEventW
+Sleep
+WaitForSingleObject
+MapViewOfFile
+SetEvent
+UnmapViewOfFile
+FormatMessageW
+LocalFree
+KERNEL32.dll
+RegisterClassExW
+CreateWindowExW
+KillTimer
+DestroyWindow
+SetWindowLongPtrW
+GetWindowLongPtrW
+DefWindowProcW
+SetTimer
+GetMessageW
+TranslateMessage
+DispatchMessageW
+PostQuitMessage
+LoadStringW
+USER32.dll
+_vsnwprintf
+_purecall
+malloc
+_callnewh
+free
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_wcmdln
+_fmode
+_commode
+_lock
+_unlock
+__dllonexit
+_onexit
+msvcrt.dll
+?terminate@@YAXXZ
+GetAddrInfoW
+GetNameInfoW
+FreeAddrInfoW
+WS2_32.dll
+CoInitializeEx
+CoInitializeSecurity
+CoUninitialize
+CoCreateInstance
+ole32.dll
+EtwEventUnregister
+EtwEventRegister
+EtwEventWriteFull
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+ntdll.dll
+OLEAUT32.dll
+WinStationShadowStop2
+WinStationSendMessageW
+WINSTA.dll
+StringFromCLSID
+CoTaskMemFree
+api-ms-win-core-com-l1-1-1.dll
+GetUserNameExW
+SspiCli.dll
+GetTokenInformation
+GetSecurityInfo
+GetLengthSid
+InitializeAcl
+AddAccessDeniedAce
+GetAce
+AddAce
+SetSecurityInfo
+GetStartupInfoW
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+UnhandledExceptionFilter
+TerminateProcess
+LocalAlloc
+CreateBindCtx
+MkParseDisplayName
+memcmp
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3">
+<assemblyIdentity
+    version="5.1.0.0"
+    processorArchitecture="amd64"
+    name="Microsoft.Windows.TerminalServices.RdpUa"
+    type="win32"
+<description>RDP Session Agent</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="true"
+            />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+<application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+       <disableWindowFiltering xmlns="http://schemas.microsoft.com/SMI/2011/WindowsSettings">true</disableWindowFiltering>
+    </windowsSettings>
+</application>
+<asmv3:application>
+    <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">
+        <dpiAware>true</dpiAware>
+    </asmv3:windowsSettings>
+</asmv3:application>
+</assembly>

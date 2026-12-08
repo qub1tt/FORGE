@@ -1,0 +1,632 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+-6($
+-$($
+R*($
++C($
+*z(>
+BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+List`1
+Int32
+__StaticArrayInitTypeSize=16
+DADAE5146A3BBB1958968198FDBD1B49FA5B6297
+get_UTF8
+<Module>
+<PrivateImplementationDetails>
+get_InvalidURL
+System.IO
+get_Done_
+System.Xml.Schema
+NamespaceData
+mscorlib
+System.Collections.Generic
+get_CurrentThread
+Load
+Download
+c_download
+Upload
+c_upload
+get_Error_PIANotInstalled
+get_FieldMappingNotDefined
+get_Warning_ServerOptionNotSupported
+<ProjectName>k__BackingField
+<MappingFilePath>k__BackingField
+<ServerUrl>k__BackingField
+RunCommand
+Append
+get_err_directory_not_found
+TeamFoundationTrace
+ICommonStructureService
+GetService
+get_ExitCode
+set_ExitCode
+showExitCode
+FileMode
+XmlNode
+get_ANSICodePage
+get_OEMCodePage
+get_CodePage
+get_Message
+get_PIANotInstalledErrorMessage
+get_usage
+IDisposable
+RuntimeFieldHandle
+RuntimeTypeHandle
+GetTypeFromHandle
+get_err_CannotReadMappingFile
+WriteToFile
+Console
+get_Name
+commandName
+GetProjectFromName
+get_InvalidServerName
+GetFullyQualifiedUriForName
+get_ProjectName
+set_ProjectName
+get_CssProjectPropertyName
+projectPropertyName
+get_err_empty_file_name
+get_err_empty_project_name
+Microsoft.TeamFoundation.Client.CommandLine
+WriteLine
+get_NewLine
+ValueType
+GetConsoleFallbackUICulture
+get_CurrentUICulture
+set_CurrentUICulture
+get_Culture
+set_Culture
+resourceCulture
+get_InvariantCulture
+get_CurrentCulture
+Close
+Dispose
+Parse
+Authenticate
+Create
+EditorBrowsableState
+CompilerGeneratedAttribute
+GeneratedCodeAttribute
+DebuggerNonUserCodeAttribute
+NeutralResourcesLanguageAttribute
+DebuggableAttribute
+EditorBrowsableAttribute
+ComVisibleAttribute
+AssemblyTitleAttribute
+TargetFrameworkAttribute
+AssemblyFileVersionAttribute
+AssemblyInformationalVersionAttribute
+SatelliteContractVersionAttribute
+AssemblyDescriptionAttribute
+AssemblyDefaultAliasAttribute
+CompilationRelaxationsAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+CLSCompliantAttribute
+AssemblySignatureKeyAttribute
+AssemblyCompanyAttribute
+RuntimeCompatibilityAttribute
+get_Value
+set_Value
+GetOptionValue
+projectPropertyValue
+value
+Save
+TFSFieldMapping.exe
+System.Threading
+get_Status_Downloading
+get_Status_Uploading
+get_OutputEncoding
+System.Runtime.Versioning
+TFSFieldMapping
+ToString
+GetErrorString
+GetString
+get_err_file_missing
+get_Status_Validating
+get_Status_Connecting
+System.Drawing
+get_err_Path_too_long
+get_MappingFilePath
+set_MappingFilePath
+filePath
+get_err_invalid_file_path
+get_err_empty_file_path
+get_Uri
+System.ComponentModel
+Microsoft.TeamFoundation.Client.Office.Project.MappingUtil
+CheckForProjectPiaInstall
+System.Xml
+Microsoft.TeamFoundation.OfficeIntegration.Client.Xml
+get_InnerXml
+get_ServerUrl
+set_ServerUrl
+get_err_empty_server_url
+FileStream
+System
+resourceMan
+Main
+GetApplicationIcon
+get_err_Not_required_Permission
+Microsoft.TeamFoundation
+System.Globalization
+System.Runtime.Serialization
+System.Reflection
+TfsTeamProjectCollection
+GetTeamProjectCollection
+TfsConnection
+get_LinePosition
+IOException
+XmlSchemaException
+WebException
+FileLoadException
+NotSupportedException
+FileNotFoundException
+DirectoryNotFoundException
+TraceException
+TeamFoundationServiceUnavailableException
+MappingFileException
+TeamFoundationServerInvalidResponseException
+PathTooLongException
+OfficeSharedListInternalException
+MappingUtilException
+XmlException
+XmlSchemaValidationException
+TeamFoundationServerException
+UnauthorizedAccessException
+BadImageFormatException
+ArgumentException
+SecurityException
+Microsoft.TeamFoundation.Common
+Microsoft.TeamFoundation.OfficeIntegration.Common
+Microsoft.TeamFoundation.OfficeIntegration.Client.Common
+GetMappingInvalidReason
+CopyTo
+CultureInfo
+SerializationInfo
+ProjectInfo
+get_TextInfo
+info
+c_help
+get_LineNumber
+StringReader
+XmlReader
+TextReader
+IFormatProvider
+StringBuilder
+get_ResourceManager
+System.CodeDom.Compiler
+MappingFileIOHelper
+TFStringComparer
+ArgumentParser
+Microsoft.TeamFoundation.Server
+actualError
+GetEnumerator
+.ctor
+.cctor
+OptionIDs
+System.Diagnostics
+System.Runtime.InteropServices
+System.Runtime.CompilerServices
+System.Resources
+ProjMapResources
+Microsoft.TeamFoundation.Client.Office.Project.MappingUtil.ProjMapResources.resources
+DebuggingModes
+XmlUtilities
+UpdateProjectProperties
+GetProjectProperties
+projectProperties
+ConnectToTfs
+get_SecureReaderSettings
+XmlReaderSettings
+get_ProjMapArgs
+get_err_invalid_args
+Equals
+Contains
+Options
+RuntimeHelpers
+get_Arguments
+InitializeArguments
+GetFileContents
+contents
+Concat
+AppendFormat
+Object
+Microsoft.TeamFoundation.OfficeIntegration.Project
+System.Net
+Microsoft.TeamFoundation.Client
+Microsoft.TeamFoundation.OfficeIntegration.Client
+Environment
+XmlDocument
+get_Current
+get_ExceptionList
+MoveNext
+System.Text
+StreamingContext
+context
+get_ErrorPrefix
+InitializeArray
+get_Assembly
+get_LogCategory
+TfsTeamProjectCollectionFactory
+System.Security
+IsNullOrEmpty
+GetProjectProperty
+RSA1
+(]b,
+=t]o-
+TFSFieldMapping.exe
+Microsoft Corporation
+4Microsoft
+ Visual Studio
+ Team Foundation Server
+ Microsoft Corporation. All rights reserved.
+14.98.25331.0
+14.0.0.0
+en-US
+@002400000c800000140100000602000000240000525341310008000001000100613399aff18ef1a2c2514a273a42d9042b72321f1757102df9ebada69923e2738406c21e5b801552ab8d200a65a235e001ac9adc25f2d811eb09496a4c6a59d4619589c69f5baf0c4179a47311d92555cd006acc8b5959f2bd6e10e360c34537a1d266da8085856583c85d81da7f3ec01ed9564c58d93d713cd0172c8e23a10f0239b80c96b07736f5d8b022542a4e74251a5f432824318b3539a5a087f8e53d2f135f9ca47f3bb2e10aff0af0849504fb7cea3ff192dc8de0edad64c68efde34c56d302ad55fd6e80f302d5efcdeae953658d3452561b5f36c542efdbdd9f888538d374cef106acf7d93a4445c3c73cd911f0571aaf3d54da12b11ddec375b3
+a5a866e1ee186f807668209f3b11236ace5e21f117803a3143abb126dd035d7d2f876b6938aaf2ee3414d5420d753621400db44a49c486ce134300a2106adb6bdb433590fef8ad5c43cba82290dc49530effd86523d9483c00f458af46890036b0e2c61d077d7fbac467a506eba29e467a87198b053c749aa2a4d2840c784e6d
+WrapNonExceptionThrows
+.NETFramework,Version=v4.5
+FrameworkDisplayName
+.NET Framework 4.5
+3System.Resources.Tools.StronglyTypedResourceBuilder
+4.0.0.0
+lSystem.Resources.ResourceReader, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089#System.Resources.RuntimeResourceSet
+PADPADP
+Done.
+TF233004: You must install Office Primary Interop Assemblies (PIA) in order for Team Foundation Server to validate the Office Project Field Mapping file prior to upload. To install PIA, go to the Microsoft Web site: {0}.
+TF233003: Cannot upload the specified file as it either contains invalid elements or the elements are not in the correct sequence. Correct the Team Foundation Server Field Mapping file and try again. 
+Error detail: 
+TF233000: Cannot download Microsoft Project field mappings because there are no field mappings defined for this team project. Specify a team project that has field mappings defined for it and try again.
+EThe collection name is invalid. Please enter the fully formatted url.
+TF87012: The Team Foundation Server URL is not valid. Verify that the server name is valid and that the port number and protocol are correct, and then try connecting to the Team Foundation Server.
+Line:{0}, Position:{1}
+Connecting...
+Downloading...
+Uploading...
+Validating...
+RThe /server option is no longer supported. Use /collection:CollectionURI  instead.
+TF233002: Cannot upload the specified file as it is not a correctly formatted Team Foundation Server Field Mapping file. Correct the format and try again. 
+TF87008: Your user account does not have sufficient permissions to access the file. Contact your Team Foundation Server administrator and request that permission be added to your account.
+dTF87009: Team Foundation does not support long file paths. Enter a shorter file path and try again. 
+\TF87000: TFSFieldMapping could not locate the directory because the file path was not found.
+CTF87001: The file name is missing. Enter a file name and try again.
+CTF87002: The file path is missing. Enter a file path and try again.
+ITF87003: The project name is missing. Enter a project name and try again.
+WTF87004: The URL for the team collection project is missing. Enter a URL and try again.
+6TF87005: File missing. Please enter another file path.
+"TF87006: Unsupported command: {0}.
+XTF87007: TFSFieldMapping could not locate the file because the file path was not found. 
+Microsoft (R) Team Foundation Field Mapping Tool
+Copyright (c) Microsoft Corporation. All rights reserved.
+Uploads or downloads the file that defines how fields are mapped between 
+Microsoft Office Project and Team Foundation Server. To use this tool, you 
+must be a member of either the Team Foundation Administrators group or the 
+Project Administrators group for the team project that you specify. 
+Usage:        TFSFieldMapping upload | download /collection:CollectionURI
+                              /teamproject:ProjectName /mappingfile:MappingFile
+upload        Uploads the field mapping file for the team project that you 
+              specify.
+download      Downloads the field mapping file for the team project that you 
+              specify.
+CollectionURI The URI of the team project collection. If you want to specify
+              a virtual directory, use the following format: 
+              http://ServerName:Port/VirtualDirectoryName/CollectionName.  
+              If you do not want to specify a virtual directory, use the 
+              following format: http://ServerName:Port/CollectionName.  If 
+              you have previously connected to the server, you can specify 
+              the friendly name for the server instead of the URI.
+ProjectName   The name of the team project.
+MappingFile   The path of the field mapping file, including the file name,
+              that you want to upload or download.
+QFf.
+RSDS
+D:\v2.0\A2\_work\4\obj\Release.AnyCPU\VSIntegration.Client\TFSFieldMapping\TFSFieldMapping.pdb
+_CorExeMain
+mscoree.dll
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity version="12.0.0.0" name="TFSFieldMapping.exe"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"></requestedExecutionLevel>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <!-- Because of bug 827232, we need to remove Win7 compat GUID -->
+      <!--The ID below indicates application support for Windows 7
+      <supportedOS Id="{35138b9a-5d96-4fbd-8e2d-a2440225f93a}"/>
+       -->
+      <!--The ID below indicates application support for Windows Vista -->
+      <supportedOS Id="{e2011457-1546-43c5-a5fe-008deee3d3f0}"/>
+    </application>
+  </compatibility>
+</assembly>
+>0<0
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+160330192129Z
+170630192129Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:728D-C45F-F9EB1%0#
+Microsoft Time-Stamp Service0
+|C{,
+[L+U
+ACAf
+V:XL!
+JEX{
+B2pD
+X!F4
+9Jl 
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+qM)i
+T(yq
+9@D|,h
+fVN;
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+150604174245Z
+160904174245Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+Gm_x
+a740Q
+F0D1
+MOPR1301
+*31595+04079350-16fa-4c60-b6bf-9d2b1cd059840
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+NCE]
+]OEI
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+100831221932Z
+200831222932Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+`  B
+vSl>
+_F1P
+`@V'
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+ycVD
+ED/_
+N=|)H
+`Ge`@N
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+-,o/
+1D0B
+http://microsoft.com0
+?wlF
+=*o,
+f;N^
+(X7er
+Nxo6#
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+160531231627Z0#
+H96a
+}16VA
+ `QP
+O$hR
+N0L0
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+151028203146Z
+170128203146Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+}*U{LM
+0mM:
+F0D1
+MOPR1301
+*31642+49e8c3f3-2359-47f6-a3be-6c8c4751c4b60
+M0K0I
+Chttp://www.microsoft.com/pkiops/crl/MicCodSigPCA2011_2011-07-08.crl0a
+U0S0Q
+Ehttp://www.microsoft.com/pkiops/certs/MicCodSigPCA2011_2011-07-08.crt0
+Kk;Tr
+E($+ 
+ig2Q
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20110
+110708205909Z
+260708210909Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20110
+nd5x
+!t%_
+'(8%
+!K>R
+x X,
+S0Q0O
+Ihttp://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^
+R0P0N
+Bhttp://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0
+3http://www.microsoft.com/pkiops/docs/primarycps.htm0@
+e_.,>
+D=xz#
+*?*kXIc
+QEX82q'
+,: i
+WqVNHE
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2011
+1D0B
+http://microsoft.com0
+lFG`
+Vx]i&
+"|)O 
+!j<w
+20160531231628.492Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:B8EC-30A4-71441%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+b:^,
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+160427170618Z
+170727170618Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:B8EC-30A4-71441%0#
+Microsoft Time-Stamp Service0
+Zk2L
+{19J
+~s!Db
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+[5gd
+*EP5
+'kUa
+Id6@
+Qb(W
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:B8EC-30A4-71441%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:57F6-C1E0-554C1+0)
+"Microsoft Time Source Master Clock0
+20160531165740Z
+20160601165740Z0w0=
+1/0-0
+1(0&0
+vQfv
+oST^w
+P=+n5c;5Y
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+b:^,
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+b:^,
+);YU
+`Bll
+\:sF+

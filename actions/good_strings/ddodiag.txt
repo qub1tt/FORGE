@@ -1,0 +1,215 @@
+!This program cannot be run in DOS mode.
+Rich|>
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+\$0H
+|$@H
+t$8H
+UWAWH
+D$ D
+E0E3
+D$0H
+H!|$(E3
+H!|$ H
+\$`A
+A__]
+WATAUAVAWH
+f9)t
+\$XH
+t$hH
+ A_A^A]A\_
+@USVWATAVAWH
+D;}@
+D$ 3
+PA_A^A\_^[]
+@USVWATAVAWH
+D;}@
+D$ 3
+PA_A^A\_^[]
+@USVWATAVAWH
+D;u@
+D$ 3
+@A_A^A\_^[]
+UVWAVAWH
+!|$(H
+!|$ L
+T$xH
+\$xH
+\$xH
+\$xH
+\$xI
+\$pH
+@A_A^_^]
+L$ SUVWH
+(_^][
+t$ WAVAWH
+E98u
+D$PL
+T$HD
+\$8H
+|$0H
+A_A^_
+UVWATAUAVAWH
+l$0L
+l$8H
+D$:H
+D$Jf
+D$NfD
+T$0H
+L$0L
+D$ 3
+D9l$0
+D$8H
+D$pH
+)D$`
+\$ L
+D$8I
+D;d$0
+M H3
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+M9,$u
+t$ L
+t$ L
+w f#
+D$ 3
+A_A^A]A\_^]
+\$0H
+` AVH
+D$ I;
+D$ H
+\$@H
+t$HH
+|$PL
+d$XH
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+SZ^P
+ndP/
+RSDSz
+DDODiag.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+GetCurrentProcess
+SetFilePointerEx
+WriteFile
+ReadFile
+CreateFileW
+GetTempPathW
+GetFileSizeEx
+GetLastError
+DuplicateHandle
+CloseHandle
+KERNEL32.dll
+_wcsicmp
+_vsnwprintf
+free
+malloc
+_callnewh
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_fmode
+_commode
+msvcrt.dll
+?terminate@@YAXXZ
+CoCreateInstance
+CoUninitialize
+CoTaskMemFree
+CoTaskMemAlloc
+CoInitializeEx
+StringFromCLSID
+PropVariantClear
+ole32.dll
+CreateXmlWriter
+XmlLite.dll
+Sleep
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+TerminateProcess
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity
+    version="1.0.0.0"
+    processorArchitecture="amd64"
+    name="Microsoft.Windows.ddodiag"
+    type="win32"
+  />
+  <description>Device Display Object Diagnostics Tool</description>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel
+          level="asInvoker"
+          uiAccess="false"
+        />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>

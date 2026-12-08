@@ -1,0 +1,394 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+`@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+\$ I
+AVAUATUWVSH
+\$hH
+T$hH
+ [^_]A\A]A^
+ [^_]A\A]A^
+AWAV
+AUATUWVS
+l$ M
+d$0H
+D$0,
+[^_]A\A]A^A_
+AWAVAUATUWVSH
+UPE1
+D$0H
+[^_]A\A]A^A_
+UPE1
+D$0H
+L$@1
+:}*A
+D$<H
+T$<A
+L$P1
+T$PD
+T$8H
+T$<H
+*D$<
+T$hH
+T$PH
+D$pH
+D$,H
+D$,H
+D$pH
+t$ A
+D$ H
+*!Nb
+ATUWVSH
+ [^_]A\
+ [^_]A\
+ [^_]A\
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AUATUWVSA
+~PHc
+7~7H
+[^_]A\A]
+WVSH
+T$XL
+D$`H
+t$XL
+L$hH
+t$(H
+0[^_
+AWAVAUATUWVSH
+D$8H
+D$0M
+L$,E
+H[^_]A\A]A^A_
+DD$,
+|$0M
+D$8H
+HcD$<L
+AWAVAUATUWVSH
+8[^_]A\A]A^A_
+T$ L
+AWAVAUATUWVSH
+[^_]A\A]A^A_
+L$0L
+T$HH
+T$PH
+T$XA
+T$`H
+t$`1
+T$pH
+T$xH
+L$hH
+t$hL
+luLA
+D9T$8u
+D$8H
+T$<H
+SET FMTONLY ON select * from %s SET FMTONLY OFF
+dbcmd failed
+table %s not found on SOURCE
+CREATE TABLE %s%s%s 
+ NULL
+ NOT NULL
+Buffer overflow building command to create table
+create table on DESTINATION failed
+Starting copy...
+truncate table %s
+dbsqlexec failed
+Error in dbresults
+select * from %s
+Error in dbnumcols
+Error in bcp_init
+Type %d not handled by datacopy
+bcp_sendrow failed.  
+bcp_batch error
+%d rows successfully copied (total %d)
+bcp_done failed.  
+rows read            : %d
+rows written         : %d
+elapsed time (secs)  : %f
+rows per second      : %f
+Msg %ld, Level %d, State %d
+Server '%s', 
+Procedure '%s', 
+Line %d
+Msg %d, Level %d
+DB-LIBRARY error:
+dbsetopt failed
+Invalid owner specified.
+Enter Source Password: 
+Enter Destination Password: 
+Invalid textsize specified.
+b:p:tac:dS:D:T:Ev
+one (and only one) of -t, -a or -c must be specified
+No [-S]ource information supplied.
+Enter Server   : 
+Enter Login    : 
+Enter Password : 
+Enter Database : 
+Enter Table    : 
+No [-D]estination information supplied.
+Migrate Data
+Can't connect to source server.
+Can't change database to %s .
+Can't connect to destination server.
+datacopy: could not create target table %s.%s . terminating
+Error in dbnumcols 1
+table %s not found on DEST
+Error in dbnumcols 2
+number of columns do not match. source : %d , dest: %d
+COLUMN TYPE MISMATCH: column %d
+source: type %d, length %d
+dest  : type %d, length %d
+datacopy: table copy failed.
+           the data may have been partially copied into the target database 
+usage: datacopy [-t | -a | -c owner] [-b batchsize] [-p packetsize] [-T textsize] [-v] [-d] [-E]
+       [-S server/username/password/database/table]
+       [-D server/username/password/database/table]
+       -t : truncate target table before loading data
+       -a : append data to target table
+       -c : create table owner.table before loading data
+       -b : alter the number of records in each bcp batch
+       (larger batch size = faster)
+       -p : alter the default TDS packet size from the default
+       (larger packet size = faster)
+       -T : Text and image size
+       -E : keep identity values
+       -v : produce verbose output (timings etc.)
+       -d : produce TDS DUMP log (serious debug only!)
+datacopy: table structures do not match. terminating
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+%s: 
+POSIXLY_CORRECT
+unknown option -- %s
+unknown option -- %c
+option doesn't take an argument -- %.*s
+ambiguous option -- %.*s
+option requires an argument -- %s
+option requires an argument -- %c
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+bcp_batch
+bcp_collen
+bcp_colptr
+bcp_control
+bcp_done
+bcp_init
+bcp_sendrow
+dbclose
+dbcmd
+dbcollen
+dbcoltype
+dbdata
+dbdatlen
+dberrhandle
+dbinit
+dblogin
+dbloginfree
+dbmsghandle
+dbnextrow
+dbnumcols
+dbresults
+dbsetlbool
+dbsetllong
+dbsetlname
+dbsetopt
+dbsqlexec
+dbtablecolinfo
+dbuse
+tdsdbopen
+tdsdump_open
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__argv
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_errno
+_fmode
+_initterm
+_lock
+_onexit
+_strdup
+_unlock
+abort
+atoi
+calloc
+exit
+fgets
+fprintf
+fputc
+free
+fwrite
+getenv
+malloc
+memcpy
+memset
+printf
+putchar
+puts
+setlocale
+signal
+sprintf
+strchr
+strlen
+strncmp
+strpbrk
+vfprintf
+libsybdb-5.dll
+KERNEL32.dll
+msvcrt.dll

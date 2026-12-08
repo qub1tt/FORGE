@@ -1,0 +1,651 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+t+L+
+L$ SUVWH
+(_^][
+D$ @
+t$0H
+t$(E3
+T$`H
+f94Bu
+f94Bu
+T$`L
+D$hH
+fA94@u
+fA94Hu
+T$`L
+D$hL
+L$`H
+L$hH
+\$PH
+@USVWATAUAVAWH
+l$0E3
+l$ A
+D$ D
+tUH;
+sIf9
+fD9(t
+A_A^A]A\_^[]
+x ATAVAWH
+9>vfE
+D9&vqA
+fD9 t
+\$@H
+t$PH
+|$XH
+ A_A^A\
+@USVWATAVAWH
+|$@E
+|$ E
+|$ A
+|$ E
+|$ H
+T$@H
+|$8H
+|$0D
+t$(M
+D$ 3
+|$ A
+|$ H
+T$@H
+|$ H
+T$@H
+|$ H
+T$@H
+t$@E
+|$ H
+T$@H
+|$ E
+|$@E
+|$ H
+T$@H
+A_A^A\_^[]
+x UAVAWH
+A_A^]
+x UATAUAVAWH
+\$Q3
+L$XL
+7f9]
+t#8\$PH
+8\$PI
+|$Q@
+D9!t
+D$PI
+D$@H
+d$8H
+D$0H
+l$(H
+A_A^A]A\]
+VWAVH
+L$0E
+T$`H
+D9t$0
+t$(L
+D$`E
+t$(L
+D$`E
+\$hH
+l$pH
+@A^_^
+L$0E
+T$`H
+VATAUAVAWH
+fD9"t
+t$PA
+\$PL
+M9&t!I
+fD9!t
+\$XH
+l$`H
+ A_A^A]A\^
+UVWAVAWH
+fD9|]
+L$xL
+|$ D
+|$83
+|$0D
+|$(L
+|$83
+|$0D
+t$(L
+L$xL
+|$ D
+\$pH
+@A_A^_^]
+L$@H
+UVWATAUAVAWH
+M9L$
+trA8|$
+f99t
+\$hH
+ A_A^A]A\_^]
+A;T$
+Hc}P
+E8L$
+U`E3
+]@D;
+8|tUf
+8#tKH
+UPfE
+E8L$
+fA9LG
+}PfE
+)Hc}P
+fA9LG
+UVWATAUAVAWH
+L$PL
+l$`H
+L$dA
+D$@fD
+D$0H
+D!l$(H
+l$AH!|$ L
+D$DD
+D8\$@t
+D8\$At E;
+T$LH
+D$H3
+K ;K
+8L$@t
+L$AL
+Lcl$D
+D$@E3
+L$(H
+L$ H
+D$DD
+T$`Hc
+C ;C
+A_A^A]A\_^]
+D$DL
+UVWAUAVH
+L$@A
+t$\H
+D$\H
+T$@H
+t)H9D$@v"
+D$@H
+T$@H
+L$`L
+L$`E
+L$`H
+D$4D
+L$0L
+t$ A
+T$4H
+L$0L
+t$ A
+L$0H
+D9upt>H
+A^A]_^]
+D$|A
+L$LD
+M H3
+UVWATAUAVAWH
+D$`H
+D$pL
+A;l$
+A;l$
+D$`H
+l$hHc
+\$xH
+ A_A^A]A\_^]
+\$0H
+t$8H
+x ATAVAWH
+D$ I
+tOI+
+\$PH
+l$XH
+t$`H
+|$hH
+0A_A^A\
+LcA0B
+8)A4JcD
+8HcQ4H
+HcA0
+HcC0HcS4
+uAHcK0
+HcS4H
+HcK4H
+\$0H
+t$8H
+UVWATAUAVAWH
+L$HH
+L$PA
+D$`H
+D$pH
+D$xH
+D$@fD
+D$0L
+D$ H
+\$xA
+fA9E
+|$DE
+t5Hc
+D8|$@t
+`t8D88t3B
+L$HH
+D$@H
+D$0L
+D$ L
+L$PD9}
+D$TA
+A_A^A]A\_^]
+WAVAWH
+y E3
+D90t
+{0D90t
+{(D90u
+{,D98v
+@G9<
+uSI;
+@E94
+t;E9t
+@E94
+@E94
+t;E9t
+@E94
+t;E9t
+\$@H
+l$HH
+t$PH
+ A_A^_
+D$ Lc
+L$HA
+\$@H
+x AVH
+\$0H
+l$8H
+t$@H
+|$HH
+\$ UVWATAUAVAWH
+D$(L
+0A_A^A]A\_^]
+t$ D
+USVWATAUAVAWH
+;O r
+L!eo3
+sCE3
+d$ H
+D!MgL
+MgLcGtA
+tjH+
+A_A^A]A\_^[]
+r"E3
+@SUVWATAUAVAWH
+HA_A^A]A\_^][
+HcWxH
+HcGxHc
+D9_t~*A
+D;Gt|
+WhD9
+d$0L
+d$0A
+?E9^
+d$0I
+D$(E
+d$(D
+t$ E
+A E3
+D9J(t
+\$ UVWATAUAVAWH
+L$xL
+d$ E
+\$pH
+L$pI
+xVA8
+|$xI
+0A_A^A]A\_^]
+D$ Lc
+L$HA
+t&H+
+\$@H
+WAVAWH
+V t"H
+\$@H
+l$HH
+t$PH
+ A_A^_
+t$ WATAUAVAWH
+D$8H
+L$8H3
+\$@I
+A_A^A]A\_
+S E3
+L$ H
+D$0A
+L$ H
+SUVWH
+D!\$(I
+\$ A
+\$ H
+\$0H
+|$pL
+x%Ic
+\$p3
+LcD$xL
+L$xH
+\$0Hc
+L$xH
+u?I+
+L$ H
+HcL$ L
+\$pD
+L$xH
+D$8H
+u@I+
+L$ H
+x@HcD$ H
+T$0L
+\$pD
+L$xH
+t$ H
+T$0H;T$8
+D$(H
+H_^][
+t$ WAVAWH
+L$@L
+Hc\$@3
+A9w vEH
+L$@L
+HcD$@H
+E;w r
+t$XH
+l$PH
+ A_A^_
+L$ H
+\$@H
+t$ WATAUAVAWH
+.t A
+T$PL
+D$PH
+\$XH
+l$`H
+t$hH
+ A_A^A]A\_
+\$ UVWATAUAVAWH
+0HcY@H
+D$(L
+0A_A^A]A\_^]
+t$ D
+@SUVWAVH
+D$(3
+D$ H
+D$$A
+t8fD;p
+L$(H3
+0A^_^][
+I t{E
+UVWATAUAVAWH
+t$hL
+\$`A
+\$xL
+>b'v
+\$pH
+ A_A^A]A\_^]
+UVWATAUAVAWH
+D$ H
+l$ H
+)T$0
+)\$@D
+L$4 
+(T$0
+(\$@A
+pA_A^A]A\_^]
+SUVWH
+L$ L
+D$HH
+T$0;
+D$H3
+t$@H
+l$8;
+l$ L
+X_^][
+t$ WATAUAVAWH
+y$E3
+d$`L
+\$hH
+t$xH
+0A_A^A]A\_
+UVWAVAWH
+w\H;
+A_A^_^]
+wQI;
+H WATAUAVAWH
+}'Hc
+|$hH
+\$PH
+l$XH
+t$`H
+ A_A^A]A\_
+L$ L
+SUVWATAUAVAWH
+sGE3
+t$(3
+D$ M
+D$ M
+D$ H
+8A_A^A]A\_^][
+\$0H
+\$0H
+` AVH
+D$ I;
+D$ H
+\$@H
+t$HH
+|$PL
+d$XH
+D$8H
+D$8H
+D$@L
+D$@H
+T$8H
+T$8H
+T$@H
+\$0H
+\$0H
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+bad allocation
+HWRI_001
+HWRS
+ERROR: Word count (%I64u) is too large for v1 format.
+ERROR: Final compressed trie is too large.
+ERROR: Unable to find a Multi-Ref pointer that should be in the Huffman table.
+ERROR: Too many unique Multi-ref pointers.
+ERROR: Huffman table for multi-ref pointers is too large for v1 format.
+Avoided conversion of %Iu down pointers to absolute immediate.
+ERROR: Unable to find a CharFlags that should be in the Huffman table.
+ERROR: Too many unique CharFlags.
+ERROR: Huffman table for chars/flags is too large for v1 format.
+ERROR: Huffman table is too large for binary file format.
+ERROR: Enumeration count (%I64u) is too large for V1 compressed format.
+ERROR: Enumeration count (%I64u) is too large for V3 compressed format.
+Huffman byte count exceeds byte capacity
+Char Flags: %u
+Tags: %u
+MR Pointers: %u
+SR Offsets: %u
+Enumeration byte count in node %u does not match previously computed value: %d != %d
+Enumeration count was %I64u
+Absolute offset for index %u (%u) is too large for 3 bytes.
+Total CharFlags byte count does not match previously computed value: %d != %d
+Total CharFlags byte count does not match previously computed value: %Id != %d
+Total MR pointers byte count does not match previously computed value: %Id != %d
+Total SR offsets byte count does not match previously computed value: %Id != %d
+Total trie byte count does not match actual byte outputs: %u != %Id
+Total byte count does not match previously computed value: %u != %I64u
+ERROR: Too many unique Single-ref offsets.
+ERROR: Huffman table for single-ref offsets is too large for v1 format.
+ERROR: Unable to find a tag that should be in the Huffman table.
+ERROR: Too many unique tags.
+ERROR: Huffman table for tags is too large for v1 format.
+ERROR: Bad huffman list!  Too many codes.
+ERROR: Bad huffman list!  Too few codes.
+ERROR: HuffmanComputeTable() has miscalculated the count of entries.
+ERROR: HuffmanComputeTable() has miscalculated the count of codes.
+ERROR: HuffmanEntropy() has mangled table.
+Huffman table too large.
+RSDS
+HWRComp.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.xdata$x
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.data$r
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+GetFileSize
+WriteFile
+WideCharToMultiByte
+FormatMessageW
+ReadFile
+CreateFileW
+GetLastError
+GetSystemDefaultLocaleName
+LocaleNameToLCID
+CloseHandle
+LocalFree
+KERNEL32.dll
+wcschr
+_wcsicmp
+iswcntrl
+memmove
+qsort
+wcsrchr
+_vsnwprintf
+iswspace
+exit
+free
+malloc
+??0exception@@QEAA@AEBQEBDH@Z
+??0exception@@QEAA@AEBV0@@Z
+??1exception@@UEAA@XZ
+?what@exception@@UEBAPEBDXZ
+_callnewh
+_CxxThrowException
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_fmode
+_commode
+msvcrt.dll
+_lock
+_unlock
+__dllonexit
+_onexit
+??1type_info@@UEAA@XZ
+?terminate@@YAXXZ
+Sleep
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+ReadConsoleW
+GetConsoleMode
+WriteConsoleW
+CompareStringW
+GetStdHandle
+GetFileType
+_wcsnicmp
+memmove_s
+fwprintf
+fgetws
+printf
+fprintf
+wcsncmp
+fseek
+bsearch
+qsort_s
+calloc
+memcpy_s
+wcstoul
+wcsstr
+realloc
+__iob_func
+memcmp
+memcpy
+memset
+.?AVexception@@
+.?AVbad_alloc@std@@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3">
+<assemblyIdentity
+  version="5.1.0.0"
+  processorArchitecture="amd64"
+  name="Microsoft.TabletPC.HWRComp"
+  type="win32"
+<description>Microsoft Custom Dictionary Compilation Tool</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+  <security>
+    <requestedPrivileges>
+      <requestedExecutionLevel level="asInvoker"
+      uiAccess="false"/>
+    </requestedPrivileges>
+  </security>
+</trustInfo>
+</assembly>

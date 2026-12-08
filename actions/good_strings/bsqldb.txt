@@ -1,0 +1,578 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+p@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+ATUWVSH
+d$ A
+0[^_]A\
+0[^_]A\
+UWVSH
+([^_]
+UWVSH
+([^_]
+AUATUWVSH
+([^_]A\A]
+AWAVAUATUWVSH
+D$xH
+D$(L
+D$8H
+D$0H
+D$(H
+D$8H
+D$0I
+D$(H
+D$ I
+t$0D
+d$8A
+D$(I
+D$ L
+IcV H9
+D0 =
+D$dH
+|$PH
+\$HD
+l$dL
+D$hD
+D$`D
+L$PD
+l$ M
+D$`H
+9D$`~
+D$`H
+T$dL
+t$PI
+L$HH
+t$PH
+l$HH
+HcS H9
+D$X9
+D$xH
+l$PH
+t$HI
+L$HD
+D$XH
+L$xH
+\$0H
+t$(H
+L$HH
+t$hHcT
+D$XL
+T$dH
+t$PH
+D$H(H
+t$X90
+|$d9
+t$xH
+D$HH
+D$PL
+|$PH
+L$HI
+T$HI
+\$PH
+\$PH
+D$8H
+D$0H
+D$(H
+D$8H
+D$0I
+D$(H
+D$ I
+D$XH
+[^_]A\A]A^A_
+\$ A
+\$ A
+\$ A
+D$XA
+D$ H
+D$XA
+D$XH
+|$x1
+|$x1
+l$xH
+D$ '
+AVAU
+ATUWVS
+[^_]A\A]A^
+ATUWVSH
+l$ A
+0[^_]A\
+UWVSH
+t$ A
+8[^_]
+AWAVAUATUWVSH
+L$0A
+D$PH
+D$8H
+D$XH
+D$PH
+D$wH
+|$|H
+\$`H
+t$XH
+l$xI
+L$|A
+HcT$xH
+d$wA
+HcD$xH
+l$ M
+<rt@<t
+D$PH
+H;t$h
+D$xH
+L$wM
+D$@H
+L$0A
+L$0A
+|$HH
+L$0A
+D$0H
+[^_]A\A]A^A_
+L$0A
+WVSH
+t$ H
+ATUWVSH
+tBH9
+ [^_]A\
+ [^_]A\
+ [^_]A\
+UWVSH
+([^_]
+([^_]
+ATUWVSH
+ [^_]A\
+ [^_]A\
+ [^_]A\
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+UAUATWVSH
+[^_A\A]]
+d$!I
+/t+E
+[^_A\A]]
+AUATUWVSA
+~PHc
+7~7H
+[^_]A\A]
+WVSH
+T$XL
+D$`H
+t$XL
+L$hH
+t$(H
+0[^_
+AWAVAUATUWVSH
+D$8H
+D$0M
+L$,E
+H[^_]A\A]A^A_
+DD$,
+|$0M
+D$8H
+HcD$<L
+AWAVAUATUWVSH
+8[^_]A\A]A^A_
+T$ L
+ATUWVSH
+|$@1
+t$0D
+d$(H
+\$ I
+[^_]A\
+UWVSH
+D$,H
+D$,E
+8[^_]
+ATUWVSH
+t$pL
+D$pL
+L$xI
+$t0H
+0[^_]A\
+UWVSH
+8[^_]
+t$(A
+l$ I
+type %d not supported, sorry
+%%-%d.%ds%s
+%%%d.%ds%s
+bsqldb.c
+meta
+%%s%s
+%s:%d: calling dbresults: OK
+%s:%d: dbresults(), result set %d failed
+Result set %d
+Allocating buffers
+metadata
+data
+Allocating compute buffers
+metacompute
+metacompute[i]
+%d columns found in computeid %d
+allocating column %d
+metacompute[i]->meta
+metacompute[i]->data
+Metadata
+name
+%-6s  %-30s  %-30s  %-15s  %-6s  %-6s  
+varies
+size
+type
+source
+%.6s  %.30s  %.30s  %.15s  %.6s  %.6s  
+metadata[c].size != -1
+%6d  %30s  %30s  %15s  %6d  %6d  
+%s:%d: asprintf(), column %d failed
+data[c].buffer
+%s:%d: dbbind(), column %d failed
+%s:%d: dbnullbind(), column %d failed
+For computeid %d:
+by (
+%s%s%s
+Insufficient room to create name for column %d:
+0 < altcolid && altcolid <= dbnumcols(dbproc)
+%s(%s)
+column %d is %s, type %s, size %d %s
+metacompute[i]->data[c].buffer
+%s:%d: dbaltbind(), column %d failed
+Data
+NULL
+could not write to output file
+%02hx
+row_code != BUF_FULL
+bsqldb: fatal error: dbnextrow returned FAIL
+row_code != FAIL
+Data for computeid %d
+Retrieving return status... 
+Procedure returned %d
+none
+%d rows affected
+@@rowcount not available
+Retrieving output parameters... 
+ret name %d is %s
+ret type %d is %d
+ret len %d is %d
+ret data %d is %s
+%s:%d: dbresults() returned NO_MORE_RESULTS (%d):
+%s:%d: Query:
+%s:%d: dbcmd() failed
+%s:%d: next_query() failed
+%s: Msg %d, Level %d
+%s: DB-LIBRARY error
+ (OS error %d: %s)
+Msg %ld, Level %d, State %d
+Server '%s', 
+Procedure '%s', 
+Line %d
+%s: error: severity %d > 10, exiting
+options && argv
+%s: unable to allocate login structure
+DSQUERY
+input
+ncols <= 2
+nchars <= pend - p
+surprised by %c
+%u%c%n
+found %lu row and %lu col keys
+bsqldb(): no name in %s
+bsqldb(): invalid name in %s
+%d%c%n
+bsqldb(): could not parse value column %s
+bsqldb, line %d: NULL terminators ('\0') not yet supported.
+usage:  %s 
+        [-U username] [-P password]
+        [-S servername] [-D database]
+        [-i input filename] [-o output filename] [-e error filename]
+U:P:R:S:d:D:i:o:e:t:H:hqv
+unable to get hostname
+Password: 
+%s:%d: dbinit() failed
+login != NULL
+%s: unable to open %s: %s
+%s:%d unable to open %s for verbose operation: %s
+%s:%d: Verbose operation enabled
+%s:%d: dbsqlsend() failed
+%s:%d: dbsqlsend(): OK
+%s:%d: dbsqlok() failed
+%s:%d: dbsqlok(): OK
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+NUL:
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+%s: 
+POSIXLY_CORRECT
+unknown option -- %s
+unknown option -- %c
+option doesn't take an argument -- %.*s
+ambiguous option -- %.*s
+option requires an argument -- %s
+option requires an argument -- %c
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+dbaltbind
+dbaltcolid
+dbaltlen
+dbaltop
+dbalttype
+dbbind
+dbbylist
+dbcmd
+dbcollen
+dbcolname
+dbcolsource
+dbcoltype
+dbconvert
+dbcount
+dbdata
+dbdatlen
+dberrhandle
+dbfreebuf
+dbhasretstat
+dbinit
+dblogin
+dbmsghandle
+dbnextrow
+dbnullbind
+dbnumalts
+dbnumcols
+dbnumcompute
+dbnumrets
+dbpivot
+dbpivot_lookup_name
+dbprtype
+dbresults
+dbretdata
+dbretlen
+dbretname
+dbretstatus
+dbrettype
+dbsetlname
+dbsqlok
+dbsqlsend
+dbstrlen
+dbuse
+dbvarylen
+tdsdbopen
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleFileNameW
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__argv
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_errno
+_exit
+_fmode
+_initterm
+_lock
+_onexit
+_snwprintf
+_strdup
+_strnicmp
+_unlock
+_vsnprintf
+abort
+calloc
+exit
+feof
+ferror
+fflush
+fgets
+fopen
+fprintf
+fputc
+free
+freopen
+fwprintf
+fwrite
+getchar
+getenv
+isalpha
+isspace
+malloc
+mbstowcs
+memcpy
+memmove
+memset
+perror
+printf
+putchar
+raise
+realloc
+setlocale
+signal
+sscanf
+strchr
+strerror
+strlen
+strncmp
+tolower
+toupper
+vfprintf
+wcscpy
+wcstombs
+_strdup
+MessageBoxW
+gethostname
+libsybdb-5.dll
+KERNEL32.dll
+msvcrt.dll
+USER32.dll
+WS2_32.dll

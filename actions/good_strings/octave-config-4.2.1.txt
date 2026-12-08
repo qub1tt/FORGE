@@ -1,0 +1,574 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+P@.pdata
+0@.xdata
+0@.bss
+.edata
+0@.idata
+.CRT
+.tls
+.reloc
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+AVAUATUWVSH
+d$PH
+t$pH
+l$0M
+D$0H
+D$0H
+[^_]A\A]A^
+l$/1
+D$.1
+D$P1
+D$PH
+t$`I
+d$@L
+D$`H
+D$PH
+D$@H
+D$0H
+D$PL
+t$`I
+D$pL
+D$`H
+D$`H
+D$PL
+D$@L
+D$0H
+T$-H
+T$`H
+D$pL
+D$`L
+D$@H
+T$/H
+T$/H
+AUATUWVSH
+|$`L
+d$@H
+\$PH
+D$PE1
+l$?L
+D$`H
+D$PH
+D$@H
+x[^_]A\A]
+L$@M
+l$?H
+D$PH
+D$@H
+AUATUWVSH
+\$PH
+l$/H
+|$@H
+D$@H
+t$0H
+D$PH
+D$PH
+D$PH
+D$PH
+D$PH
+D$PH
+D$PH
+l$.H
+d$-H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+D$0H
+D$PH
+D$@H
+h[^_]A\A]
+t$0H
+D$PH
+D$0H
+D$PH
+D$@H
+D$PH
+D$@H
+t$0H
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-!
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AWAVAUATUWVSH
+u-I)
+X[^_]A\A]A^A_
+D$?L
+L$@L
+t$@H
+ATUWVSH
+0[^_]A\
+L$(H
+L$(u
+AVAUATUWVSH
+D$>H
+L$ M
+D$(H
+t$ M
+@[^_]A\A]A^
+@[^_]A\A]A^
+AUATUWVSH
+d$?1
+L$ I
+D$(H
+t$ M
+H[^_]A\A]
+H[^_]A\A]
+T$>H
+AWAVAUATUWVSH
+u8L)
+([^_]A\A]A^A_
+AWAVAUATUWVSH
+8[^_]A\A]A^A_
+}dI9|$
+I9|$ tXH
+ATUWVSH
+d$/uC
+0[^_]A\
+AWAVAUATUWVSH
+D$8H
+D$PH
+D$XH
+D$hH
+D$`H
+D$Hf
+D$8H
+T$8H
+[^_]A\A]A^A_
+D$HH
+D$`H
+T$8H
+D$PH
+L$XH
+D$XL
+D$~H
+D$@L
+D$|H
+@0H9
+T$8H
+@0H9
+D$@L
+L$PL
+D$}H
+L$8L
+@0H9
+@0H9
+T$8H
+T${H
+T$8H
+T$8H
+OCTAVE_HOME
+\bin\
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32
+PREFIX
+API_VERSION
+api-v51
+CANONICAL_HOST_TYPE
+x86_64-w64-mingw32
+DEFAULT_PAGER
+less
+MAN1EXT
+VERSION
+4.2.1
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/libexec/octave/4.2.1/exec/x86_64-w64-mingw32
+ARCHLIBDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/bin
+BINDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share
+DATADIR
+DATAROOTDIR
+EXEC_PREFIX
+.exe
+EXEEXT
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/4.2.1/m
+FCNFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/4.2.1/imagelib
+IMAGEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/include
+INCLUDEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/info
+INFODIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/info/octave.info
+INFOFILE
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/lib
+LIBDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/libexec
+LIBEXECDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/libexec/octave/api-v51/site/exec/x86_64-w64-mingw32
+LOCALAPIARCHLIBDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/site/api-v51/m
+LOCALAPIFCNFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/lib/octave/site/oct/api-v51/x86_64-w64-mingw32
+LOCALAPIOCTFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/libexec/octave/site/exec/x86_64-w64-mingw32
+LOCALARCHLIBDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/site/m
+LOCALFCNFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/lib/octave/site/oct/x86_64-w64-mingw32
+LOCALOCTFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/site/m/startup
+LOCALSTARTUPFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/libexec/octave/4.2.1/site/exec/x86_64-w64-mingw32
+LOCALVERARCHLIBDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/4.2.1/site/m
+LOCALVERFCNFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/lib/octave/4.2.1/site/oct/x86_64-w64-mingw32
+LOCALVEROCTFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/man/man1
+MAN1DIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/man
+MANDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/4.2.1/data
+OCTDATADIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/lib/octave/4.2.1/oct/x86_64-w64-mingw32
+OCTFILEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/include/octave-4.2.1/octave
+OCTINCLUDEDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/lib/octave/4.2.1
+OCTLIBDIR
+/scratch/jwe/mxe-octave/4.2.1/w64-32/usr/x86_64-w64-mingw32/share/octave/4.2.1/m/startup
+STARTUPFILEDIR
+--help
+--oct-site-dir
+--version
+--print
+octave-config: 
+ options requires argument
+--m-site-dir
+octave-config: unrecognized argument 
+usage: octave-config [options]
+Options:
+  -h, -?, --help        Print this message.
+  --m-site-dir          Print the name of the directory where Octave
+                        expects to find locally installed .m files.
+  --oct-site-dir        Print the name of the directory where Octave
+                        expects to find locally installed .oct files.
+  -p VAR, --print VAR   Print the value of the given configuration
+                        variable VAR.  Recognized variables are:
+                          API_VERSION            LOCALARCHLIBDIR
+                          ARCHLIBDIR             LOCALFCNFILEDIR
+                          BINDIR                 LOCALOCTFILEDIR
+                          CANONICAL_HOST_TYPE    LOCALSTARTUPFILEDIR
+                          DATADIR                LOCALVERARCHLIBDIR
+                          DATAROOTDIR            LOCALVERFCNFILEDIR
+                          DEFAULT_PAGER          LOCALVEROCTFILEDIR
+                          EXEC_PREFIX            MAN1DIR
+                          EXEEXT                 MAN1EXT
+                          FCNFILEDIR             MANDIR
+                          IMAGEDIR               OCTDATADIR
+                          INCLUDEDIR             OCTFILEDIR
+                          INFODIR                OCTINCLUDEDIR
+                          INFOFILE               OCTLIBDIR
+                          LIBDIR                 PREFIX
+                          LIBEXECDIR             STARTUPFILEDIR
+                          LOCALAPIARCHLIBDIR     VERSION
+                          LOCALAPIFCNFILEDIR
+                          LOCALAPIOCTFILEDIR
+  -v, --version         Print the Octave version number.
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+octave-config.exe
+_ZNKSt5ctypeIcE8do_widenEc
+_ZNSt3mapISsSsSt4lessISsESaISt4pairIKSsSsEEEixEOSs
+_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE14_M_insert_nodeEPSt18_Rb_tree_node_baseSA_PSt13_Rb_tree_nodeIS2_E
+_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE22_M_emplace_hint_uniqueIIRKSt21piecewise_construct_tSt5tupleIIOSsEESD_IIEEEEESt17_Rb_tree_iteratorIS2_ESt23_Rb_tree_const_iteratorIS2_EDpOT_
+_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE22_M_emplace_hint_uniqueIIRKSt21piecewise_construct_tSt5tupleIIRS1_EESD_IIEEEEESt17_Rb_tree_iteratorIS2_ESt23_Rb_tree_const_iteratorIS2_EDpOT_
+_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE24_M_get_insert_unique_posERS1_
+_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS2_ERS1_
+_ZNSt8_Rb_treeISsSt4pairIKSsSsESt10_Select1stIS2_ESt4lessISsESaIS2_EE8_M_eraseEPSt13_Rb_tree_nodeIS2_E
+_ZSteqIcEN9__gnu_cxx11__enable_ifIXsrSt9__is_charIT_E7__valueEbE6__typeERKSbIS3_St11char_traitsIS3_ESaIS3_EESC_
+main
+_Unwind_Resume
+_ZNKSs5rfindEPKcy
+_ZNKSs6substrEyy
+_ZNKSs7compareEPKc
+_ZNKSt5ctypeIcE13_M_widen_initEv
+_ZNSo3putEc
+_ZNSo5flushEv
+_ZNSs12_M_leak_hardEv
+_ZNSs12_S_constructEycRKSaIcE
+_ZNSs3endEv
+_ZNSs4_Rep10_M_destroyERKSaIcE
+_ZNSs4_Rep10_M_disposeERKSaIcE
+_ZNSs4swapERSs
+_ZNSs6assignEPKc
+_ZNSs6assignEPKcy
+_ZNSs6assignERKSs
+_ZNSs7replaceEyyPKcy
+_ZNSsC1EPKcRKSaIcE
+_ZNSsC1ERKSs
+_ZNSt8ios_base4InitC1Ev
+_ZNSt8ios_base4InitD1Ev
+_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_x
+_ZSt16__throw_bad_castv
+_ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base
+_ZSt18_Rb_tree_incrementPSt18_Rb_tree_node_base
+_ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_
+_ZSt4cerr
+_ZSt4cout
+_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_
+_ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc
+_ZdlPv
+_Znwy
+__cxa_begin_catch
+__cxa_end_catch
+__cxa_rethrow
+__gxx_personality_seh0
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetModuleFileNameA
+GetModuleHandleA
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+abort
+calloc
+exit
+fprintf
+free
+fwrite
+getenv
+malloc
+memcmp
+memcpy
+signal
+strlen
+strncmp
+vfprintf
+libgcc_s_seh-1.dll
+libstdc++-6.dll
+KERNEL32.dll
+msvcrt.dll

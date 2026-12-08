@@ -1,0 +1,264 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+,[^_]
+]tYC9
+L[^_]
+[^_]
+[^_]
+[^_]
+Cu\1
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+;CB9
+[^_]
+[^_]
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+[^_]
+ [^]
+ [^]
+[^_]
+[^_]
+<[^_]
+<[^_]
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+uu;]
+[^_]
+\[^_]
+[^_]
+alnum
+alpha
+blank
+cntrl
+digit
+graph
+lower
+print
+punct
+space
+upper
+xdigit
+complement
+delete
+squeeze-repeats
+truncate-set1
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION]... SET1 [SET2]
+Translate, squeeze, and/or delete characters from standard input,
+writing to standard output.
+  -c, -C, --complement    first complement SET1
+  -d, --delete            delete characters in SET1, do not translate
+  -s, --squeeze-repeats   replace each input sequence of a repeated character
+                            that is listed in SET1 with a single occurrence
+                            of that character
+  -t, --truncate-set1     first truncate SET1 to length of SET2
+      --help     display this help and exit
+      --version  output version information and exit
+SETs are specified as strings of characters.  Most represent themselves.
+Interpreted sequences are:
+  \NNN            character with octal value NNN (1 to 3 octal digits)
+  \\              backslash
+  \a              audible BEL
+  \b              backspace
+  \f              form feed
+  \n              new line
+  \r              return
+  \t              horizontal tab
+  \v              vertical tab
+  CHAR1-CHAR2     all characters from CHAR1 to CHAR2 in ascending order
+  [CHAR*]         in SET2, copies of CHAR until length of SET1
+  [CHAR*REPEAT]   REPEAT copies of CHAR, REPEAT octal if starting with 0
+  [:alnum:]       all letters and digits
+  [:alpha:]       all letters
+  [:blank:]       all horizontal whitespace
+  [:cntrl:]       all control characters
+  [:digit:]       all digits
+  [:graph:]       all printable characters, not including space
+  [:lower:]       all lower case letters
+  [:print:]       all printable characters, including space
+  [:punct:]       all punctuation characters
+  [:space:]       all horizontal or vertical whitespace
+  [:upper:]       all upper case letters
+  [:xdigit:]      all hexadecimal digits
+  [=CHAR=]        all characters which are equivalent to CHAR
+Translation occurs if -d is not given and both SET1 and SET2 appear.
+-t may be used only when translating.  SET2 is extended to length of
+SET1 by repeating its last character as necessary.  
+Excess characters
+of SET2 are ignored.  Only [:lower:] and [:upper:] are guaranteed to
+expand in ascending order; used in SET2 while translating, they may
+only be used in pairs to specify case conversion.  
+-s uses SET1 if not
+translating nor deleting; else squeezing uses SET2 and occurs after
+translation or deletion.
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+warning: the ambiguous octal escape \%c%c%c is being
+interpreted as the 2-byte sequence \0%c%c, %c
+range-endpoints of `%s-%s' are in reverse collating sequence order
+/usr/src/coreutils/coreutils-5.97/src/tr.c
+list->tail
+\%03o
+start_idx + 1 < es->len
+invalid repeat count %s in [c*n] construct
+%s: equivalence class operand must be a single character
+missing equivalence class character `[==]'
+missing character class name `[::]'
+invalid character class %s
+i < N_CHARS
+is_char_class_member (p->u.char_class, s->state)
+too many characters in set
+p->u.range.last_char >= p->u.range.first_char
+s1->length > s2->length
+translating
+s2->length > 0
+i >= 0
+when translating, the only character classes that may appear in
+string2 are `upper' and `lower'
+the [c*] construct may appear in string2 only when translating
+the [c*] repeat construct may not appear in string1
+only one [c*] repeat construct may appear in string2
+[=c=] expressions may not appear in string2 when translating
+when translating with complemented character classes,
+string2 must map all characters in the domain to one
+when not truncating set1, string2 must be non-empty
+write error
+coreutils
+/usr/share/locale
++cCdst
+missing operand
+extra operand %s
+missing operand after %s
+Two strings must be given when both deleting and squeezing repeats.
+Two strings must be given when translating.
+read error
+standard input
+misaligned [:upper:] and/or [:lower:] construct
+Only one string may be given when deleting without squeezing repeats.
+ch != -1 || truncate_set1
+get_next (s2, NULL) == -1 || truncate_set1
+Jim Meyering
+5.97
+GNU coreutils
+c1 == -1 || truncate_set1
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+/usr/src/coreutils/coreutils-5.97/lib/xstrtol.c
+0 <= strtol_base && strtol_base <= 36
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+Copyright %s %d Free Software Foundation, Inc.
+literal
+shell
+shell-always
+escape
+locale
+clocale
+memory exhausted
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__assert
+__errno
+__main
+_ctype_
+abort
+atexit
+calloc
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fclose
+fflush
+fputs
+free
+fwrite
+getenv
+malloc
+memcpy
+memset
+putc
+read
+realloc
+setlocale
+strchr
+strcmp
+strerror
+strlen
+strncmp
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_sprintf
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll

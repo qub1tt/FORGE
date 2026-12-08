@@ -1,0 +1,369 @@
+!This program cannot be run in DOS mode.
+RichJ9'
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+t$fE9
+\$0H
+D$(L
+L$ D
+\$0H
+t$8H
+\$HH
+l$PH
+t$XH
+@USVWATAUAVH
+@A^A]A\_^[]
+\$0H
+@USVWATAVAWH
+tOI;
+tJI;
+@A_A^A\_^[]
+UVWAVAWH
+PA_A^_^]
+@UVWAVAWH
+\$pH
+tRI;
+\$ H
+\$pH
+@A_A^_^]
+@VWAVH
+D$XL
+L$hD
+T$`H
+\$XH
+\$PH
+0A^_^
+WAVAWH
+D$HH
+|$PL
+D$8H
+|$0H
+|$(H
+D$HH
+D$ A
+L$DH
+T$`3
+L$`L
+t$@H
+A_A^_
+\$0H
+t$8H
+H SH
+D$HH
+D$HH
+D$@H
+D$ E3
+T$@H
+x ATAVAWH
+fD9$Zu
+>E9f
+t^E9f
+\$@H
+t$PH
+l$HH
+|$XH
+ A_A^A\
+WAVAWH
+tlD;
+\$@H
+t$PI
+l$HH
+ A_A^_
+p AWH
+\$0H
+t$8H
+|$@I
+t$HH
+L$8H
+\$`I
+USVWAVAWH
+f9<Au
+f9<Cu
+f9<Ju
+XA_A^_^[]
+)t$@H
+D$ L
+t$ I;
+D$ L;
+L$ H
+L$0A
+L$8H3
+(t$@H
+USVWAVH
+uDH;
+@A^_^[]
+\$@H
+l$HH
+\$@H
+L$0H
+D$ E3
+T$HH
+@USH
+D$ A
+\$ WH
+8\$0H
+L$8H
+D$PH
+WAVAWH
+\$XH
+l$`H
+t$hH
+0A_A^_
+\$hH
+D$hH
+\$`H
+t$pH
+|$xH
+x AVH
+fA9,@u
+\$0H
+l$8H
+t$@H
+|$HH
+H SUVWAVH
+ A^_^][
+\$0H
+T$ H
+\$0H
+l$8H
+t$@H
+L$8H
+@USVWATH
+H!}0H
+D$ A
+D$(H
+D$ L
+M8E3
+PA\_^[]
+L$XH
+\$hH
+\$0H
+\$0H
+\$0H
+D$ H
+T$0H
+\$0H
+T$0H
+D$0H
+` AVH
+D$ I;
+D$ H
+\$@H
+t$HH
+|$PL
+d$XH
+D$8H
+D$8H
+D$@L
+D$@H
+T$8H
+T$8H
+T$@H
+\$0H
+\$0H
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+x AVH
+\$0A
+l$8H
+t$@H
+|$HH
+SUWH
+ _][
+\$0H
+t$8H
+bad allocation
+sNULL
+vector<T> too long
+=L9o<
+RSDS
+pwlauncher.pdb
+GCTL
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCL
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.xdata$x
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.data$r
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+TraceMessage
+GetTraceLoggerHandle
+GetTraceEnableLevel
+GetTraceEnableFlags
+RegisterTraceGuidsW
+UnregisterTraceGuids
+StartTraceW
+EnableTrace
+ControlTraceW
+OpenProcessToken
+GetTokenInformation
+RegCloseKey
+RegOpenKeyExW
+RegQueryValueExW
+ADVAPI32.dll
+FormatMessageW
+LocalFree
+GetTempPathW
+GetLastError
+GetCurrentProcessId
+CloseHandle
+GetCurrentProcess
+SizeofResource
+LockResource
+LoadResource
+FindResourceExW
+GetConsoleOutputCP
+SetThreadPreferredUILanguages
+KERNEL32.dll
+??3@YAXPEAX@Z
+_wcsicmp
+memcpy_s
+memmove_s
+?what@exception@@UEBAPEBDXZ
+malloc
+free
+??1exception@@UEAA@XZ
+??0exception@@QEAA@AEBQEBD@Z
+??0exception@@QEAA@AEBV0@@Z
+_vscwprintf
+vswprintf_s
+wprintf_s
+swprintf_s
+_wsetlocale
+memset
+_CxxThrowException
+??0exception@@QEAA@AEBQEBDH@Z
+_callnewh
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_fmode
+_commode
+msvcrt.dll
+_lock
+_unlock
+__dllonexit
+_onexit
+??1type_info@@UEAA@XZ
+?terminate@@YAXXZ
+UnregisterClassA
+USER32.dll
+CoInitializeEx
+CoUninitialize
+CoCreateGuid
+StringFromCLSID
+CoTaskMemFree
+CoCreateInstance
+ole32.dll
+PathAppendW
+SHLWAPI.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+ntdll.dll
+HeapSize
+HeapReAlloc
+HeapFree
+HeapAlloc
+GetProcessHeap
+HeapDestroy
+InitializeCriticalSection
+DeleteCriticalSection
+RaiseException
+EnterCriticalSection
+LeaveCriticalSection
+Sleep
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+UnhandledExceptionFilter
+TerminateProcess
+RtlNtStatusToDosError
+RtlCheckPortableOperatingSystem
+__CxxFrameHandler3
+memcpy
+.?AVlogic_error@std@@
+.?AVlength_error@std@@
+.?AVCAtlException@ATL@@
+.?AVCException@utils@pwlcmd@@
+.?AVbad_alloc@std@@
+.?AVexception@@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+    <assemblyIdentity
+        version="1.0.0.0"
+        processorArchitecture="amd64"
+        name="pwlauncher.cmdlinetool"
+        type="win32"
+    />
+<description>Portable Workspace Launcher Command-Line Tool</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="false"
+            />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+4B3n

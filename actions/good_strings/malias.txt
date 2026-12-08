@@ -1,0 +1,166 @@
+CC&8
+H_^]
+u3SQR
+Y_^]
+PPPP&
+uc&9G
+?+u%
+Y_^]
+!r1RP
+!r$RP
+YY_^]
+YY_^
+!_^]
+YY_^]
+YY_^]
+PPPP
+CL_^
+string
+xalloc
+xmsg
+)t.&
+)_^]
+)_^]
+)_^]
+X_^]
+fXf3
+VW_^
+Y_^]
+I,"t
+"<\u
+PSQR
+ZY[X
+PSQR
+ZY[X
+PSQR
+ZY[X
+PSQR
+ZY[X
+PSQR
+ZY[X
+g7P3
+PPPP
+0>P3
+xalloc
+xmsg
+YY_^]
+PPPP
+)@P3
+V2XZ_^
+xmsg
+string *
+string
+G ;V
+YY_^]
+J#J,J=JRJ[J{J
+JdJrJ{J
+I)I9III\I
+JpI~I
+L'L2L:LHLWLeLsL
+L#_^
+VW_^
+VW_^
+PQRSTUVW
+;V"r
+;F r
+_^][[ZYX
+G$;F
+G*;F
+5^=_=_=_p^
+YY_^
+**BCCxh1U
+YY_^]
+@_^]
+YY_^]
+u};F
+Bad_cast
+Bad_typeid
+typeinfo *
+typeinfo
+VW_^
+VW_^
+VW_^
+YYRP
+YYRP
+uu+~
+xalloc
+xmsg
+PPPP
+TStringRef *
+string::lengtherror
+xalloc
+xmsg
+TStringRef
+TReference
+PPPP
+0wP3
+PPPP
+0wP3
+PPPP
+0wP3
+string::lengtherror
+xalloc
+xmsg
+string
+string::outofrange
+NULL CHECK
+Borland C++ - Copyright 1994 Borland Intl.
+Divide error
+Mercury Mail Transport System,
+Copyright (c) 1993-96, David Harris, all rights reserved.
+MALIAS - create alias file for Mercury, v1.02.
+Usage: MALIAS <source_file_name> <alias_file_name>
+v1.0 Mercury Alias File.
+Line %d is malformed - ignored.
+Error writing to output file.
+Error opening source file '%s'.
+Error opening output file '%s'.
+Error sorting output file.
+TEMP
+%04x%04x.$$$
+MALIAS: Failed creating subfile '%s'
+.$$$
+),(((((),(((
+*(((
+(null)
+Error 0
+Invalid function number
+No such file or directory
+Path not found
+Too many open files
+Permission denied
+Bad file number
+Memory arena trashed
+Not enough memory
+Invalid memory block address
+Invalid environment
+Invalid format
+Invalid access code
+Invalid data
+No such device
+Attempted to remove current directory
+Not same device
+No more files
+Invalid argument
+Arg list too big
+Exec format error
+Cross-device link
+Math argument
+Result too large
+File already exists
+Possible deadlock
+Unknown error
+         !!!!!                  
+@@@@@@@@@@@@@@@
+@@@@@@@
+@@@@@@
+@@@@ 
+print scanf : floating point formats not linked
+Out of memory
+Abnormal program termination
+<notype>
+**BCCxh1
+String reference out of range
+String reference out of range
+String reference out of range
+e&j&j&j&

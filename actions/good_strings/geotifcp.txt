@@ -1,0 +1,593 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+`@.pdata
+0@.xdata
+0@.bss
+.idata
+.CRT
+.tls
+8MZtxH
+HcH<H
+D$ H
+AUATUWVSH
+T$ D
+[^_]A\A]
+WVSH
+T$ H
+AWAVAUATUWVSH
+D$HH
+l$hH
+t$ M
+u*f.
+D$`H
+D$PH
+f9D$Xt
+D$pI
+9D$p
+T$XH
+D$DD
+L$HH
+D$LH
+D$ A
+[^_]A\A]A^A_
+D$pH
+D$hf
+D$xf
+D$xH
+D$PI
+D$XH
+D$`9D$p
+L$BA
+L$pH
+|$hA
+L$0D
+L$0L
+\$0A
+\$8A
+\$<veH
+D;D$8r
+9L$0
+L$pH
+|$hL
+t$ I
+d$pL
+D$`H
+t$(M
+D$`H
+D$(H
+D$pH
+L$p1
+L$pH
+D$pL
+D$pL
+D$pL
+AVAUATUWVSH
+ [^_]A\A]A^
+ [^_]A\A]A^
+AWAVAUATUWVSH
+D$(f
+L;|$(u
+8[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$(1
+L$&N
+H;l$(u
+8[^_]A\A]A^A_
+ATUWVSH
+ [^_]A\
+ [^_]A\
+AVAUATUWVSH
+tdE1
+x{E1
+ [^_]A\A]A^
+ [^_]A\A]A^
+AWAVAUATUWVSH
+T$xE
+L$xM
+([^_]A\A]A^A_
+AWAVAUATUWVSH
+|$zH
+D$T)
+D$|D
+|$zf
+D$P+D$|
+D$`Hc
+L$HD
+D$LH
+T$8H
+L$P9L$T
+D$XL
+tFLcT$dH
+D;d$\
+|$tA)
+D$XD
+Lct$`H
+D$8I
+D$0H
+D$0M
+[^_]A\A]A^A_
+D$TH
+AWAVAUATUWVSH
+t$`H
+t$XH
+D$dH
+T$pH
+t$8L
+T$pH
+t$@H
+\$PM
+D$xH
+l$hH
+D$h1
+D$xL
+\$PH
+D$8H
+T$@A
+\$dE)
+D$dD
+T$pH
+t$`D
+42E1
+t$XH
+D$HA
+L$`I
+[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$@1
+|$hLc
+D$vf
+D$pE1
+L$`H9L$X
+L$vM
+tOLc
+L$lH
+L$LD
+D$PH
+T$@H
+D;l$h
+D$p)
+D$TD
+L$lH
+D$@I
+D$8D
+D$8M
+[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$p1
+D$`H
+D$XH
+\$HD
+\$8D
+T$pL
+t$@H
+\$PM
+D$xH
+l$hH
+D$h1
+D$xL
+\$PH
+T$8H
+D$@A
+D$dH
+T$pH
+\$dE)
+\$d9
+[^_]A\A]A^A_
+T$pH
+t$8E
+t$`D
+40E1
+t$XH
+D$HA
+L$`I
+AVAUATUWVSH
+t$ A
+0[^_]A\A]A^
+AVAUATUWVSH
+t$ A
+0[^_]A\A]A^
+AVAUATUWVSH
+t$ A
+0[^_]A\A]A^
+AVAUATUWVSH
+\$ H
+t6E1
+0[^_]A\A]A^
+AVAUATUWVSH
+t$ A
+0[^_]A\A]A^
+AVAUATUWVSH
+\$ H
+t6E1
+0[^_]A\A]A^
+AWAVAUATUWVSH
+D$@L
+l$HE1
+D$PL
+D$>L
+D$@H;D$Xu
+h[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$@L
+l$HE1
+D$PL
+D$>L
+D$@H;D$Xu
+h[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$<L
+H[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$<L
+H[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$JD
+D$Jf
+tPE1
+L;d$8u
+D$LH
+D$ H
+X[^_]A\A]A^A_
+AWAVAUATUWVSH
+D$JD
+D$Jf
+tPE1
+L;d$8u
+D$LH
+D$ H
+X[^_]A\A]A^A_
+D$ tv
+T$ L
+D$(H
+L$ H
+L$(H
+ATUWVSH
+@[^_]A\
+L3d$0
+@[^_]A\
+UVSH
+D$0H
+D$(H
+L$ H
+L$ H
+)t$@
+)|$PD
+)D$`
+D$0H
+|$(I
+(t$@1
+(|$PD
+(D$`H
+D$XH
+T$XL
+D$`L
+L$hH
+AUATUWVSH
+XHc-
+T$ I
+T$8H
+X[^_]A\A]
+UAVAUATWVSH
+[^_A\A]A^]
+D$ H
+ATUWVSH
+ [^_]A\
+ t5H
+CCG 
+t2w==
+t;ww=
+UWVSH
+([^_]H
+WVSH
+ [^_
+ [^_
+HcA<H
+9MZt
+HcA<H
+WVSH
+;MZt
+ [^_
+ [^_
+HcS<H
+ [^_
+;MZt
+;MZt
+HcC<
+WVSH
+>MZt
+ [^_
+HcF<H
+B' t
+ [^_
+ [^_
+>MZt
+;MZt
+UWVSH
+?MZt
+([^_]
+HcG<
+([^_]
+([^_]
+QPH=
+AUATUWVSA
+~PHc
+7~7H
+[^_]A\A]
+WVSH
+T$XL
+D$`H
+t$XL
+L$hH
+t$(H
+0[^_
+AWAVAUATUWVSH
+D$8H
+D$0M
+L$,E
+H[^_]A\A]A^A_
+DD$,
+|$0M
+D$8H
+HcD$<L
+AWAVAUATUWVSH
+8[^_]A\A]A^A_
+T$ L
+AWAVAUATUWVSH
+D$pw
+l$4E
+D$hH
+l$0H
+D$@H
+D$HH
+D$PH
+D$XH
+D$`L
+D$`H
+D$@H
+D$HH
+D$PE1
+L$8H
+L$8H
+D$pa
+t$hH
+D$,H
+t$0H
+D$8Hc
+9D$4
+[^_]A\A]A^A_
+L$8H
+L$8H
+L$8H
+|$8H
+T$8H
+D$,H
+failed in GTIFNew
+Failure in GTIFImport
+Failure in GTIFSetFromProj4
+Failure parsing one or more lines of world file.
+%s: Can not handle different planar configuration w/ bits/sample != 8
+tiffcp: %s: Don't know how to copy/convert image.
+Scaling 8-bit colormap
+Downsample
+none
+packbits
+jpeg
+fill
+lsb2msb
+msb2lsb
+separate
+contig
+c:f:l:o:p:r:w:e:g:4:aistd8BLMC
+mode=%s
+Error, setting subdirectory at %#x
+usage: gtiffcp [options] input... output
+where options are:
+ -g file
+install GeoTIFF metadata from <file>
+ -4 proj4_str
+install GeoTIFF metadata from proj4 string
+ -e file
+install positioning info from ESRI Worldfile <file>
+append to output instead of overwriting
+write BigTIFF instead of default ClassicTIFF
+ -o offset
+set initial directory offset
+ -p contig
+pack samples contiguously (e.g. RGBRGB...)
+ -p separate
+store samples separately (e.g. RRR...GGG...BBB...)
+write output in strips
+write output in tiles
+ignore read errors
+truncate 8 bitspersample to 4bitspersample
+ -r #
+make each strip have no more than # rows
+ -w #
+set output tile width (pixels)
+ -l #
+set output tile length (pixels)
+ -f lsb2msb
+force lsb-to-msb FillOrder for output
+ -f msb2lsb
+force msb-to-lsb FillOrder for output
+ -c lzw[:opts]
+compress output with Lempel-Ziv & Welch encoding
+ -c zip[:opts]
+compress output with deflate encoding
+ -c jpeg[:opts]compress output with JPEG encoding
+ -c packbits
+compress output with packbits encoding
+ -c g3[:opts]
+compress output with CCITT Group 3 encoding
+ -c g4
+compress output with CCITT Group 4 encoding
+ -c none
+use no compression algorithm on output
+Group 3 options:
+use default CCITT Group 3 1D-encoding
+use optional CCITT Group 3 2D-encoding
+ fill
+byte-align EOL codes
+For example, -c g3:2d:fill to get G3-2D-encoded data with byte-aligned EOLs
+JPEG options:
+set compression quality level (0-100, default 75)
+output color image as RGB rather than YCbCr
+For example, -c jpeg:r:50 to get JPEG-encoded RGB data with 50% comp. quality
+LZW and deflate options:
+set predictor value
+For example, -c lzw:2 to get LZW-encoded data with horizontal differencing
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+Partial loss of significance (PLOSS)
+Total loss of significance (TLOSS)
+The result is too small to be represented (UNDERFLOW)
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+.pdata
+%s: 
+POSIXLY_CORRECT
+unknown option -- %s
+unknown option -- %c
+option doesn't take an argument -- %.*s
+ambiguous option -- %.*s
+option requires an argument -- %s
+option requires an argument -- %c
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GCC: (GNU) 4.9.4
+GTIFFree
+GTIFImport
+GTIFNew
+GTIFSetFromProj4
+GTIFWriteKeys
+XTIFFClose
+XTIFFOpen
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetLastError
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+InitializeCriticalSection
+LeaveCriticalSection
+QueryPerformanceCounter
+RtlAddFunctionTable
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+__C_specific_handler
+__argv
+__dllonexit
+__getmainargs
+__initenv
+__iob_func
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_lock
+_onexit
+_unlock
+abort
+atoi
+calloc
+exit
+fclose
+fopen
+fprintf
+fputc
+free
+fscanf
+fwrite
+getenv
+malloc
+memcpy
+perror
+printf
+puts
+setbuf
+signal
+strchr
+strcmp
+strlen
+strncmp
+strtoul
+vfprintf
+TIFFDefaultStripSize
+TIFFDefaultTileSize
+TIFFError
+TIFFFileName
+TIFFGetField
+TIFFIsTiled
+TIFFNumberOfStrips
+TIFFRasterScanlineSize
+TIFFReadDirectory
+TIFFReadEncodedStrip
+TIFFReadScanline
+TIFFReadTile
+TIFFScanlineSize
+TIFFSetField
+TIFFSetSubDirectory
+TIFFStripSize
+TIFFTileRowSize
+TIFFTileSize
+TIFFVStripSize
+TIFFWarning
+TIFFWriteDirectory
+TIFFWriteEncodedStrip
+TIFFWriteScanline
+TIFFWriteTile
+_TIFFfree
+_TIFFmalloc
+libgeotiff-2.dll
+KERNEL32.dll
+msvcrt.dll
+libtiff-5.dll

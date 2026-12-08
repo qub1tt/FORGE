@@ -1,0 +1,273 @@
+!This program cannot be run in DOS mode.
+@Rich%=
+.text
+`.data
+.idata
+@.rsrc
+@.reloc
+RSDSigZ
+BthUdTask.pdb
+GCTL
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$sxdata
+.rdata$zzzdbg
+.text$mn
+.xdata$x
+.data
+.bss
+.idata$5
+.00cfg
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.rsrc$01
+.rsrc$02
+SVW3
+VVVVV
+h,0@
+540@
+h 0@
+h  @
+F95h3@
+5h3@
+95h3@
+=l3@
+t#hl3@
+5l3@
+5 0@
+=(0@
+=(0@
+8csm
+h@ @
+_^[]
+h` @
+Y_^[
+Y_^[
+%t@@
+501@
+=,1@
+% 1@
+Y__^[
+%h@@
+SetEvent
+GetLastError
+OpenEventW
+CloseHandle
+KERNEL32.dll
+_vsnwprintf
+_XcptFilter
+__p__commode
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__p__fmode
+__setusermatherr
+_initterm
+msvcrt.dll
+?terminate@@YAXXZ
+_controlfp
+_except_handler4_common
+DevObjEnumDeviceInfo
+DevObjDestroyDeviceInfoList
+DevObjUninstallDevice
+DevObjOpenDevRegKey
+DevObjCreateDeviceInfoList
+DevObjGetClassDevs
+DEVOBJ.dll
+RegQueryValueExW
+RegCloseKey
+ADVAPI32.dll
+Sleep
+SetUnhandledExceptionFilter
+GetModuleHandleA
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+UnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+_wcsnicmp
+memset
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1"  xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" manifestVersion="1.0">
+  <assemblyIdentity version="5.1.0.0"
+     processorArchitecture="x86"
+     name="Microsoft.Windows.Bluetooth.UninstallDeviceTask"
+     type="win32"/>
+  <description>Bluetooth Uninstall Device Task</description>
+  <!-- Identify the application security requirements. -->
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel
+          level="requireAdministrator"
+          uiAccess="false"/>
+        </requestedPrivileges>
+       </security>
+  </trustInfo>
+  <asmv3:application>
+     <asmv3:windowsSettings xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">
+          <autoElevate>true</autoElevate>
+     </asmv3:windowsSettings>
+  </asmv3:application>
+</assembly>
+tFDG
+tgtG
+ddFw
+dB@`Dg
+tBDdF
+`B@`
+FFB@
+FDdG
+@`Dd
+dFBD
+FD`p
+``Dx
+dF@`
+FDdF
+D$$@
+@`BDh
+dBDF
+dFD$G
+B@dB
+ddF@
+DFd$
+Dd$$
+tdDG
+tDDg
+pBD$d`
+vFGp
+ddFGg
+vDBB@d
+D$dDd
+tdd$FvD$FDdF
+tddd
+DdFDd'
+`B@`DDp
+FFDd
+@BDdd
+tdDF@dF
+dFFD
+BDdd$dd
+$$dp
+$$F@
+FD$0
+@dD`
+dFdd
+@FD`@
+@`BBG
+Dd$$F@
+dFDDd
+DB@`
+dBD$dd@
+DdFFDd
+FDdB@B@
+@`BDdd`
+dDddFD
+dFD`@@`
+@`BB@h
+t$$FFdP
+$FDDd
+DB@`B@
+vDdFD`
+DdFD
+BB@`@
+tDdFp
+`B@`
+FDdp
+t``Bp
+BDdhd@d
+FDFD
+t`BDBF
+t`B@g
+ddBDdF
+FDdd
+@BD`B@
+t`B@F`
+dd`FDd
+dFDd$
+F@`F
+``dF
+F@dFDp
+tDBDd
+t`dB@g
+dFBDdp
+FFDtB@D`p
+@`ddd`p
+h~~g
+h~~~b
+h~~~~b
+h~~~~~g
+h~~~~~~g
+h~~el~~~g
+h~~V
+q~~~g
+1v~y7
+h~~Z
+ q~~~g
+P~~~yA
+h~~Z
++z~~~_
+P~~~~B
+h~~Z
+V~~~z9
+O~~~y7
+g~~X
+Y~~~y9
+O~~~yHg~~XX~~~w/
+O~~~yt~~t~~~y/
+J~~~~~~~~~t7
+J~~~~~~~t1
+K~~~~~t/
+k~~~~Z
+b~~~~~zH
+\~~~~~~~~H
+\~~~~~~~~~~J
+b~~~qp~~nw~~~H
+b~~~t/f~~VB~~~~H
+`~~~p 
+g~~Y
+H~~~~P
+b~~~w/
+g~~Z
+A~~~~P
+S~~~p-
+g~~Z
+/~~~~\
+m~p 
+g~~Z
+7~~~~]
+g~~S/y~~~]
+h~~kn~~~]
+h~~~~~~]
+h~~~~~]
+h~~~~Z
+h~~~Y
+h~~]
+0@0D0
+384\4h4t4
+5I5l5y5
+6+7X7d7j7w7
+8!8&8,81868;8@8F8N8[8u8
+9&9:9B9J9P9V9c9i9s9
+:7;l;
+<!<'<
+=(=1=F=[=h=p=
+=">'>O>X>c>j>
+?,?<?B?M?S?_?o?x?
+04080T0X0t0x0

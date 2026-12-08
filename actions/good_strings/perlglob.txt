@@ -1,0 +1,111 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.rdata
+0@.bss
+.idata
+.CRT
+.tls
+[^_]
+$ @@
+$(0@
+D$$t
+5LP@
+l[^_]
+l[^_]
+[^_]
+;5PP@
+$LB@
+:MZt
+UWVS1
+[^_]
+[^_]
+B' t
+$xB@
+|$D=N
+3l$(3l$,1
+- 0@
+UWVS
+=Ta@
+[^_]
+% b@
+WVSQ
+$D@@
+$F@@
+Y[^_]
+_set_invalid_parameter_handler
+libgcj-12.dll
+_Jv_RegisterClasses
+Unknown error
+_matherr(): %s in %s(%g, %g)  (retval=%g)
+Argument domain error (DOMAIN)
+Argument singularity (SIGN)
+Overflow range error (OVERFLOW)
+The result is too small to be represented (UNDERFLOW)
+Total loss of significance (TLOSS)
+Partial loss of significance (PLOSS)
+Mingw-w64 runtime failure:
+Address %p has no image-section
+  VirtualQuery failed for %d bytes at address %p
+  VirtualProtect failed with code 0x%x
+  Unknown pseudo relocation protocol version %d.
+  Unknown pseudo relocation bit size %d.
+DeleteCriticalSection
+EnterCriticalSection
+GetCurrentProcess
+GetCurrentProcessId
+GetCurrentThreadId
+GetFullPathNameA
+GetLastError
+GetModuleHandleA
+GetProcAddress
+GetStartupInfoA
+GetSystemTimeAsFileTime
+GetTickCount
+GetVolumeInformationA
+InitializeCriticalSection
+InterlockedCompareExchange
+LeaveCriticalSection
+LoadLibraryW
+QueryPerformanceCounter
+SetUnhandledExceptionFilter
+Sleep
+TerminateProcess
+TlsGetValue
+UnhandledExceptionFilter
+VirtualProtect
+VirtualQuery
+_fileno
+_setmode
+_strlwr
+__dllonexit
+__getmainargs
+__initenv
+__lconv_init
+__set_app_type
+__setusermatherr
+_acmdln
+_amsg_exit
+_cexit
+_fmode
+_initterm
+_iob
+_lock
+_onexit
+_unlock
+abort
+calloc
+exit
+fprintf
+free
+fwrite
+malloc
+memcpy
+signal
+strchr
+strlen
+strncmp
+vfprintf
+KERNEL32.dll
+msvcrt.dll
+msvcrt.dll

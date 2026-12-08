@@ -1,0 +1,502 @@
+!This program cannot be run in DOS mode.
+.text
+`.rsrc
+@.reloc
+N:sL
+GLMa
+*.ry
+*.r=
+*.r_
+*F~/
+lSystem.Resources.ResourceReader, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089#System.Resources.RuntimeResourceSet
+PADPADPbq
+MB(kk
+ZThe parameters given on the command line are not valid. Valid command line parameters are:
+Example: ConflictViewer -S SVR5 -U SA -P my_password -L 50 -T 30
+       -U <login id> -- login (ignored if  trusted connection )
+       -L <login timeout(secs)> -- login timeout in seconds
+%Microsoft Replication Conflict Viewer
+       -E -- if present, use trusted connection to connect
+       -P <password> -- password (ignored if trusted connection)
+       -T <query timeout(secs)> -- query timeout in seconds
+       -S <server> -- server on which to run the Conflict Viewer
+BSJB
+v4.0.30319
+#Strings
+#GUID
+#Blob
+<Module>
+ConflictViewer.exe
+AssemblyVersionInfo
+CnfMain
+Microsoft.SqlServer.Management.UI.ConflictViewer
+CnfMainSR
+Keys
+mscorlib
+System
+Object
+VersionString
+MajorVersion
+MinorVersion
+BuildVersion
+SPLevel
+ProductVersionString
+ProductNameString
+SqlEngineUsageMetricsRoleGuidString
+ProductNameBrandingString
+LongProductNameBrandingString
+ProductNameShortcutBrandingString
+VersionLocationString
+ProductVersionLocationString
+VersionHelpKeywordPrefix
+VersionHelpSettingsToken
+SetupSupportFolder
+ProductLicenseFile
+ProductUpdateCategory
+SqlProductFamilyCode
+ProductDiscoveryId
+SqlInstanceIDPrefix
+AsInstanceIDPrefix
+RsInstanceIDPrefix
+MaxMaintenanceVersion
+evalTimeBombValue
+currentReleaseTimeBombValue
+WerEventNameSetupMsi
+WerEventNameSetupConfig
+ASUsageMetricsRoleGuidString
+VersionBIDSHelpNamespace
+VisualStudioShellVersion
+get_VersionHelpNamespace
+VersionHelpNamespace
+m_servername
+m_loginname
+m_password
+m_ntAuth
+m_querytimeout
+m_logintimeout
+Main
+ParseCommandLineArgs
+ShowCommandlineHelp
+.ctor
+System.Globalization
+CultureInfo
+get_Culture
+set_Culture
+get_MainWindowTitle
+get_CommandLineHelp
+get_ServerPara
+get_NtAuthPara
+get_LoginNamePara
+get_PasswordPara
+get_LoginTimeoutPara
+get_QueryTimeoutPara
+get_ExamplePara
+Culture
+MainWindowTitle
+CommandLineHelp
+ServerPara
+NtAuthPara
+LoginNamePara
+PasswordPara
+LoginTimeoutPara
+QueryTimeoutPara
+ExamplePara
+System.Resources
+ResourceManager
+resourceManager
+_culture
+GetString
+args
+value
+System.Runtime.InteropServices
+ComVisibleAttribute
+System.Reflection
+AssemblyVersionAttribute
+AssemblyProductAttribute
+AssemblyCopyrightAttribute
+AssemblyCompanyAttribute
+AssemblyFileVersionAttribute
+AssemblyInformationalVersionAttribute
+AssemblyKeyFileAttribute
+AssemblyDelaySignAttribute
+AssemblyTitleAttribute
+AssemblyDescriptionAttribute
+AssemblyCultureAttribute
+NeutralResourcesLanguageAttribute
+AssemblyTrademarkAttribute
+System.Diagnostics
+DebuggableAttribute
+DebuggingModes
+System.Runtime.CompilerServices
+CompilationRelaxationsAttribute
+RuntimeCompatibilityAttribute
+ConflictViewer
+STAThreadAttribute
+System.Windows.Forms
+SystemInformation
+get_ComputerName
+ReplConflictViewer
+CVUtility
+set_LoginTimeout
+set_QueryTimeout
+PublicationForm
+set_ShowSplashWindow
+ViewerForm
+InitForm
+Form
+DialogResult
+ShowDialog
+IDisposable
+Dispose
+Microsoft.SqlServer.CustomControls
+Microsoft.SqlServer.Management.UI
+SqlExceptionMessageBox
+Exception
+Microsoft.NetEnterpriseServers.ExceptionMessageBox
+Microsoft.NetEnterpriseServers
+ExceptionMessageBoxButtons
+ExceptionMessageBoxSymbol
+ExceptionMessageBox
+set_Caption
+IWin32Window
+Show
+String
+StringComparison
+Compare
+get_Chars
+Convert
+ToInt16
+Concat
+.cctor
+Empty
+CompilerGeneratedAttribute
+Type
+RuntimeTypeHandle
+GetTypeFromHandle
+get_FullName
+Module
+get_Module
+Assembly
+get_Assembly
+Microsoft.SqlServer.Management.UI.ConflictViewer.CnfMainSR.resources
+~cQd
+RSA1
+<=\]
+RmRo
+#V{-
+|};(
+Microsoft SQL Server
+$Microsoft Corp. All rights reserved.
+Microsoft Corporation
+'11.0.2100.60 ((SQL11_RTM).120210-1846 )
+11.0.2100.60
+0e:\sql11_main_t\\sql\Common\SNK\SQL2003SNKEY.snk
+$Microsoft SQL Server Conflict Viewer
+oConflict viewer for merge publications and transactional publications that support queued updating Subscribers.
+en-US
+HMicrosoft SQL Server is a registered trademark of Microsoft Corporation.
+WrapNonExceptionThrows
+RSDS
+ConflictViewer.pdb
+_CorExeMain
+mscoree.dll
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"> 
+        <assemblyIdentity
+                        version="1.0.0.0"
+                        processorArchitecture="x86"
+                        name="ConflictViewer"
+                        type="win32" />
+        <description>SQL Server Conflict Viewer</description>
+<ms_asmv2:trustInfo xmlns:ms_asmv2="urn:schemas-microsoft-com:asm.v2">
+<ms_asmv2:security>
+<ms_asmv2:requestedPrivileges>
+        
+<ms_asmv2:requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      
+</ms_asmv2:requestedPrivileges>
+    
+</ms_asmv2:security>
+</ms_asmv2:trustInfo>
+</assembly>
++&%%*
+>0<0
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+111101223917Z
+130201224917Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+KZmI
+:mf1
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_08-31-2010.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_08-31-2010.crt0
+u8NY
+ymQW
+nvUU
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+110725204217Z
+121025204217Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:159C-A3F7-25701%0#
+Microsoft Time-Stamp Service0
+a%kQ
+M0K0I
+Chttp://crl.microsoft.com/pki/crl/products/MicrosoftTimeStampPCA.crl0X
+L0J0H
+<http://www.microsoft.com/pki/certs/MicrosoftTimeStampPCA.crt0
+oz(O
+BXRk
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+070403125309Z
+210403130309Z0w1
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA0
+*|k.
+(F.'
+xA1w
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0
+.tq[m
+*$"p
+1Jv1=+r
+xe\[
+qZFC
+L&*H$_Z
+u"/2
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority0
+060125232232Z
+170125233232Z0y1
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA0
+Vf6N
+Y/-&
+Dyh(
+`@V'
+a0_1
+com1
+microsoft1-0+
+$Microsoft Root Certificate Authority
+.e0P
+I0G0E
+?http://crl.microsoft.com/pki/crl/products/microsoftrootcert.crl0T
+H0F0D
+8http://www.microsoft.com/pki/certs/MicrosoftRootCert.crt0v
+o0m0k
+/0^0\
+9&a=
+2e^">
+/>V[
+,4)]
+\\V#W
+J;7=
+JT8j#7
++g,M
+Washington1
+Redmond1
+Microsoft Corporation1#0!
+Microsoft Code Signing PCA
+1D0B
+http://www.microsoft.com/sql0
+^N#')
+h/eP
+:X5B
+~k\=
+Washington1
+Redmond1
+Microsoft Corporation1!0
+Microsoft Time-Stamp PCA
+120211181239Z0#
+!tf#
+hm*0
+_\$0
+Nn*}
+PoG#
+{uYT7
+d|z7Y
+QfP.
+N0L0
+y`s3
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20100
+111010204524Z
+130110205524Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1
+Microsoft Corporation0
+E)_+
+qrx ,
+&DOW
+!t#2
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicCodSigPCA_2010-07-06.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicCodSigPCA_2010-07-06.crt0
+Zm#}u
+\j@K
+$X9MRlj
+i?c2
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100706204017Z
+250706205017Z0~1
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 20100
+dPyg
+v|mE
+KnILk
+UbWr
+jfcx
+!t#2
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+WO){
+bQEg
+% moa
+#Vx"&6
+7Z>@B1
+{%qD
+Washington1
+Redmond1
+Microsoft Corporation1(0&
+Microsoft Code Signing PCA 2010
+1D0B
+http://www.microsoft.com/sql0
+p-ts
+HJwv
+xkGt
+ETCX
+O1&"W
+20120211181240.06Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:936C-7AEE-74AE1%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+100701213655Z
+250701214655Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+|hK,_
+>f+[
+|a0Y
+s0W&
+$`2X`F
+BM@Q
+C{|F
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+1http://www.microsoft.com/PKI/docs/CPS/default.htm0@
+$VKt
+7}Z?
+oK0D$"<
+~cY%
+z.9Wv
+r~akow
+/T'!
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+111215031031Z
+130315032031Z0
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:936C-7AEE-74AE1%0#
+Microsoft Time-Stamp Service0
+?+#^
+U9U?
+Hkd~
+J&)I
+C{|F
+mU0V
+O0M0K
+Ehttp://crl.microsoft.com/pki/crl/products/MicTimStaPCA_2010-07-01.crl0Z
+N0L0J
+>http://www.microsoft.com/pki/certs/MicTimStaPCA_2010-07-01.crt0
+ann!
+X=pD
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher DSE ESN:936C-7AEE-74AE1%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1
+MOPR1'0%
+nCipher NTS ESN:B027-C6F8-1D881+0)
+"Microsoft Time Source Master Clock0
+20120211112939Z
+20120212112939Z0t0:
+1,0*0
+1(0&0
+EK)pi
+X&2pR"
+ak8I
+-(N!
+PU\d
+>r;,
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+~0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+vcLU

@@ -1,0 +1,497 @@
+!This program cannot be run in DOS mode.
+Rich
+.text
+`.rdata
+@.data
+.pdata
+@.rsrc
+@.reloc
+L$ SUVWH
+(_^][
+\$0H
+UWATAVAWH
+|$T3
+|$`3
+|$XH
+T$PD
+d$PH
+D$ D
+T$`H
+D$PD
+d$PH
+T$`H
+|$0H
+D$`H
+L$TL
+|$ D
+D$@L
+t$8H
+D$0L
+D$`L
+t$(I
+D$ H
+L$XL
+|$ E
+A_A^A\_]
+WATAUAVAWH
+t!E3
+\$`H
+l$hH
+t$pH
+0A_A^A]A\_
+` AVH
+D$(H
+\$@H
+t$HH
+|$PL
+d$XH
+VWAVH
+\$8A
+\$(L
+D$`H
+\$03
+l$(H
+\$hH
+l$pH
+@A^_^
+UWAVH
+A^_]
+VWAVH
+D$HH
+\$@H
+l$PH
+ A^_^
+\$0H
+L$ SUVWATAVH
+D$xH
+8A^A\_^][
+\$0E3
+\$(H
+D$P3
+L$@I
+\$ H
+\$HH
+t$PH
+\$0H
+D$0H
+D$0H
+D$8H
+T$0H
+\$@H
+L$ A
+L$ L
+VWAVH
+\$0H
+\$(E3
+D$ 3
+L$`H
+L$`H
+\$`H
+\$hH
+l$pH
+@A^_^
+)t$ H
+txE3
+T$@H
+L$@H
+(t$ H
+T$@H
+L$@H
+;-tc
+T$HH
+8"t.H
+L$HH
+\$0H
+\$0H
+WATAUAVAWH
+\$PH
+l$XH
+t$`H
+ A_A^A]A\_
+\$0H
+l$8H
+t$@H
+\$0H
+l$8H
+t$@H
+UVWAVAWH
+D$ H
+D$$A
+l$ H
+fD9?t
+fD9;u
+L$(H3
+\$pH
+0A_A^_^]
+\$0H
+\$0H
+T$0H
+\$8H
+t$@H
+teMc
+~rMc
+t+M+
+f99t
+\$0H
+|$(D
+t$ L
+\$@H
+l$HH
+t$PH
+p WATAUAVAWH
+d$pL
+L$pL
+d$ D
+;\$pt\
+d$ +
+L$p;
+;|$pu
+d$pA
+d$8D
+d$(M
+d$8D
+d$0H
+D$ 3
+\$@I
+A_A^A]A\_
+L$ SUVWAVAWH
+D$@H
+D$@E3
+D$0E3
+D$@H
+L$@H
+XA_A^_^][
+\$(D
+|$ L
+\$@H
+l$HH
+t$PH
+|$ UATAUAVAWH
+|$ L
+|$ H
+|$ H
+|$ H
+&fA;
+|$ L
+|$ H
+A_A^A]A\]
+\$0H
+\$0H
+\$0H
+|$ UAVAWH
+\$HH
+t$PH
+|$XH
+ A_A^]
+D$HH
+\$ 3
+D$ 3
+D$ H
+L$`H3
+D$03
+t~E3
+tAE3
+L$0H3
+\$XH
+@USVWAVH
+\$@H
+\$H3
+L$LD
+L$@3
+D$HH
+D$( 
+A^_^[]
+\$0H
+\$8H
+L$ D
+L$ H
+\$`H
+l$hH
+t$pH
+VWATAUAVH
+t+E3
+t1E3
+L$0D
+\$HE3
+D$4E3
+D$X3
+D$@H
+t$ L
+4t0=
+\$`I
+A^A]A\_^
+UVWATAUAVAWH
+MHE3
+D$ A
+PA_A^A]A\_^]
+\$0H
+t$8H
+WATAUAVAWH
+D$ A
+D9+u
+oL9k
+\$`H
+l$hH
+t$pH
+0A_A^A]A\_
+UVWATAUAVAWH
+)t$PM
+)|$@H
+(t$P
+(|$@H
+`A_A^A]A\_^]
+Bt@E3
+L$0A
+t$ L
+\$0H
+t$8H
+|$@H
+p AWH
+l$0H
+t$8H
+|$@L
+t$HH
+\$0H
+l$8H
+t$@H
+L$ D
+USVWATAUAVAWH
+UHE;
+UHA;
+hA_A^A]A\_^[]
+u)9Q
+\$0H
+l$8H
+t$@H
+ttSH
+WAVAWH
+vx9w
+\$@H
+l$HH
+t$PH
+ A_A^_
+D$0H
+\$0H
+\$8H
+D$0H
+\$0H
+\$8H
+t$@H
+VWAVH
+D$@H
+\$HH
+l$PH
+ A^_^
+D$0H
+\$8H
+D$0H
+\$8H
+)t$ 
+D$@H
+(t$ H
+)t$ 
+D$@H
+(t$ H
+D$0uIE3
+\$8H
+t$@H
+\$0H
+t$8H
+x AVH
+\$0H
+l$8H
+t$@H
+|$HH
+` AVH
+D$ I;
+D$ H
+\$@H
+t$HH
+|$PL
+d$XH
+8csm
+u*9Q<|%
+HcA<H
+f9H\u
+LcA<E3
+t"H+
+\$0H
+HcH<H
+\$ UH
+ H3E H3E
+\$HH
+D$HE3
+T$PH
+D$@H
+D$XH
+D$0H
+D$`H
+D$(H
+D$ L
+L$@L
+D$HH
+T$P3
+x AVH
+\$0A
+l$8H
+t$@H
+|$HH
+PARSER2
+BUFFER
+PARSER2
+RSDS
+waitfor.pdb
+GCTL
+.text$mn
+.text$mn$00
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIY
+.CRT$XIZ
+.gfids$x
+.rdata
+.rdata$zzzdbg
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+.rsrc$01
+.rsrc$02
+GetComputerNameW
+CreateFileW
+WriteFile
+GetLastError
+CloseHandle
+CreateMailslotW
+ReadFile
+SetLastError
+WideCharToMultiByte
+GetConsoleOutputCP
+HeapSetInformation
+KERNEL32.dll
+_vsnwprintf
+_XcptFilter
+_amsg_exit
+__wgetmainargs
+__set_app_type
+exit
+_exit
+_cexit
+__setusermatherr
+_initterm
+__C_specific_handler
+_fmode
+_commode
+msvcrt.dll
+?terminate@@YAXXZ
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+VerSetConditionMask
+RtlVerifyVersionInfo
+ntdll.dll
+LoadStringW
+CharUpperW
+USER32.dll
+GetAddrInfoW
+GetNameInfoW
+FreeAddrInfoW
+WS2_32.dll
+StrChrIW
+StrChrW
+StrStrIW
+StrStrW
+SHLWAPI.dll
+WNetGetLastErrorW
+WNetAddConnection2W
+WNetCancelConnection2W
+MPR.dll
+GetFileVersionInfoSizeExW
+GetFileVersionInfoExW
+VerQueryValueW
+VERSION.dll
+NetServerGetInfo
+srvcli.dll
+NetApiBufferFree
+netutils.dll
+GetUserNameExW
+SspiCli.dll
+Sleep
+SetUnhandledExceptionFilter
+GetModuleHandleW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+GetTickCount
+UnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+SetThreadUILanguage
+FormatMessageW
+LocalFree
+GetFileType
+GetConsoleMode
+GetStdHandle
+lstrlenA
+lstrlenW
+CompareStringW
+GetThreadLocale
+CompareStringA
+WriteConsoleW
+ExitProcess
+MultiByteToWideChar
+SetConsoleMode
+ReadConsoleW
+GetProcessHeap
+HeapFree
+HeapValidate
+HeapAlloc
+HeapReAlloc
+HeapSize
+GetComputerNameExW
+GetModuleFileNameW
+__iob_func
+_memicmp
+_errno
+wcstod
+wcstol
+wcstoul
+_fileno
+_get_osfhandle
+fprintf
+fflush
+wcstok
+memset
+__CxxFrameHandler3
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Copyright (c) Microsoft Corporation -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<assemblyIdentity
+    version="5.1.0.0"
+    processorArchitecture="amd64"
+    name="Microsoft.Windows.Filesystem.WaitFor"
+    type="win32"
+<description>waitfor - wait/send a signal over a network</description>
+<trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+        <requestedPrivileges>
+            <requestedExecutionLevel
+                level="asInvoker"
+                uiAccess="false"
+            />
+        </requestedPrivileges>
+    </security>
+</trustInfo>
+</assembly>
+)bhA=

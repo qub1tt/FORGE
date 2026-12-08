@@ -1,0 +1,223 @@
+!This program cannot be run in DOS mode.
+.text
+P`.data
+.data_cy
+.bss
+.idata
+$Hq@
+$pr@
+$@7@
+$%s@
+$<s@
+$`s@
+[^_]
+[^_]
+}$@;E
+9Wtb
+[^_]
+$5t@
+$Pt@
+$}t@
+$$u@
+$Hu@
+$xu@
+[^_]
+[^_]
+$8v@
+[^_]
+=ti~C
+[^_]
+,uuC
+[^_]
+$$x@
+$Xx@
+$ y@
+$<y@
+$Sy@
+ [^]
+ [^]
+.lnk
+<[^_]
+<[^_]
+$>z@
+=>z@
+$@z@
+=@z@
+,[^_]
+[^_]
+[^_]
+[^_]
+[^_]
+$0}@
+Z[^]
+:\u2
+$D}@
+$H}@
+$t}@
+CH0d@
+CL d@
+C8x~@
+[^_]
+$D~@
+mode
+parents
+verbose
+help
+version
+Try `%s --help' for more information.
+Usage: %s [OPTION] DIRECTORY...
+Create the DIRECTORY(ies), if they do not already exist.
+Mandatory arguments to long options are mandatory for short options too.
+  -m, --mode=MODE   set permission mode (as in chmod), not rwxrwxrwx - umask
+  -p, --parents     no error if existing, make parent directories as needed
+  -v, --verbose     print a message for each created directory
+      --help     display this help and exit
+      --version  output version information and exit
+Report bugs to <%s>.
+bug-coreutils@gnu.org
+coreutils
+/usr/share/locale
+pm:v
+created directory %s
+cannot return to working directory
+cannot set permissions of directory %s
+cannot create directory %s
+5.97
+GNU coreutils
+David MacKenzie
+mkdir
+missing operand
+invalid mode %s
+POSIXLY_CORRECT
+%s: unrecognized option `%c%s'
+%s: illegal option -- %c
+%s: option `%c%s' doesn't allow an argument
+%s: invalid option -- %c
+%s: option `%s' requires an argument
+%s: option `%s' is ambiguous
+%s: option requires an argument -- %c
+%s: unrecognized option `--%s'
+%s: option `-W %s' is ambiguous
+%s: option `--%s' doesn't allow an argument
+%s: option `-W %s' doesn't allow an argument
+cannot create directory %s
+cannot change permissions of %s
+cannot change owner and/or group of %s
+%s exists but is not a directory
+cannot chdir to directory %s
+: %s
+Unknown system error
+%s: 
+%s:%d: 
+%s (%s) %s
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <http://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, %s, and others.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+%s, %s, %s, %s,
+and %s.
+Written by %s, %s, %s,
+%s, %s, %s, and %s.
+Written by %s, %s, %s,
+%s, %s, and %s.
+Written by %s, %s, %s,
+%s, and %s.
+Written by %s, %s, %s,
+and %s.
+Written by %s, %s, and %s.
+Written by %s and %s.
+Written by %s.
+%s %s
+write error
+%s: %s
+literal
+shell
+shell-always
+escape
+locale
+clocale
+Copyright %s %d Free Software Foundation, Inc.
+/usr/src/coreutils/coreutils-5.97/lib/chdir-long.c
+! close_fail
+0 < len
+PATH_MAX <= len
+slash - dir < PATH_MAX
+dir <= dir_end
+*dir != '/'
+memory exhausted
+unable to record current working directory
+failed to return to initial working directory
+<unknown module>: 
+Cygwin runtime failure: 
+  VirtualQuery failed for %d bytes at address %p
+  Unknown pseudo relocation bit size %d.
+  Unknown pseudo relocation protocol version %d.
+__assert
+__errno
+__main
+_ctype_
+abort
+access
+atexit
+calloc
+chdir
+chmod
+close
+cygwin_conv_to_posix_path
+cygwin_internal
+dll_crt0__FP11per_process
+exit
+fchdir
+fchown
+fclose
+fflush
+fputs
+free
+getcwd
+getenv
+lstat
+malloc
+memchr
+memcpy
+memset
+mkdir
+open
+opendir
+putc
+readlink
+realloc
+rmdir
+setlocale
+stat
+strchr
+strcmp
+strcpy
+strerror
+strlen
+strncmp
+strspn
+strstr
+umask
+unlink
+vsnprintf
+__printf__
+libintl_bindtextdomain
+libintl_fprintf
+libintl_gettext
+libintl_textdomain
+libintl_vfprintf
+GetModuleFileNameA
+GetModuleHandleA
+GetStdHandle
+VirtualProtect
+VirtualQuery
+WriteFile
+msys-1.0.dll
+msys-intl-8.dll
+KERNEL32.dll
