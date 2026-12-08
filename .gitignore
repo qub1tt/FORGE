@@ -9,6 +9,3 @@ test_results*.txt
 vt_api.txt
 vt_out/
 
-# pretrained models live in the GitHub release, not in git
-checkpoints.zip
-lgbm.txt
